@@ -1,0 +1,275 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: 'Jerusalem 1099: Jüdische und byzantinische Sicht'
+  en: 'Jerusalem 1099: Jewish and Byzantine views'
+description:
+  de: 'Zwei weitere Sichten auf die Kreuzzüge: Juden in Jerusalem und im Rheinland und die Kaiserfamilie von Byzanz.'
+  en: 'Two more views of the Crusades: Jews in Jerusalem and the Rhineland, and the imperial family of Byzantium.'
+competencies:
+- kreuzzuege
+scope:
+  de: 'Weitere Sichten auf die Kreuzzüge: jüdisch (Gewalt 1096 im Rheinland, Freikauf nach 1099 laut Geniza-Briefen) und byzantinisch
+    (Anna Komnena). Quellenkärtchen, Vergleich von vier Sichten, Multiperspektivität. Nicht hier: Folgen der Kreuzzüge.'
+  en: 'Further views of the Crusades: Jewish (violence in 1096 in the Rhineland, buying back after 1099 according to Geniza
+    letters) and Byzantine (Anna Komnena). Source cards, comparison of four views, multiple perspectives. Not here: consequences
+    of the Crusades.'
+blocks:
+- type: section
+  id: einstieg
+  title:
+    de: Zwei weitere Stimmen
+    en: Two more voices
+  blocks:
+  - type: text
+    text:
+      de: Auf der letzten Seite hast du einen christlichen und einen muslimischen Bericht gelesen. Auch Juden und Menschen
+        in Byzanz erlebten die Kreuzzüge. Hier hörst du ihre Sicht. Danach kannst du vier Sichten auf die Kreuzzüge vergleichen.
+      en: On the last page you read a Christian and a Muslim report. Jews and people in Byzantium also lived through the Crusades.
+        Here you hear their view. Afterwards you can compare four views of the Crusades.
+- type: section
+  id: juedisch
+  title:
+    de: Eine jüdische Sicht
+    en: A Jewish view
+  blocks:
+  - type: text
+    text:
+      de: |
+        1096 zogen Gruppen von Kreuzfahrern durch das Rheinland. In Städten wie Speyer, Worms und Mainz griffen sie jüdische Gemeinden an. Viele Jüdinnen und Juden wurden getötet. Einige Bischöfe und Nachbarn versuchten, sie zu schützen. Jüdische Chroniken erzählen davon.
+
+        1099 wurden auch in Jerusalem Juden getötet oder gefangen genommen. Briefe aus der Kairoer Geniza, einer Sammlung alter jüdischer Texte, zeigen: Jüdische Gemeinden in Ägypten sammelten Geld und kauften Gefangene und Torarollen frei.
+      en: |
+        In 1096 groups of Crusaders marched through the Rhineland. In towns such as Speyer, Worms and Mainz they attacked Jewish communities. Many Jews were killed. Some bishops and neighbours tried to protect them. Jewish chronicles tell of this.
+
+        In 1099 Jews were also killed or taken prisoner in Jerusalem. Letters from the Cairo Geniza, a collection of old Jewish texts, show that Jewish communities in Egypt raised money and bought back prisoners and Torah scrolls.
+  - type: quote
+    text:
+      de: 'Die jüdische Gemeinde in Askalon schreibt: Wir haben Gefangene aus Jerusalem freigekauft, auch Torarollen. Wir
+        bitten euch, uns Geld zu schicken, damit wir weitere freikaufen können.'
+      en: 'The Jewish community in Ascalon writes: We have bought back prisoners from Jerusalem, and also Torah scrolls. We
+        ask you to send us money so that we can buy back more.'
+    origin:
+      author:
+        de: Briefe der Kairoer Geniza, jüdische Gemeinden
+        en: Letters from the Cairo Geniza, Jewish communities
+      work:
+        de: Briefe nach 1099 (Nacherzählung des Sinnes, nicht wörtlich)
+        en: Letters after 1099 (retelling of the sense, not word for word)
+      year: '1099'
+    source:
+      de: Nacherzählung nach Briefen der Kairoer Geniza; keine wörtliche Übersetzung
+      en: Retelling after letters from the Cairo Geniza; not a word-for-word translation
+    licence: CC0-1.0
+  - type: table
+    caption:
+      de: Quellenkärtchen zu den Geniza-Briefen
+      en: Source card for the Geniza letters
+    rowHeaders: true
+    rows:
+    - - de: Was?
+        en: What?
+      - de: Briefe über den Freikauf von Gefangenen nach der Eroberung Jerusalems.
+        en: Letters about buying back prisoners after the capture of Jerusalem.
+    - - de: Wer?
+        en: Who?
+      - de: Mitglieder jüdischer Gemeinden in Ägypten und Palästina.
+        en: Members of Jewish communities in Egypt and Palestine.
+    - - de: Wann?
+        en: When?
+      - de: Kurz nach 1099.
+        en: Soon after 1099.
+    - - de: Für wen?
+        en: For whom?
+      - de: Für andere jüdische Gemeinden, die helfen konnten.
+        en: For other Jewish communities who could help.
+    - - de: Warum?
+        en: Why?
+      - de: Sie wollten Geld sammeln und Gefangene retten.
+        en: They wanted to raise money and save prisoners.
+    - - de: Überrest oder Tradition?
+        en: Unintentional or intentional?
+      - de: 'Überrest: Briefe, nicht für die Nachwelt geschrieben, sondern für den Alltag.'
+        en: 'Unintentional: letters, not written for later times but for daily life.'
+    header:
+    - de: Frage
+      en: Question
+    - de: Antwort
+      en: Answer
+- type: section
+  id: byzanz
+  title:
+    de: Eine byzantinische Sicht
+    en: A Byzantine view
+  blocks:
+  - type: text
+    text:
+      de: Anna Komnena war die Tochter des Kaisers Alexios von Byzanz. Sie schrieb das Leben ihres Vaters auf.
+      en: Anna Komnena was the daughter of Emperor Alexios of Byzantium. She wrote down the life of her father.
+  - type: quote
+    text:
+      de: Der Kaiser hatte um Hilfstruppen gebeten. Doch es kamen ganze Heere mit Anführern, die ihm nicht trauten. Er ließ
+        sie schwören, eroberte Städte dem Reich zurückzugeben. Anna erzählt, dass das nicht allen gefiel.
+      en: The emperor had asked for auxiliary troops. But whole armies came with leaders who did not trust him. He made them
+        swear to return conquered cities to the empire. Anna tells that this did not please everyone.
+    origin:
+      author:
+        de: Anna Komnena
+        en: Anna Komnena
+      work:
+        de: Alexias (Nacherzählung, nicht wörtlich)
+        en: Alexiad (retelling, not word for word)
+      year: um 1148
+    source:
+      de: Nacherzählung nach Anna Komnena, Alexias
+      en: Retelling after Anna Komnena, Alexiad
+    licence: CC0-1.0
+  - type: table
+    caption:
+      de: Quellenkärtchen zu Anna Komnena
+      en: Source card for Anna Komnena
+    rowHeaders: true
+    rows:
+    - - de: Was?
+        en: What?
+      - de: Ein Geschichtswerk über das Leben von Kaiser Alexios und die Ankunft der Kreuzfahrer.
+        en: A historical work on the life of Emperor Alexios and the arrival of the Crusaders.
+    - - de: Wer?
+        en: Who?
+      - de: Anna Komnena, Tochter des Kaisers, Gelehrte.
+        en: Anna Komnena, the emperor’s daughter, a scholar.
+    - - de: Wann?
+        en: When?
+      - de: Um 1148, etwa 50 Jahre danach.
+        en: About 1148, some 50 years later.
+    - - de: Für wen?
+        en: For whom?
+      - de: Für gebildete Leser in Byzanz.
+        en: For educated readers in Byzantium.
+    - - de: Warum?
+        en: Why?
+      - de: Sie wollte ihren Vater loben und erklären, warum die Heere aus dem Westen Probleme machten.
+        en: She wanted to praise her father and explain why the armies from the West caused problems.
+    - - de: Überrest oder Tradition?
+        en: Unintentional or intentional?
+      - de: 'Tradition: ein Werk, das absichtlich geschrieben wurde.'
+        en: 'Intentional: a work that was written on purpose.'
+    header:
+    - de: Frage
+      en: Question
+    - de: Antwort
+      en: Answer
+  - type: definition
+    term:
+      de: Multiperspektivität
+      en: Multiple perspectives
+    explanation:
+      de: Ein Ereignis aus mehreren Sichten betrachten, um es besser zu verstehen.
+      en: Looking at an event from several viewpoints in order to understand it better.
+- type: section
+  id: uebung
+  title:
+    de: Übung
+    en: Practice
+  blocks:
+  - type: matching
+    id: vier-sichten
+    text:
+      de: Welche Sicht steht hinter welchem Satz?
+      en: Which view stands behind which sentence?
+    explanation:
+      de: Jeder Satz gehört zu der Gruppe, deren Erfahrung er beschreibt.
+      en: Each sentence belongs to the group whose experience it describes.
+    pairs:
+    - left:
+        de: Der Sieg zeigt Gottes Willen.
+        en: The victory shows God’s will.
+      right:
+        de: Christlicher Priester im Heer
+        en: Christian priest in the army
+    - left:
+        de: Die Muslime verloren, weil sie zerstritten waren.
+        en: The Muslims lost because they were divided.
+      right:
+        de: Muslimischer Geschichtsschreiber
+        en: Muslim historian
+    - left:
+        de: Wir kaufen Gefangene und Torarollen frei.
+        en: We are buying back prisoners and Torah scrolls.
+      right:
+        de: Jüdische Gemeinde
+        en: Jewish community
+    - left:
+        de: Die Heere hielten sich nicht an Absprachen.
+        en: The armies did not keep to agreements.
+      right:
+        de: Kaisertochter in Byzanz
+        en: Emperor’s daughter in Byzantium
+  - type: multiple-choice
+    id: multiperspektiv
+    text:
+      de: Was gewinnt man, wenn man mehrere Sichten vergleicht? Wähle alle richtigen aus.
+      en: What do you gain when you compare several views? Choose all that are right.
+    explanation:
+      de: Mehrere Quellen helfen, ein Ereignis genauer zu verstehen. Eine Wertung der Religionen ist nicht ihre Aufgabe.
+      en: Several sources help to understand an event more precisely. Judging religions is not their task.
+    options:
+    - text:
+        de: Man sieht, wer was erlebte und warum es verschieden erzählt wird.
+        en: You see who experienced what and why it is told differently.
+      correct: true
+      info:
+        de: Verschiedene Gruppen erlebten dasselbe Ereignis ganz anders.
+        en: Different groups experienced the same event in very different ways.
+    - text:
+        de: Man kann Übertreibungen und Lücken leichter erkennen.
+        en: You can spot exaggerations and gaps more easily.
+      correct: true
+      info:
+        de: Was eine Quelle verschweigt, nennt oft eine andere.
+        en: What one source leaves out, another often mentions.
+    - text:
+        de: Man findet heraus, welche Religion recht hat.
+        en: You find out which religion is right.
+      correct: false
+      info:
+        de: Das ist keine Frage der Geschichte. Die Geschichte fragt, was geschah und warum.
+        en: That is not a question for history. History asks what happened and why.
+  - type: single-choice
+    id: geniza-warum
+    text:
+      de: Warum sind die Geniza-Briefe eine besondere Art Quelle?
+      en: Why are the Geniza letters a special kind of source?
+    explanation:
+      de: 'Briefe und Alltagsdinge sind Überreste: Sie sind nicht geschrieben worden, um später gelesen zu werden.'
+      en: 'Letters and everyday things are unintentional remains: they were not written in order to be read later.'
+    options:
+    - text:
+        de: Sie waren Briefe des Alltags und nicht für die Nachwelt geschrieben.
+        en: They were letters of daily life and not written for later times.
+      correct: true
+      info:
+        de: Solche Überreste zeigen, was Menschen damals taten.
+        en: Such remains show what people did at the time.
+    - text:
+        de: Sie wurden vom Papst diktiert.
+        en: They were dictated by the pope.
+      correct: false
+      info:
+        de: Es sind Briefe jüdischer Gemeinden.
+        en: They are letters from Jewish communities.
+    - text:
+        de: Sie sind erst im 20. Jahrhundert verfasst worden.
+        en: They were written only in the 20th century.
+      correct: false
+      info:
+        de: Sie sind fast tausend Jahre alt. Entdeckt wurden sie später.
+        en: They are almost a thousand years old. They were discovered later.
+  - type: true-false
+    id: juden-nur-opfer
+    text:
+      de: 'Aus den Quellen lernen wir: Juden haben 1096 und 1099 Gewalt erlebt, und jüdische Gemeinden halfen einander.'
+      en: 'From the sources we learn: Jews experienced violence in 1096 and 1099, and Jewish communities helped each other.'
+    explanation:
+      de: 'Richtig. Beides steht in den Quellen: die Gewalt und die Hilfe füreinander.'
+      en: 'Right. Both are in the sources: the violence and the help for one another.'
+    answer: true
