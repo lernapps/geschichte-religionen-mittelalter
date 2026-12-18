@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Drei Religionen am Mittelmeer
+  en: Three religions around the Mediterranean
+summary:
+  de: Wie der Islam entstand, was Judentum, Christentum und Islam verbindet und wie die Mittelmeerwelt in drei Teile zerfiel.
+  en: How Islam began, what connects Judaism, Christianity and Islam, and how the Mediterranean world split into three parts.
+pages:
+- das-brauchst-du
+- mohammed-und-der-islam
+- ausbreitung
+- judentum-christentum-islam
+- synagoge-kirche-moschee
+- dreiteilung
