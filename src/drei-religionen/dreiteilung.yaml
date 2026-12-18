@@ -1,0 +1,331 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Die Mittelmeerwelt in drei Farben
+  en: The Mediterranean world in three colours
+description:
+  de:
+    Wie sich die Mittelmeerwelt nach der Antike in das lateinische Europa, Byzanz und die islamische Welt teilte. Mit Leitfrage
+    und Urteil.
+  en:
+    How the Mediterranean world after ancient times split into Latin Europe, Byzantium and the Islamic world. With key question
+    and judgement.
+competencies:
+  - dreiteilung-mittelmeerwelt
+scope:
+  de:
+    "Die Dreiteilung der Mittelmeerwelt: lateinisches Europa, Byzanz und islamische Welt um 750, mit Hauptstädten und Sprachen.
+    Karte in drei Farben und Mustern. Leitfrage und Urteil des Kapitels. Nicht hier: Kreuzzüge, spätere Stände der Karte."
+  en:
+    "The division of the Mediterranean world: Latin Europe, Byzantium and the Islamic world about 750, with capitals and
+    languages. Map in three colours and patterns. Key question and judgement of the chapter. Not here: the Crusades, later
+    stages of the map."
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Die Karte in drei Farben
+      en: The map in three colours
+    blocks:
+      - type: text
+        text:
+          de:
+            Zur Zeit der Römer war das Mittelmeer „unser Meer“, denn alle Länder ringsum gehörten zum Römischen Reich. Das änderte
+            sich. Schalte die Karte zwischen „Um 600“ und „Um 750“ um. Achte auf die drei Muster. Danach kannst du erklären, wie
+            die Mittelmeerwelt in drei Teile zerfiel. Diese Karte siehst du in diesem Explainer immer wieder.
+          en:
+            In Roman times the Mediterranean was “our sea”, because all the lands around it belonged to the Roman Empire. That
+            changed. Switch the map between “About 600” and “About 750”. Look at the three patterns. Afterwards you can explain
+            how the Mediterranean world split into three parts. You will see this map again and again in this explainer.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte:
+            data: mittelmeer-grundkarte
+          gebiete:
+            data: mittelalter-gebiete
+          orte:
+            data: mittelalter-orte
+          start: s750
+          staende:
+            - id: s600
+              name:
+                de: Um 600
+                en: About 600
+              gebiete:
+                - lat600
+                - byz600
+              orte:
+                - rom
+                - konstantinopel
+                - ravenna
+              satz:
+                de: "Um 600: Es gibt das lateinische Europa im Westen und Byzanz im Osten und Süden. Den Islam gibt es noch nicht."
+                en: "About 600: There is Latin Europe in the West and Byzantium in the East and South. Islam does not exist yet."
+            - id: s750
+              name:
+                de: Um 750
+                en: About 750
+              gebiete:
+                - lat750
+                - byz750
+                - isl750
+              orte:
+                - rom
+                - konstantinopel
+                - damaskus
+                - kordoba
+                - aachen
+              satz:
+                de: "Um 750: Die Mittelmeerwelt ist in drei Teile geteilt: das lateinische Europa, Byzanz und die islamische Welt."
+                en: "About 750: The Mediterranean world is divided into three parts: Latin Europe, Byzantium and the Islamic world."
+          texte:
+            staende:
+              de: Stand der Karte
+              en: Stage of the map
+            gebiete:
+              de: "Gebiete:"
+              en: "Areas:"
+            orte:
+              de: "Orte:"
+              en: "Places:"
+            neu:
+              de: "Neu:"
+              en: "New:"
+            neuLegende:
+              de: "Neu:"
+              en: "New:"
+            schmal:
+              de: Die Kürzel stehen in der Karte, die Namen in der Liste.
+              en: The letters are in the map, the names in the list.
+            karte:
+              de: Karte der Mittelmeerwelt in drei Teilen.
+              en: Map of the Mediterranean world in three parts.
+        nojs:
+          de:
+            "Karte der Mittelmeerwelt um 600 und um 750. Um 750 gibt es drei Teile: das lateinische Europa im Norden und Westen,
+            Byzanz mit Konstantinopel in Anatolien, Griechenland und Süditalien, und die islamische Welt vom Atlantik bis nach
+            Mittelasien."
+          en:
+            "Map of the Mediterranean world about 600 and about 750. About 750 there are three parts: Latin Europe in the north
+            and west, Byzantium with Constantinople in Anatolia, Greece and southern Italy, and the Islamic world from the Atlantic
+            to Central Asia."
+  - type: section
+    id: teile
+    title:
+      de: Die drei Teile
+      en: The three parts
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Das lateinische Europa:** Nach 476 herrschten im Westen germanische Könige, später vor allem die Franken. Die Kirche in Rom, mit dem Papst an der Spitze, hielt die Menschen zusammen. Die Sprache der Kirche war Latein.
+
+            **Byzanz:** Das Oströmische Reich mit der Hauptstadt Konstantinopel. Hier sprach man Griechisch. Der Kaiser regierte, und die Kirche war orthodox.
+
+            **Die islamische Welt:** Seit dem 7. Jahrhundert herrschten die Kalifen von Damaskus, später von Bagdad. Die Sprache des Korans ist Arabisch. Das Reich verband viele Völker.
+          en: |
+            **Latin Europe:** After 476 Germanic kings ruled in the West, later mostly the Franks. The church in Rome, with the pope at its head, held people together. The language of the church was Latin.
+
+            **Byzantium:** The Eastern Roman Empire with its capital Constantinople. People spoke Greek here. The emperor ruled, and the church was Orthodox.
+
+            **The Islamic world:** From the 7th century the caliphs ruled, from Damascus and later from Baghdad. The language of the Koran is Arabic. The empire joined many peoples.
+      - type: definition
+        term:
+          de: Byzanz
+          en: Byzantium
+        explanation:
+          de: Das Oströmische Reich mit der Hauptstadt Konstantinopel. Es bestand bis 1453.
+          en: The Eastern Roman Empire with its capital Constantinople. It lasted until 1453.
+      - type: note
+        title:
+          de: Merke
+          en: Remember
+        blocks:
+          - type: text
+            text:
+              de:
+                Die Karte ist eine **Darstellung** von heute, stark vereinfacht. Grenzen waren damals nicht so klar. Menschen
+                verschiedener Religionen lebten oft im selben Land.
+              en:
+                The map is a **representation** made today, much simplified. Borders were not so clear back then. People of different
+                religions often lived in the same country.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: drei-teile
+        text:
+          de: Welche Stadt und welche Sprache gehören zu welchem Teil der Mittelmeerwelt?
+          en: Which city and which language belong to which part of the Mediterranean world?
+        explanation:
+          de: Stadt und Sprache gehören zu einem Teil. So kannst du die Teile unterscheiden.
+          en: City and language belong to a part. This is how you can tell the parts apart.
+        pairs:
+          - left:
+              de: Lateinisches Europa
+              en: Latin Europe
+            right:
+              de: Rom und Latein
+              en: Rome and Latin
+          - left:
+              de: Byzanz
+              en: Byzantium
+            right:
+              de: Konstantinopel und Griechisch
+              en: Constantinople and Greek
+          - left:
+              de: Islamische Welt
+              en: Islamic world
+            right:
+              de: Damaskus oder Bagdad und Arabisch
+              en: Damascus or Baghdad and Arabic
+      - type: ordering
+        id: zerfall-reihenfolge
+        text:
+          de: Wie zerfiel die Mittelmeerwelt? Bringe die Ereignisse in die richtige Reihenfolge, das früheste zuerst.
+          en: How did the Mediterranean world fall apart? Put the events in the right order, the earliest first.
+        explanation:
+          de:
+            476 endete das Weströmische Reich, 622 zog Mohammed nach Medina, dann fielen Syrien und Ägypten und 711 begann die
+            Eroberung Spaniens.
+          en:
+            In 476 the Western Roman Empire ended, in 622 Mohammed moved to Medina, then Syria and Egypt fell and in 711 the
+            conquest of Spain began.
+        items:
+          - de: Das Weströmische Reich endet
+            en: The Western Roman Empire ends
+          - de: Mohammed zieht nach Medina
+            en: Mohammed moves to Medina
+          - de: Araber erobern Syrien und Ägypten
+            en: Arabs conquer Syria and Egypt
+          - de: Araber setzen nach Spanien über
+            en: Arabs cross over to Spain
+      - type: single-choice
+        id: byzanz-hauptstadt
+        text:
+          de: Was war die Hauptstadt von Byzanz?
+          en: What was the capital of Byzantium?
+        explanation:
+          de: Konstantinopel, das heutige Istanbul, blieb bis 1453 die Hauptstadt.
+          en: Constantinople, today’s Istanbul, remained the capital until 1453.
+        options:
+          - text:
+              de: Konstantinopel
+              en: Constantinople
+            correct: true
+            info:
+              de: Die Stadt am Bosporus war das Zentrum von Byzanz.
+              en: The city on the Bosporus was the centre of Byzantium.
+          - text:
+              de: Rom
+              en: Rome
+            correct: false
+            info:
+              de: Rom lag im lateinischen Europa. Dort saß der Papst.
+              en: Rome lay in Latin Europe. The pope sat there.
+          - text:
+              de: Bagdad
+              en: Baghdad
+            correct: false
+            info:
+              de: Bagdad war ab 762 Hauptstadt der Kalifen.
+              en: Baghdad became the capital of the caliphs in 762.
+      - type: true-false
+        id: ein-reich
+        text:
+          de: Um 750 gehörten alle Länder rund ums Mittelmeer zu einem Reich.
+          en: About 750 all countries around the Mediterranean belonged to one empire.
+        explanation:
+          de:
+            "Falsch. Es gab drei große Teile: das lateinische Europa, Byzanz und die islamische Welt. Das Mittelmeer verband
+            sie, aber trennte sie auch."
+          en:
+            "False. There were three large parts: Latin Europe, Byzantium and the Islamic world. The Mediterranean connected
+            them, but also separated them."
+        answer: false
+  - type: section
+    id: urteil
+    title:
+      de: Zurück zur Leitfrage
+      en: Back to the key question
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Was verband und was trennte Juden, Christen und Muslime am Mittelmeer?**
+
+            Ein Urteil beginnt mit einer Antwort und nennt dann Gründe. Hier ist eine Antwort: **Sie waren durch viele gemeinsame Wurzeln verbunden, aber Glaube und Herrschaft trennten sie.** Prüfe, welche Belege diese Antwort stützen.
+          en: |
+            **Key question: What connected and what separated Jews, Christians and Muslims around the Mediterranean?**
+
+            A judgement begins with an answer and then gives reasons. Here is an answer: **They were connected by many shared roots, but faith and rule separated them.** Check which pieces of evidence support this answer.
+      - type: multiple-choice
+        id: urteil-belege
+        text:
+          de: Welche Belege stützen die Antwort? Wähle alle richtigen aus.
+          en: Which pieces of evidence support the answer? Choose all that are right.
+        explanation:
+          de: Die drei ersten Belege stützen die Antwort. Der vierte widerspricht der Karte.
+          en: The first three pieces of evidence support the answer. The fourth contradicts the map.
+        options:
+          - text:
+              de: Alle drei Religionen glauben an einen einzigen Gott und kennen Abraham.
+              en: All three religions believe in one single God and know Abraham.
+            correct: true
+            info:
+              de: Das ist ein Beleg für das Verbindende.
+              en: This is evidence for what connected them.
+          - text:
+              de: Die Mittelmeerwelt zerfiel in drei Teile mit verschiedenen Herrschern.
+              en: The Mediterranean world split into three parts with different rulers.
+            correct: true
+            info:
+              de: Das ist ein Beleg für das Trennende in der Herrschaft.
+              en: This is evidence for what separated them in rule.
+          - text:
+              de: Jede Religion hat ein eigenes heiliges Buch und glaubt Verschiedenes über Jesus.
+              en: Each religion has its own holy book and believes different things about Jesus.
+            correct: true
+            info:
+              de: Das ist ein Beleg für das Trennende im Glauben.
+              en: This is evidence for what separated them in faith.
+          - text:
+              de: Das Mittelmeer gehörte immer zu einem einzigen Reich.
+              en: The Mediterranean always belonged to a single empire.
+            correct: false
+            info:
+              de: "Das stimmt nicht: Nach der Antike gab es drei Teile."
+              en: "That is not true: after ancient times there were three parts."
+      - type: single-choice
+        id: urteil-art
+        text:
+          de: Welche Art von Urteil ist die Antwort „Sie waren verbunden und getrennt“?
+          en: What kind of judgement is the answer “They were connected and separated”?
+        explanation:
+          de: Gute Urteile in der Geschichte nennen mehrere Seiten und stützen sich auf Belege.
+          en: Good judgements in history name several sides and rely on evidence.
+        options:
+          - text:
+              de: Ein Urteil, das beide Seiten nennt und abwägt
+              en: A judgement that names both sides and weighs them up
+            correct: true
+            info:
+              de: Es nennt Verbindendes und Trennendes. Beides hat Belege.
+              en: It names what connected and what separated. Both have evidence.
+          - text:
+              de: Ein Urteil, das nur das Trennende sieht
+              en: A judgement that sees only what separated them
+            correct: false
+            info:
+              de: Die Antwort nennt auch das Verbindende.
+              en: The answer also names what connected them.
+          - text:
+              de: Ein Urteil, das nur das Verbindende sieht
+              en: A judgement that sees only what connected them
+            correct: false
+            info:
+              de: Die Antwort nennt auch das Trennende.
+              en: The answer also names what separated them.

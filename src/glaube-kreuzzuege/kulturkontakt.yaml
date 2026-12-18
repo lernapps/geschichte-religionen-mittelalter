@@ -1,0 +1,237 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Voneinander lernen: Christen und Muslime"
+  en: "Learning from each other: Christians and Muslims"
+description:
+  de:
+    Wie Christen und Muslime im Mittelalter nicht nur kämpften, sondern auch Wissen, Waren und Wörter austauschten, zum
+    Beispiel in Toledo und Sizilien.
+  en:
+    How Christians and Muslims in the Middle Ages did not only fight but also exchanged knowledge, goods and words, for
+    example in Toledo and Sicily.
+competencies:
+  - kulturkontakt
+scope:
+  de:
+    "Kulturkontakt von Christen und Muslimen: Toledo nach 1085, Sizilien unter Normannen, Wörter aus dem Arabischen, indisch-arabische
+    Ziffern; Juden als Übersetzer. Gegenwartsbezug: Wörter und Dinge aus dem Arabischen. Nicht hier: Kreuzzüge, Konstantinopel."
+  en:
+    "Cultural contact of Christians and Muslims: Toledo after 1085, Sicily under the Normans, words from Arabic, Indian-Arabic
+    numerals; Jews as translators. Link to the present: words and things from Arabic. Not here: the Crusades, Constantinople."
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Mehr als Krieg
+      en: More than war
+    blocks:
+      - type: text
+        text:
+          de:
+            "Nach den Kreuzzügen denkt man oft nur an Krieg. Es gab aber auch **Kulturkontakt**: Menschen verschiedener Religionen
+            lernten voneinander. Auf dieser Seite siehst du Beispiele. Danach kannst du zeigen, dass Christen und Muslime nicht
+            nur gegeneinander kämpften."
+          en:
+            "After the Crusades people often think only of war. But there was also **cultural contact**: people of different
+            religions learned from each other. On this page you see examples. Afterwards you can show that Christians and Muslims
+            did not only fight each other."
+      - type: definition
+        term:
+          de: Kulturkontakt
+          en: Cultural contact
+        explanation:
+          de: Die Begegnung von Menschen verschiedener Kulturen, bei der sie Dinge, Wissen oder Wörter austauschen.
+          en: The encounter of people of different cultures in which they exchange things, knowledge or words.
+      - type: table
+        caption:
+          de: Wörter aus dem Arabischen
+          en: Words from Arabic
+        rowHeaders: true
+        rows:
+          - - de: Zucker
+              en: Sugar
+            - de: sukkar
+              en: sukkar
+          - - de: Algebra
+              en: Algebra
+            - de: al-dschabr, „das Einrenken“, ein Rechenverfahren
+              en: al-jabr, “the restoring”, a method of calculating
+          - - de: Ziffer
+              en: Cipher
+            - de: sifr, „null“
+              en: sifr, “zero”
+          - - de: Admiral
+              en: Admiral
+            - de: amir al-bahr, „Herrscher über das Meer“
+              en: amir al-bahr, “ruler of the sea”
+          - - de: Laute
+              en: Lute
+            - de: al-ud, ein Saiteninstrument
+              en: al-ud, a stringed instrument
+          - - de: Kaffee
+              en: Coffee
+            - de: qahwa
+              en: qahwa
+        header:
+          - de: Wort bei uns
+            en: Word in English or German
+          - de: Aus dem Arabischen
+            en: From Arabic
+  - type: section
+    id: orte
+    title:
+      de: Orte des Austauschs
+      en: Places of exchange
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Toledo in Spanien:** 1085 eroberten Christen die Stadt von muslimischen Herrschern. Dort lagen viele arabische Bücher. Gelehrte, darunter Christen, Juden und Muslime, übersetzten sie ins Lateinische. So kam Wissen über Medizin, Mathematik und Sterne nach Europa. Viele Bücher der Antike, etwa von Aristoteles, kamen über arabische Übersetzungen zurück.
+
+            **Sizilien:** Auf der Insel herrschten erst Araber, später Normannen. Am Hof von König Roger II. in Palermo arbeiteten Christen, Muslime und Juden zusammen. Ein arabischer Gelehrter, al-Idrisi, zeichnete für ihn eine Weltkarte.
+
+            **Zahlen:** Die Ziffern, mit denen wir rechnen, kamen aus Indien über die arabische Welt nach Europa. Der Italiener Fibonacci lernte sie bei Kaufleuten in Nordafrika kennen und schrieb 1202 ein Buch darüber.
+          en: |
+            **Toledo in Spain:** In 1085 Christians captured the city from Muslim rulers. Many Arabic books lay there. Scholars, among them Christians, Jews and Muslims, translated them into Latin. In this way knowledge of medicine, mathematics and the stars came to Europe. Many books of antiquity, for example by Aristotle, came back through Arabic translations.
+
+            **Sicily:** On the island first Arabs ruled, later Normans. At the court of King Roger II in Palermo Christians, Muslims and Jews worked together. An Arab scholar, al-Idrisi, drew a world map for him.
+
+            **Numbers:** The numerals we calculate with came from India via the Arab world to Europe. The Italian Fibonacci got to know them from merchants in North Africa and wrote a book about them in 1202.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: woerter-herkunft
+        text:
+          de: Welches deutsche Wort kommt aus welchem arabischen Wort?
+          en: Which German word comes from which Arabic word?
+        explanation:
+          de: Viele Wörter aus Handel, Wissenschaft und Alltag kommen aus dem Arabischen.
+          en: Many words from trade, science and daily life come from Arabic.
+        pairs:
+          - left:
+              de: Zucker
+              en: Sugar
+            right:
+              de: sukkar
+              en: sukkar
+          - left:
+              de: Admiral
+              en: Admiral
+            right:
+              de: amir al-bahr, Herrscher über das Meer
+              en: amir al-bahr, ruler of the sea
+          - left:
+              de: Ziffer
+              en: Cipher
+            right:
+              de: sifr, null
+              en: sifr, zero
+      - type: multiple-choice
+        id: toledo-beispiele
+        text:
+          de: Welche Beispiele zeigen Austausch zwischen Christen und Muslimen? Wähle alle richtigen aus.
+          en: Which examples show exchange between Christians and Muslims? Choose all that are right.
+        explanation:
+          de: Austausch gab es im Handel, in der Wissenschaft, in der Sprache und am Hof.
+          en: There was exchange in trade, science, language and at court.
+        options:
+          - text:
+              de: In Toledo wurden arabische Bücher ins Lateinische übersetzt.
+              en: In Toledo Arabic books were translated into Latin.
+            correct: true
+            info:
+              de: So kam Wissen nach Europa.
+              en: This is how knowledge came to Europe.
+          - text:
+              de: Am Hof in Palermo arbeiteten Christen, Muslime und Juden zusammen.
+              en: At the court in Palermo Christians, Muslims and Jews worked together.
+            correct: true
+            info:
+              de: Al-Idrisi zeichnete dort eine Weltkarte.
+              en: Al-Idrisi drew a world map there.
+          - text:
+              de: Die indisch-arabischen Ziffern kamen nach Europa.
+              en: The Indian-Arabic numerals came to Europe.
+            correct: true
+            info:
+              de: Fibonacci lernte sie in Nordafrika kennen.
+              en: Fibonacci got to know them in North Africa.
+          - text:
+              de: Es gab nie Handel zwischen Christen und Muslimen.
+              en: There was never any trade between Christians and Muslims.
+            correct: false
+            info:
+              de: Es gab regen Handel zwischen den Teilen der Mittelmeerwelt.
+              en: There was lively trade between the parts of the Mediterranean world.
+      - type: single-choice
+        id: toledo-was
+        text:
+          de: Was geschah in Toledo nach 1085?
+          en: What happened in Toledo after 1085?
+        explanation:
+          de: Toledo wurde ein Ort, an dem Wissen wanderte.
+          en: Toledo became a place where knowledge travelled.
+        options:
+          - text:
+              de: Arabische Bücher wurden ins Lateinische übersetzt.
+              en: Arabic books were translated into Latin.
+            correct: true
+            info:
+              de: Dadurch kam Wissen der Araber und der Antike nach Europa.
+              en: This brought knowledge of the Arabs and of antiquity to Europe.
+          - text:
+              de: Alle Muslime mussten die Stadt verlassen.
+              en: All Muslims had to leave the city.
+            correct: false
+            info:
+              de: Viele blieben, und Gelehrte verschiedener Religionen arbeiteten zusammen.
+              en: Many stayed, and scholars of different religions worked together.
+          - text:
+              de: Die Bibliothek wurde verbrannt.
+              en: The library was burnt.
+            correct: false
+            info:
+              de: Die Bücher wurden gerade genutzt und übersetzt.
+              en: The books were in fact used and translated.
+      - type: number
+        id: fibonacci-jahre
+        text:
+          de: Fibonacci schrieb 1202 sein Rechenbuch. Wie viele Jahre liegen zwischen 1085 (Toledo) und 1202?
+          en: Fibonacci wrote his book of calculation in 1202. How many years lie between 1085 (Toledo) and 1202?
+        explanation:
+          de: 1202 minus 1085 sind 117 Jahre.
+          en: 1202 minus 1085 is 117 years.
+        answer: 117
+        tolerance: 0
+        unit:
+          de: Jahre
+          en: years
+      - type: true-false
+        id: nur-krieg
+        text:
+          de: Christen und Muslime kämpften im Mittelalter nur gegeneinander.
+          en: Christians and Muslims in the Middle Ages only fought each other.
+        explanation:
+          de: Falsch. Es gab auch Handel, Verträge und Austausch von Wissen und Wörtern.
+          en: False. There was also trade, treaties and an exchange of knowledge and words.
+        answer: false
+  - type: section
+    id: heute
+    title:
+      de: Wörter und Dinge bei uns
+      en: Words and things around us
+    blocks:
+      - type: text
+        text:
+          de:
+            "Sammle Wörter und Dinge aus deiner Umgebung, die aus dem Arabischen oder über die arabische Welt zu uns kamen:
+            im Supermarkt, in der Küche, im Mathe-Heft. Schreibe sie auf und frage, wie sie zu uns kamen. Das zeigt: Austausch
+            geschah nicht nur im Mittelalter, er geht bis heute weiter."
+          en:
+            "Collect words and things around you that came from Arabic or through the Arab world: in the supermarket, in the
+            kitchen, in the maths book. Write them down and ask how they came to us. This shows that exchange did not only happen
+            in the Middle Ages; it goes on today."

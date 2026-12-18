@@ -1,0 +1,348 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Die Kreuzzüge: Ursachen und Verlauf"
+  en: "The Crusades: causes and course"
+description:
+  de: Warum Christen aus dem Westen zu Kreuzzügen aufbrachen und wie der erste Kreuzzug verlief.
+  en: Why Christians from the West set out on Crusades and how the First Crusade went.
+competencies:
+  - kreuzzuege
+scope:
+  de:
+    "Ursachen und Verlauf des ersten Kreuzzugs: Hilferuf von Byzanz, Aufruf des Papstes 1095, Ablass, Glaube, Land und Handel;
+    Weg bis Jerusalem 1099; Kreuzfahrerstaaten; Zerstrittenheit der Muslime. Nicht hier: die Eroberung Jerusalems im Einzelnen
+    (nächste Seiten), spätere Kreuzzüge."
+  en:
+    "Causes and course of the First Crusade: call for help from Byzantium, call of the pope in 1095, indulgence, faith,
+    land and trade; the way to Jerusalem in 1099; Crusader states; division among the Muslims. Not here: the capture of Jerusalem
+    in detail (next pages), later Crusades."
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Erst die Wege auf der Karte
+      en: The routes on the map first
+    blocks:
+      - type: text
+        text:
+          de:
+            Ein **Kreuzzug** war ein Kriegszug, zu dem die Kirche aufrief. Das Ziel war Jerusalem. Die Kämpfer trugen ein Kreuz
+            auf der Kleidung. Auf der Karte siehst du zwei Wege. Danach kannst du Ursachen und Verlauf des ersten Kreuzzugs erklären.
+          en:
+            A **Crusade** was a military expedition called for by the church. The goal was Jerusalem. The fighters wore a cross
+            on their clothes. On the map you see two routes. Afterwards you can explain causes and course of the First Crusade.
+      - type: labelled-figure
+        image: images/kreuzzug-wege.svg
+        alt:
+          de:
+            Karte des östlichen Mittelmeers mit Europa und Kleinasien. Eine durchgezogene Linie führt von Clermont (A) in Frankreich
+            über Konstantinopel (B) und Antiochia (C) nach Jerusalem (D). Eine gestrichelte Linie führt von Venedig (E) über das
+            Meer nach Konstantinopel.
+          en:
+            Map of the eastern Mediterranean with Europe and Asia Minor. A solid line leads from Clermont (A) in France via
+            Constantinople (B) and Antioch (C) to Jerusalem (D). A dashed line leads from Venice (E) across the sea to Constantinople.
+        caption:
+          de: Wege des ersten Kreuzzugs (durchgezogen) und des vierten Kreuzzugs (gestrichelt). Eigene Zeichnung nach Fachliteratur.
+          en: Routes of the First Crusade (solid) and the Fourth Crusade (dashed). Own drawing after the specialist literature.
+        legend: true
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        licence: CC0-1.0
+        labels:
+          - marker: A
+            x: 11.8
+            y: 21.1
+            text:
+              de: "Clermont: Aufruf des Papstes 1095"
+              en: "Clermont: call of the pope in 1095"
+          - marker: B
+            x: 74
+            y: 45.1
+            text:
+              de: Konstantinopel, die Hauptstadt von Byzanz
+              en: Constantinople, the capital of Byzantium
+          - marker: C
+            x: 91.3
+            y: 69.1
+            text:
+              de: Antiochia, 1098 erobert
+              en: Antioch, captured in 1098
+          - marker: D
+            x: 88.9
+            y: 91.1
+            text:
+              de: Jerusalem, 1099 erobert
+              en: Jerusalem, captured in 1099
+          - marker: E
+            x: 33.9
+            y: 23.1
+            text:
+              de: Venedig, Ausgangspunkt des vierten Kreuzzugs
+              en: Venice, starting point of the Fourth Crusade
+      - type: definition
+        term:
+          de: Kreuzzug
+          en: Crusade
+        explanation:
+          de: Ein Kriegszug, zu dem die Kirche aufrief, meist mit dem Ziel Jerusalem.
+          en: A military expedition called for by the church, mostly with Jerusalem as its goal.
+  - type: section
+    id: ursachen
+    title:
+      de: Warum zogen sie los?
+      en: Why did they set out?
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Hilferuf aus Byzanz:** Die Seldschuken, ein türkisches Volk, hatten 1071 das Heer von Byzanz besiegt und Kleinasien erobert. Der Kaiser in Konstantinopel bat 1095 den Papst um Hilfe.
+
+            **Aufruf des Papstes:** Urban II. rief 1095 in Clermont zum Kreuzzug auf. Er versprach: Wer zieht, dem werden Strafen für Sünden erlassen. Das heißt **Ablass**.
+
+            **Glaube:** Jerusalem ist die Stadt, in der Jesus lebte und starb. Viele wollten sie „befreien“ und dorthin pilgern.
+
+            **Weitere Gründe:** Ritter suchten Ruhm und Land. Italienische Städte wie Venedig und Genua hofften auf Handel. Auch Arme zogen mit, weil sie auf ein besseres Leben hofften.
+          en: |
+            **Call for help from Byzantium:** The Seljuks, a Turkish people, had defeated the army of Byzantium in 1071 and conquered Asia Minor. The emperor in Constantinople asked the pope for help in 1095.
+
+            **Call of the pope:** Urban II called for a Crusade at Clermont in 1095. He promised that those who went would have their punishments for sins remitted. This is called **indulgence**.
+
+            **Faith:** Jerusalem is the city where Jesus lived and died. Many wanted to “free” it and to make a pilgrimage there.
+
+            **Other reasons:** Knights sought fame and land. Italian cities like Venice and Genoa hoped for trade. Poor people joined too because they hoped for a better life.
+      - type: definition
+        term:
+          de: Ablass
+          en: Indulgence
+        explanation:
+          de: Das Versprechen der Kirche, dass Strafen für Sünden erlassen werden.
+          en: The promise of the church that punishments for sins are remitted.
+      - type: quote
+        text:
+          de:
+            "Der Papst rief die Ritter auf: Statt gegeneinander zu kämpfen, sollten sie den Christen im Osten helfen und Jerusalem
+            gewinnen. Wer dabei sterbe, dem würden seine Sünden vergeben."
+          en:
+            "The pope called on the knights: instead of fighting each other, they should help the Christians in the East and
+            win Jerusalem. Whoever died in doing so would have his sins forgiven."
+        origin:
+          author:
+            de: Fulcher von Chartres, Priester
+            en: Fulcher of Chartres, priest
+          work:
+            de: Geschichte des Zugs nach Jerusalem (Nacherzählung, nicht wörtlich)
+            en: History of the Expedition to Jerusalem (retelling, not word for word)
+          year:
+            de: um 1100 bis 1127
+            en: about 1100 to 1127
+        source:
+          de: Nacherzählung nach Fulcher von Chartres, Historia Hierosolymitana; die Fassungen der Rede unterscheiden sich
+          en: Retelling after Fulcher of Chartres, Historia Hierosolymitana; the versions of the speech differ
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zur Rede von Clermont
+          en: Source card for the speech at Clermont
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Eine Aufzeichnung der Rede des Papstes in Clermont.
+              en: A record of the pope’s speech at Clermont.
+          - - de: Wer?
+              en: Who?
+            - de: Fulcher von Chartres, ein Priester, der beim Aufruf dabei war oder kurz danach schrieb.
+              en: Fulcher of Chartres, a priest who was there or wrote soon after.
+          - - de: Wann?
+              en: When?
+            - de: Einige Jahre nach 1095. Mehrere Fassungen der Rede sind erhalten, sie unterscheiden sich.
+              en: Some years after 1095. Several versions of the speech survive and they differ.
+          - - de: Für wen?
+              en: For whom?
+            - de: Für christliche Leser im Westen.
+              en: For Christian readers in the West.
+          - - de: Warum?
+              en: Why?
+            - de: Er wollte erzählen, wie der Zug begann, und ihn als gottgewollt zeigen.
+              en: He wanted to tell how the expedition began and to show it as willed by God.
+          - - de: Überrest oder Tradition?
+              en: Unintentional or intentional?
+            - de: "Tradition: eine absichtlich verfasste Chronik."
+              en: "Intentional: a chronicle written on purpose."
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+  - type: section
+    id: verlauf
+    title:
+      de: Der erste Kreuzzug
+      en: The First Crusade
+    blocks:
+      - type: text
+        text:
+          de: |
+            1096 brachen mehrere Heere auf. Sie zogen über Land nach Konstantinopel und dann durch Kleinasien. Sie eroberten Nikaia und 1098 Antiochia. Am 15. Juli 1099 nahmen sie Jerusalem ein. Dort und an der Küste gründeten sie **Kreuzfahrerstaaten**.
+
+            Sie hatten Erfolg, weil die Muslime zerstritten waren. Seldschuken und die Fatimiden in Ägypten standen gegeneinander.
+          en: |
+            In 1096 several armies set out. They went overland to Constantinople and then through Asia Minor. They captured Nicaea and, in 1098, Antioch. On 15 July 1099 they took Jerusalem. There and on the coast they founded **Crusader states**.
+
+            They succeeded because the Muslims were divided. The Seljuks and the Fatimids in Egypt were against each other.
+      - type: definition
+        term:
+          de: Kreuzfahrerstaaten
+          en: Crusader states
+        explanation:
+          de:
+            Die christlichen Herrschaften, die Kreuzfahrer nach 1099 an der Ostküste des Mittelmeers gründeten, zum Beispiel
+            das Königreich Jerusalem.
+          en:
+            The Christian territories that Crusaders founded after 1099 on the eastern shore of the Mediterranean, for example
+            the Kingdom of Jerusalem.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: wege-erkennen
+        text:
+          de: Welcher Buchstabe auf der Karte gehört zu welchem Ort? Die Karte zeigt die Wege der Kreuzzüge.
+          en: Which letter on the map belongs to which place? The map shows the routes of the Crusades.
+        material:
+          - type: labelled-figure
+            image: images/kreuzzug-wege.svg
+            alt:
+              de:
+                Karte des östlichen Mittelmeers mit Europa und Kleinasien. Eine durchgezogene Linie führt von Clermont (A) in
+                Frankreich über Konstantinopel (B) und Antiochia (C) nach Jerusalem (D). Eine gestrichelte Linie führt von Venedig
+                (E) über das Meer nach Konstantinopel.
+              en:
+                Map of the eastern Mediterranean with Europe and Asia Minor. A solid line leads from Clermont (A) in France via
+                Constantinople (B) and Antioch (C) to Jerusalem (D). A dashed line leads from Venice (E) across the sea to Constantinople.
+            caption:
+              de: Wege des ersten Kreuzzugs (durchgezogen) und des vierten Kreuzzugs (gestrichelt). Eigene Zeichnung nach Fachliteratur.
+              en: Routes of the First Crusade (solid) and the Fourth Crusade (dashed). Own drawing after the specialist literature.
+            legend: false
+            source:
+              de: eigene Zeichnung
+              en: own drawing
+            licence: CC0-1.0
+            labels:
+              - marker: A
+                x: 11.8
+                y: 21.1
+                text:
+                  de: "Clermont: Aufruf des Papstes 1095"
+                  en: "Clermont: call of the pope in 1095"
+              - marker: B
+                x: 74
+                y: 45.1
+                text:
+                  de: Konstantinopel, die Hauptstadt von Byzanz
+                  en: Constantinople, the capital of Byzantium
+              - marker: C
+                x: 91.3
+                y: 69.1
+                text:
+                  de: Antiochia, 1098 erobert
+                  en: Antioch, captured in 1098
+              - marker: D
+                x: 88.9
+                y: 91.1
+                text:
+                  de: Jerusalem, 1099 erobert
+                  en: Jerusalem, captured in 1099
+              - marker: E
+                x: 33.9
+                y: 23.1
+                text:
+                  de: Venedig, Ausgangspunkt des vierten Kreuzzugs
+                  en: Venice, starting point of the Fourth Crusade
+        explanation:
+          de: Die Karte zeigt den Weg von Clermont über Konstantinopel und Antiochia nach Jerusalem.
+          en: The map shows the way from Clermont via Constantinople and Antioch to Jerusalem.
+        pairsFrom: material
+        distractors:
+          - de: Rom
+            en: Rome
+      - type: ordering
+        id: kreuzzug-ablauf
+        text:
+          de: Bringe den Ablauf des ersten Kreuzzugs in die richtige Reihenfolge, das früheste zuerst.
+          en: Put the course of the First Crusade in the right order, the earliest first.
+        explanation:
+          de: 1095 der Aufruf, 1096 der Aufbruch, 1098 Antiochia, 1099 Jerusalem.
+          en: 1095 the call, 1096 the departure, 1098 Antioch, 1099 Jerusalem.
+        items:
+          - de: Der Papst ruft in Clermont zum Kreuzzug auf
+            en: The pope calls for a Crusade at Clermont
+          - de: Die Heere erreichen Konstantinopel
+            en: The armies reach Constantinople
+          - de: Die Kreuzfahrer erobern Antiochia
+            en: The Crusaders capture Antioch
+          - de: Die Kreuzfahrer erobern Jerusalem
+            en: The Crusaders capture Jerusalem
+      - type: multiple-choice
+        id: kreuzzug-ursachen
+        text:
+          de: Welche Ursachen hatte der erste Kreuzzug? Wähle alle richtigen aus.
+          en: What causes did the First Crusade have? Choose all that are right.
+        explanation:
+          de: "Mehrere Ursachen wirkten zusammen: Hilferuf, Glaube, Ablass und Hoffnung auf Land und Handel."
+          en: "Several causes worked together: call for help, faith, indulgence and hope for land and trade."
+        options:
+          - text:
+              de: Der Kaiser von Byzanz bat den Westen um Hilfe.
+              en: The emperor of Byzantium asked the West for help.
+            correct: true
+            info:
+              de: Die Seldschuken hatten Byzanz große Gebiete abgenommen.
+              en: The Seljuks had taken large areas from Byzantium.
+          - text:
+              de: Der Papst versprach den Ablass für Sünden.
+              en: The pope promised indulgence for sins.
+            correct: true
+            info:
+              de: Das machte den Zug für viele Gläubige wichtig.
+              en: This made the expedition important for many believers.
+          - text:
+              de: Jerusalem war für Christen ein heiliger Ort.
+              en: Jerusalem was a holy place for Christians.
+            correct: true
+            info:
+              de: Viele wollten dorthin pilgern oder die Stadt gewinnen.
+              en: Many wanted to make a pilgrimage there or win the city.
+          - text:
+              de: Die Muslime hatten zuerst Frankreich überfallen.
+              en: The Muslims had first attacked France.
+            correct: false
+            info:
+              de: Das stimmt nicht. Der Kreuzzug war kein Gegenschlag auf einen Überfall auf Frankreich.
+              en: That is not true. The Crusade was not a reply to an attack on France.
+      - type: number
+        id: clermont-jerusalem
+        text:
+          de: Der Papst rief 1095 zum Kreuzzug auf. Jerusalem wurde 1099 erobert. Wie viele Jahre liegen dazwischen?
+          en: The pope called for the Crusade in 1095. Jerusalem was captured in 1099. How many years lie between?
+        explanation:
+          de: 1099 minus 1095 sind 4 Jahre.
+          en: 1099 minus 1095 is 4 years.
+        answer: 4
+        tolerance: 0
+        unit:
+          de: Jahre
+          en: years
+      - type: true-false
+        id: nur-ritter
+        text:
+          de: Am ersten Kreuzzug nahmen nur Ritter teil.
+          en: Only knights took part in the First Crusade.
+        explanation:
+          de: Falsch. Auch Bauern, Arme und Frauen zogen mit. Viele kamen unterwegs durch Hunger und Krankheit um.
+          en: False. Peasants, poor people and women went too. Many died on the way from hunger and illness.
+        answer: false

@@ -1,0 +1,401 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Jerusalem 1099: Christliche und muslimische Quellen"
+  en: "Jerusalem 1099: Christian and Muslim sources"
+description:
+  de:
+    "Die Eroberung Jerusalems durch die Kreuzfahrer im Jahr 1099, erzählt aus zwei Sichten: einem christlichen und einem
+    muslimischen Bericht."
+  en: "The capture of Jerusalem by the Crusaders in 1099, told from two views: a Christian and a Muslim report."
+competencies:
+  - kreuzzuege
+scope:
+  de:
+    "Die Eroberung Jerusalems 1099 aus einem christlichen Bericht (Raimund von Aguilers) und einem muslimischen Bericht
+    (Ibn al-Athir): Quellenkärtchen, Sicht und Zeitabstand. Nicht hier: jüdische und byzantinische Sicht (nächste Seite)."
+  en:
+    "The capture of Jerusalem in 1099 from a Christian report (Raymond of Aguilers) and a Muslim report (Ibn al-Athir):
+    source cards, view and time gap. Not here: Jewish and Byzantine views (next page)."
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Ereignis, viele Berichte
+      en: One event, many reports
+    blocks:
+      - type: text
+        text:
+          de:
+            "Im Juli 1099 nahmen die Kreuzfahrer Jerusalem ein. Dieses Ereignis erzählten später Menschen aus ganz verschiedenen
+            Gruppen. Hier liest du zwei Berichte. Auf der nächsten Seite kommen zwei weitere dazu. Du lernst: Wer etwas erzählt,
+            erzählt es aus seiner Sicht. Die Karte zeigt, wo Jerusalem liegt."
+          en:
+            "In July 1099 the Crusaders took Jerusalem. People from very different groups told about this event later. Here
+            you read two reports. On the next page two more follow. You learn: whoever tells something tells it from their point
+            of view. The map shows where Jerusalem lies."
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte:
+            data: mittelmeer-grundkarte
+          gebiete:
+            data: mittelalter-gebiete
+          orte:
+            data: mittelalter-orte
+          start: s1100
+          staende:
+            - id: s750
+              name:
+                de: Um 750
+                en: About 750
+              gebiete:
+                - lat750
+                - byz750
+                - isl750
+              orte:
+                - rom
+                - konstantinopel
+                - damaskus
+                - jerusalem
+              satz:
+                de: "Um 750: Jerusalem liegt in der islamischen Welt."
+                en: "About 750: Jerusalem lies in the Islamic world."
+            - id: s1100
+              name:
+                de: Um 1100
+                en: About 1100
+              gebiete:
+                - lat1100
+                - byz1100
+                - isl1100
+                - kreuz1100
+              orte:
+                - rom
+                - konstantinopel
+                - jerusalem
+                - antiochia
+                - edessa
+                - tripolis
+                - kairo
+              satz:
+                de: "Um 1100: An der Küste im Osten sind die Kreuzfahrerstaaten entstanden. Jerusalem gehört dazu."
+                en: "About 1100: On the eastern coast the Crusader states have arisen. Jerusalem belongs to them."
+              ausschnitt:
+                west: 28
+                ost: 45
+                sued: 28.5
+                nord: 40.5
+          texte:
+            staende:
+              de: Stand der Karte
+              en: Stage of the map
+            gebiete:
+              de: "Gebiete:"
+              en: "Areas:"
+            orte:
+              de: "Orte:"
+              en: "Places:"
+            neu:
+              de: "Neu:"
+              en: "New:"
+            neuLegende:
+              de: "Neu:"
+              en: "New:"
+            schmal:
+              de: Die Kürzel stehen in der Karte, die Namen in der Liste.
+              en: The letters are in the map, the names in the list.
+            karte:
+              de: Karte der Kreuzfahrerstaaten.
+              en: Map of the Crusader states.
+        nojs:
+          de:
+            Karte um 750 und um 1100 mit Ausschnitt des östlichen Mittelmeers. Um 1100 gibt es an der Küste die Kreuzfahrerstaaten
+            mit Jerusalem, Antiochia, Edessa und Tripolis.
+          en:
+            Map about 750 and about 1100 showing the eastern Mediterranean. About 1100 there are Crusader states on the coast
+            with Jerusalem, Antioch, Edessa and Tripoli.
+  - type: section
+    id: christlich
+    title:
+      de: Ein christlicher Bericht
+      en: A Christian report
+    blocks:
+      - type: text
+        text:
+          de:
+            Raimund von Aguilers war Priester im Heer der Kreuzfahrer. Er schrieb seinen Bericht kurz nach 1099. Hier ist eine
+            Nacherzählung seiner Worte.
+          en:
+            Raymond of Aguilers was a priest in the army of the Crusaders. He wrote his report soon after 1099. Here is a retelling
+            of his words.
+      - type: quote
+        text:
+          de:
+            Im Bezirk des alten Tempels sei das Blut so hoch gestanden, dass die Reiter es bis zu den Knien gespürt hätten.
+            Er nennt das ein gerechtes und wunderbares Urteil Gottes, weil an diesem Ort so lange der Glaube der Gegner geherrscht
+            habe.
+          en:
+            In the area of the old Temple, he says, the blood stood so high that riders felt it up to their knees. He calls
+            this a just and wonderful judgement of God, because the faith of the opponents had ruled in this place for so long.
+        origin:
+          author:
+            de: Raimund von Aguilers
+            en: Raymond of Aguilers
+          work:
+            de: Geschichte der Franken, die Jerusalem eroberten (Nacherzählung, nicht wörtlich)
+            en: History of the Franks Who Captured Jerusalem (retelling, not word for word)
+          year:
+            de: um 1100
+            en: about 1100
+        source:
+          de: Nacherzählung nach Raimund von Aguilers, Historia Francorum qui ceperunt Iherusalem
+          en: Retelling after Raymond of Aguilers, Historia Francorum qui ceperunt Iherusalem
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Raimund von Aguilers
+          en: Source card for Raymond of Aguilers
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Bericht über die Eroberung Jerusalems.
+              en: A report on the capture of Jerusalem.
+          - - de: Wer?
+              en: Who?
+            - de: Raimund von Aguilers, Priester im Kreuzfahrerheer, Augenzeuge.
+              en: Raymond of Aguilers, priest in the Crusader army, eyewitness.
+          - - de: Wann?
+              en: When?
+            - de: Kurz nach 1099.
+              en: Soon after 1099.
+          - - de: Für wen?
+              en: For whom?
+            - de: Für christliche Leser im Westen.
+              en: For Christian readers in the West.
+          - - de: Warum?
+              en: Why?
+            - de: Er wollte den Sieg als Willen Gottes zeigen und den Kreuzzug rechtfertigen.
+              en: He wanted to show the victory as God’s will and to justify the Crusade.
+          - - de: Überrest oder Tradition?
+              en: Unintentional or intentional?
+            - de: "Tradition: eine absichtlich geschriebene Chronik. Das Bild vom Blut ist wohl übertrieben."
+              en: "Intentional: a chronicle written on purpose. The picture of the blood is probably exaggerated."
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+  - type: section
+    id: muslimisch
+    title:
+      de: Ein muslimischer Bericht
+      en: A Muslim report
+    blocks:
+      - type: text
+        text:
+          de:
+            Ibn al-Athir war ein arabischer Geschichtsschreiber aus Mosul. Er schrieb gut hundert Jahre nach den Ereignissen.
+            Er war also kein Augenzeuge.
+          en:
+            Ibn al-Athir was an Arab historian from Mosul. He wrote more than a hundred years after the events. So he was not
+            an eyewitness.
+      - type: quote
+        text:
+          de:
+            Die Franken eroberten die Stadt. Eine Woche lang töteten sie Muslime. In der al-Aqsa-Moschee, so schreibt er, hätten
+            sie sehr viele Menschen umgebracht, auch Gelehrte und Fromme. Die Frommen hätten gebetet, und viele hätten Zuflucht
+            gesucht. Dann hätten die Franken die Schätze genommen.
+          en:
+            The Franks captured the city. For a week they killed Muslims. In the al-Aqsa mosque, he writes, they killed very
+            many people, including scholars and pious men. The pious had been praying, and many had sought refuge. Then the Franks
+            took the treasures.
+        origin:
+          author:
+            de: Ibn al-Athir
+            en: Ibn al-Athir
+          work:
+            de: Die vollständige Geschichte (Nacherzählung, nicht wörtlich)
+            en: The Complete History (retelling, not word for word)
+          year:
+            de: um 1230
+            en: about 1230
+        source:
+          de: Nacherzählung nach Ibn al-Athir, al-Kamil fi t-ta’rikh
+          en: Retelling after Ibn al-Athir, al-Kamil fi t-ta’rikh
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Ibn al-Athir
+          en: Source card for Ibn al-Athir
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Bericht über die Eroberung Jerusalems in einer großen Weltgeschichte.
+              en: A report on the capture of Jerusalem in a large world history.
+          - - de: Wer?
+              en: Who?
+            - de: Ibn al-Athir, Geschichtsschreiber aus Mosul, kein Augenzeuge.
+              en: Ibn al-Athir, historian from Mosul, not an eyewitness.
+          - - de: Wann?
+              en: When?
+            - de: Um 1230, etwa 130 Jahre danach.
+              en: About 1230, some 130 years later.
+          - - de: Für wen?
+              en: For whom?
+            - de: Für muslimische Leser, um die Geschichte der Muslime zu erzählen.
+              en: For Muslim readers, to tell the history of the Muslims.
+          - - de: Warum?
+              en: Why?
+            - de: Er wollte zeigen, wie die Muslime verloren, weil sie uneins waren, und zum Widerstand ermutigen.
+              en: He wanted to show how the Muslims lost because they were disunited, and to encourage resistance.
+          - - de: Überrest oder Tradition?
+              en: Unintentional or intentional?
+            - de: "Tradition: ein später verfasstes Geschichtswerk. Seine hohe Opferzahl halten Historiker für übertrieben."
+              en: "Intentional: a history written later. Historians think his high number of victims is exaggerated."
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+      - type: note
+        title:
+          de: Merke
+          en: Remember
+        blocks:
+          - type: text
+            text:
+              de:
+                "Beide Berichte sind Quellen. Beide erzählen von Gewalt. Sie sagen aber nicht dasselbe über den Sinn: Der eine
+                sieht Gottes Urteil, der andere eine Niederlage der Muslime. Wer schreibt, schreibt für seine Leser."
+              en:
+                "Both reports are sources. Both tell of violence. But they do not say the same about its meaning: one sees God’s
+                judgement, the other a defeat of the Muslims. Whoever writes, writes for their readers."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: quelle-sicht
+        text:
+          de: Ordne jeder Quelle zu, aus welcher Sicht sie erzählt.
+          en: Match each source to the view from which it is told.
+        explanation:
+          de: Der Name der Quelle sagt oft schon etwas über die Sicht.
+          en: The name of the source often already says something about the view.
+        pairs:
+          - left:
+              de: Raimund von Aguilers
+              en: Raymond of Aguilers
+            right:
+              de: Christlich, Teilnehmer im Kreuzfahrerheer
+              en: Christian, a participant in the Crusader army
+          - left:
+              de: Ibn al-Athir
+              en: Ibn al-Athir
+            right:
+              de: Muslimisch, Geschichtsschreiber aus Mosul
+              en: Muslim, historian from Mosul
+        distractors:
+          - de: Byzantinisch, Kaiserin in Konstantinopel
+            en: Byzantine, empress in Constantinople
+      - type: single-choice
+        id: augenzeuge
+        text:
+          de: Wer war ein Augenzeuge der Eroberung Jerusalems?
+          en: Who was an eyewitness of the capture of Jerusalem?
+        explanation:
+          de: Ein Augenzeuge war dabei. Das macht seinen Bericht nahe, aber nicht neutral.
+          en: An eyewitness was there. This makes the report close, but not neutral.
+        options:
+          - text:
+              de: Raimund von Aguilers
+              en: Raymond of Aguilers
+            correct: true
+            info:
+              de: Er war Priester im Kreuzfahrerheer und schrieb kurz danach.
+              en: He was a priest in the Crusader army and wrote soon after.
+          - text:
+              de: Ibn al-Athir
+              en: Ibn al-Athir
+            correct: false
+            info:
+              de: Er schrieb gut hundert Jahre später.
+              en: He wrote more than a hundred years later.
+          - text:
+              de: Wir selbst
+              en: We ourselves
+            correct: false
+            info:
+              de: Wir kennen die Eroberung nur aus Quellen und Darstellungen.
+              en: We know the capture only from sources and accounts.
+      - type: multiple-choice
+        id: berichte-unterschiede
+        text:
+          de: Warum unterscheiden sich die beiden Berichte? Wähle alle richtigen aus.
+          en: Why do the two reports differ? Choose all that are right.
+        explanation:
+          de: Autor, Zeit und Leser prägen einen Bericht. Darum vergleicht man mehrere Quellen.
+          en: Author, time and readers shape a report. That is why several sources are compared.
+        options:
+          - text:
+              de: Die Autoren gehörten zu verschiedenen Religionen und Gruppen.
+              en: The authors belonged to different religions and groups.
+            correct: true
+            info:
+              de: Wer zu einer Seite gehört, sieht oft mit ihren Augen.
+              en: Whoever belongs to one side often sees through its eyes.
+          - text:
+              de: Sie schrieben zu verschiedenen Zeiten.
+              en: They wrote at different times.
+            correct: true
+            info:
+              de: Einer schrieb kurz danach, der andere erst viel später.
+              en: One wrote soon after, the other much later.
+          - text:
+              de: Sie wollten verschiedene Leser erreichen.
+              en: They wanted to reach different readers.
+            correct: true
+            info:
+              de: Die Absicht prägt, was erzählt wird.
+              en: The intention shapes what is told.
+          - text:
+              de: Einer von beiden hat die Stadt nie gesehen und deshalb gelogen.
+              en: One of them never saw the city and therefore lied.
+            correct: false
+            info:
+              de: Das lässt sich so nicht sagen. Auch ein späterer Bericht kann auf Zeugen beruhen. Man prüft solche Berichte.
+              en: That cannot be said like this. A later report can also rest on witnesses. Such reports are checked.
+      - type: true-false
+        id: zahl-uebertrieben
+        text:
+          de: Eine Zahl in einem alten Bericht ist immer genau richtig.
+          en: A number in an old report is always exactly right.
+        explanation:
+          de:
+            Falsch. Alte Zahlen sind oft Schätzungen oder sollen etwas zeigen. Historiker prüfen sie, wie die hohe Zahl bei
+            Ibn al-Athir.
+          en:
+            False. Old numbers are often estimates or are meant to show something. Historians check them, like the high number
+            in Ibn al-Athir.
+        answer: false
+      - type: ordering
+        id: berichte-zeit
+        text:
+          de:
+            Die Berichte entstanden zu verschiedenen Zeiten. Bringe die Ereignisse in die richtige Reihenfolge, das früheste
+            zuerst.
+          en: The reports arose at different times. Put the events in the right order, the earliest first.
+        explanation:
+          de: 1099 die Eroberung, kurz danach Raimunds Bericht, um 1230 das Werk von Ibn al-Athir.
+          en: 1099 the capture, soon after Raymond’s report, about 1230 the work of Ibn al-Athir.
+        items:
+          - de: Kreuzfahrer erobern Jerusalem
+            en: Crusaders capture Jerusalem
+          - de: Raimund schreibt seinen Bericht
+            en: Raymond writes his report
+          - de: Ibn al-Athir schreibt sein Geschichtswerk
+            en: Ibn al-Athir writes his history

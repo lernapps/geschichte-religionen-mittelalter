@@ -1,0 +1,247 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Kreuzzüge: Verlauf und Folgen"
+  en: "Crusades: course and consequences"
+description:
+  de:
+    "Wie es nach 1099 weiterging: Saladin, der vierte Kreuzzug, der Vertrag von 1229, das Ende 1291 und die Folgen für alle
+    Seiten."
+  en:
+    "What happened after 1099: Saladin, the Fourth Crusade, the treaty of 1229, the end in 1291 and the consequences for
+    all sides."
+competencies:
+  - kreuzzuege
+scope:
+  de:
+    "Verlauf nach 1099 und Folgen der Kreuzzüge: Saladin 1187, vierter Kreuzzug 1204, Vertrag 1229, Ende 1291; Folgen für
+    Handelsstädte, Byzanz, Juden und die Menschen im Osten. Nicht hier: kultureller Austausch (nächste Seite)."
+  en:
+    "Course after 1099 and consequences of the Crusades: Saladin 1187, Fourth Crusade 1204, treaty 1229, end 1291; consequences
+    for trading cities, Byzantium, Jews and people in the East. Not here: cultural exchange (next page)."
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Was kam nach 1099?
+      en: What came after 1099?
+    blocks:
+      - type: text
+        text:
+          de:
+            Der erste Kreuzzug blieb nicht der einzige. Insgesamt gab es bis 1291 mehrere. Danach verschwanden die Kreuzfahrerstaaten.
+            Auf dieser Seite lernst du die wichtigsten Stationen und Folgen. Danach kannst du sagen, was die Kreuzzüge verändert
+            haben.
+          en:
+            The First Crusade was not the only one. In total there were several until 1291. Afterwards the Crusader states disappeared.
+            On this page you learn the most important stations and consequences. Afterwards you can say what the Crusades changed.
+      - type: table
+        caption:
+          de: Stationen der Kreuzzüge
+          en: Stations of the Crusades
+        rowHeaders: true
+        rows:
+          - - de: "1099"
+              en: "1099"
+            - de: Kreuzfahrer erobern Jerusalem.
+              en: Crusaders capture Jerusalem.
+          - - de: "1187"
+              en: "1187"
+            - de: Der muslimische Herrscher Saladin gewinnt Jerusalem zurück.
+              en: The Muslim ruler Saladin wins Jerusalem back.
+          - - de: "1204"
+              en: "1204"
+            - de: Beim vierten Kreuzzug plündern Kreuzfahrer das christliche Konstantinopel.
+              en: On the Fourth Crusade Crusaders sack the Christian city of Constantinople.
+          - - de: "1229"
+              en: "1229"
+            - de: Kaiser Friedrich II. erhält Jerusalem durch einen Vertrag, ohne Schlacht.
+              en: Emperor Frederick II gets Jerusalem by treaty, without a battle.
+          - - de: "1291"
+              en: "1291"
+            - de: Die Muslime erobern Akkon, die letzte große Stadt der Kreuzfahrer.
+              en: The Muslims capture Acre, the last large city of the Crusaders.
+        header:
+          - de: Jahr
+            en: Year
+          - de: Was geschah?
+            en: What happened?
+  - type: section
+    id: stationen
+    title:
+      de: Drei Wendepunkte
+      en: Three turning points
+    blocks:
+      - type: text
+        text:
+          de: |
+            **1187, Saladin:** Saladin einte große Teile der Muslime. Er besiegte die Kreuzfahrer bei Hattin und gewann Jerusalem zurück. Nach muslimischen Berichten und christlichen Chroniken ging er mit den Besiegten milder um als die Kreuzfahrer 1099. Er ließ Juden wieder in die Stadt.
+
+            **1204, der vierte Kreuzzug:** Die Heere wollten nach Ägypten. Venedig stellte die Schiffe, aber die Kreuzfahrer konnten nicht zahlen. Sie halfen Venedig, eine Stadt zu erobern, und griffen dann Konstantinopel an. Sie plünderten die größte christliche Stadt des Ostens. Byzanz wurde sehr geschwächt.
+
+            **1229, ein Vertrag:** Friedrich II. verhandelte mit dem ägyptischen Sultan al-Kamil. Jerusalem kam durch einen Vertrag an die Christen, ohne Kampf. Beide Seiten hatten Gründe zu verhandeln. Viele auf beiden Seiten waren damit unzufrieden.
+          en: |
+            **1187, Saladin:** Saladin united large parts of the Muslims. He defeated the Crusaders at Hattin and won Jerusalem back. According to Muslim and Christian chronicles he treated the defeated more mildly than the Crusaders had in 1099. He let Jews return to the city.
+
+            **1204, the Fourth Crusade:** The armies wanted to go to Egypt. Venice provided the ships, but the Crusaders could not pay. They helped Venice to capture a city and then attacked Constantinople. They plundered the largest Christian city of the East. Byzantium was badly weakened.
+
+            **1229, a treaty:** Frederick II negotiated with the Egyptian sultan al-Kamil. Jerusalem came to the Christians by treaty, without fighting. Both sides had reasons to negotiate. Many on both sides were unhappy with it.
+      - type: note
+        title:
+          de: Merke
+          en: Remember
+        blocks:
+          - type: text
+            text:
+              de:
+                Die Kreuzzüge waren nicht nur Krieg zwischen Christen und Muslimen. Es gab Verträge. Es gab Streit unter Christen,
+                wie 1204, und Streit unter Muslimen.
+              en:
+                The Crusades were not only war between Christians and Muslims. There were treaties. There were quarrels among
+                Christians, as in 1204, and quarrels among Muslims.
+  - type: section
+    id: folgen
+    title:
+      de: Folgen
+      en: Consequences
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Für Europa:** Italienische Handelsstädte wie Venedig und Genua wurden reich. Waren aus dem Osten wie Gewürze, Zucker und Seide kamen häufiger nach Westen. Ritterorden wie die Templer und die Johanniter entstanden.
+
+            **Für Byzanz:** Seit 1204 war das Reich schwächer.
+
+            **Für Juden:** 1096 trafen Angriffe die Gemeinden im Rheinland. Das Misstrauen gegen Juden wuchs.
+
+            **Für Muslime und Christen im Osten:** Es gab Kriege, aber auch Handel und Verträge. Das Misstrauen blieb lange.
+          en: |
+            **For Europe:** Italian trading cities such as Venice and Genoa became rich. Goods from the East such as spices, sugar and silk came more often to the West. Orders of knights such as the Templars and the Hospitallers arose.
+
+            **For Byzantium:** From 1204 the empire was weaker.
+
+            **For Jews:** In 1096 attacks hit the communities in the Rhineland. Mistrust of Jews grew.
+
+            **For Muslims and Christians in the East:** There were wars, but also trade and treaties. Mistrust remained for a long time.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: ordering
+        id: kreuzzug-stationen
+        text:
+          de: Bringe die Stationen der Kreuzzüge in die richtige Reihenfolge, die früheste zuerst.
+          en: Put the stations of the Crusades in the right order, the earliest first.
+        explanation:
+          de: "1099, 1187, 1204, 1229 und 1291: Die Kreuzfahrer gewannen und verloren Jerusalem, und 1291 endete ihre Herrschaft."
+          en: "1099, 1187, 1204, 1229 and 1291: the Crusaders won and lost Jerusalem, and in 1291 their rule ended."
+        items:
+          - de: Kreuzfahrer erobern Jerusalem
+            en: Crusaders capture Jerusalem
+          - de: Saladin gewinnt Jerusalem zurück
+            en: Saladin wins Jerusalem back
+          - de: Kreuzfahrer plündern Konstantinopel
+            en: Crusaders sack Constantinople
+          - de: Friedrich II. erhält Jerusalem durch einen Vertrag
+            en: Frederick II gets Jerusalem by treaty
+          - de: Akkon fällt
+            en: Acre falls
+      - type: number
+        id: jerusalem-dauer
+        text:
+          de: Jerusalem war von 1099 bis 1187 in der Hand der Kreuzfahrer. Wie viele Jahre waren das?
+          en: Jerusalem was in the hands of the Crusaders from 1099 to 1187. How many years was that?
+        explanation:
+          de: 1187 minus 1099 sind 88 Jahre.
+          en: 1187 minus 1099 is 88 years.
+        answer: 88
+        tolerance: 0
+        unit:
+          de: Jahre
+          en: years
+        mistakes:
+          - answer: 98
+            message:
+              de: Du hast die Zehnerstelle falsch abgezogen. Rechne 1187 minus 1099 noch einmal Schritt für Schritt.
+              en: You subtracted the tens place wrongly. Work out 1187 minus 1099 again step by step.
+          - answer: 87
+            message:
+              de: "Fast: Es fehlt ein Jahr. Zähle noch einmal nach."
+              en: "Nearly: one year is missing. Count again."
+      - type: single-choice
+        id: vierter-kreuzzug
+        text:
+          de: Was geschah beim vierten Kreuzzug 1204?
+          en: What happened on the Fourth Crusade in 1204?
+        explanation:
+          de: "Der vierte Kreuzzug zeigt: Kreuzzüge trafen auch Christen. Venedigs Interessen spielten eine große Rolle."
+          en: The Fourth Crusade shows that Crusades hit Christians, too. The interests of Venice played a large role.
+        options:
+          - text:
+              de: Kreuzfahrer plünderten die christliche Stadt Konstantinopel.
+              en: Crusaders plundered the Christian city of Constantinople.
+            correct: true
+            info:
+              de: Das geschah, obwohl der Kreuzzug ursprünglich Ägypten treffen sollte.
+              en: This happened although the Crusade had originally been meant for Egypt.
+          - text:
+              de: Kreuzfahrer eroberten Jerusalem zurück.
+              en: Crusaders won back Jerusalem.
+            correct: false
+            info:
+              de: Jerusalem fiel erst 1229 durch Vertrag wieder an die Christen.
+              en: Jerusalem returned to the Christians only in 1229 by treaty.
+          - text:
+              de: Saladin besiegte die Kreuzfahrer bei Hattin.
+              en: Saladin defeated the Crusaders at Hattin.
+            correct: false
+            info:
+              de: Das war 1187, also früher.
+              en: That was in 1187, so earlier.
+      - type: multiple-choice
+        id: folgen-kreuzzuege
+        text:
+          de: Welche Folgen hatten die Kreuzzüge? Wähle alle richtigen aus.
+          en: What consequences did the Crusades have? Choose all that are right.
+        explanation:
+          de: "Die Folgen waren verschieden für verschiedene Gruppen: Gewinn für Händler, Schaden für Byzanz, Leid für Juden."
+          en: "The consequences differed for different groups: gain for merchants, damage for Byzantium, suffering for Jews."
+        options:
+          - text:
+              de: Venedig und Genua gewannen an Reichtum durch den Handel.
+              en: Venice and Genoa gained wealth through trade.
+            correct: true
+            info:
+              de: Sie lieferten Schiffe und handelten mit Waren aus dem Osten.
+              en: They supplied ships and traded in goods from the East.
+          - text:
+              de: Byzanz wurde nach 1204 schwächer.
+              en: Byzantium became weaker after 1204.
+            correct: true
+            info:
+              de: Die Plünderung Konstantinopels traf das Reich schwer.
+              en: The sack of Constantinople hit the empire hard.
+          - text:
+              de: Das Misstrauen zwischen Gruppen wuchs.
+              en: Mistrust between groups grew.
+            correct: true
+            info:
+              de: Besonders Juden im Rheinland litten unter Angriffen.
+              en: Jews in the Rhineland in particular suffered from attacks.
+          - text:
+              de: Die Muslime eroberten danach ganz Europa.
+              en: The Muslims afterwards conquered all of Europe.
+            correct: false
+            info:
+              de: Das stimmt nicht. Die Kreuzzüge führten nicht dazu.
+              en: That is not true. The Crusades did not lead to this.
+      - type: true-false
+        id: vertrag-1229
+        text:
+          de: Jerusalem kam 1229 durch einen Vertrag an die Christen, ohne Schlacht.
+          en: Jerusalem came to the Christians in 1229 by treaty, without a battle.
+        explanation:
+          de: Richtig. Friedrich II. verhandelte mit dem Sultan al-Kamil. Es ging also nicht nur um Kampf.
+          en: Right. Frederick II negotiated with Sultan al-Kamil. So it was not only about fighting.
+        answer: true

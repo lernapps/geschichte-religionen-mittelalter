@@ -1,0 +1,372 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Der Fall Konstantinopels 1453
+  en: The fall of Constantinople in 1453
+description:
+  de:
+    Warum die Eroberung Konstantinopels durch die Osmanen 1453 als Wendepunkt gilt, wie man sie aus mehreren Sichten sehen
+    kann, und die Antwort auf die Leitfrage des Kapitels.
+  en:
+    Why the conquest of Constantinople by the Ottomans in 1453 is seen as a turning point, how it can be seen from several
+    views, and the answer to the key question of the chapter.
+competencies:
+  - konstantinopel-1453
+scope:
+  de:
+    "Die Eroberung Konstantinopels 1453 durch die Osmanen: Ablauf, Folgen, Streit um den Wendepunkt, drei erfundene Stimmen;
+    Karte 1453. Antwort auf die Leitfrage des Kapitels. Nicht hier: Entdeckungsfahrten."
+  en:
+    "The conquest of Constantinople by the Ottomans in 1453: course, consequences, dispute about the turning point, three
+    invented voices; map of 1453. Answer to the key question of the chapter. Not here: voyages of discovery."
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Die Karte von 1453
+      en: The map of 1453
+    blocks:
+      - type: text
+        text:
+          de:
+            Schalte die Karte zwischen „Um 1100“ und „1453“ um. Was ist aus Byzanz geworden? Danach kannst du erklären, warum
+            das Jahr 1453 oft als Wendepunkt gilt. Du siehst auch, dass das nicht alle gleich beurteilen.
+          en:
+            Switch the map between “About 1100” and “1453”. What has become of Byzantium? Afterwards you can explain why the
+            year 1453 is often seen as a turning point. You will also see that not everyone judges this in the same way.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte:
+            data: mittelmeer-grundkarte
+          gebiete:
+            data: mittelalter-gebiete
+          orte:
+            data: mittelalter-orte
+          start: s1453
+          staende:
+            - id: s1100
+              name:
+                de: Um 1100
+                en: About 1100
+              gebiete:
+                - lat1100
+                - byz1100
+                - isl1100
+                - kreuz1100
+              orte:
+                - konstantinopel
+                - jerusalem
+                - rom
+              satz:
+                de: "Um 1100: Byzanz besitzt noch den Westen Kleinasiens und den Süden des Balkans."
+                en: "About 1100: Byzantium still holds the west of Asia Minor and the south of the Balkans."
+            - id: s1453
+              name:
+                de: "1453"
+                en: "1453"
+              gebiete:
+                - lat1453
+                - isl1453
+                - byz1453
+              orte:
+                - konstantinopel
+                - rom
+                - adrianopel
+              satz:
+                de: "1453: Byzanz besteht nur noch aus der Stadt Konstantinopel. Das Gebiet ringsum gehört den Osmanen."
+                en: "1453: Byzantium consists only of the city of Constantinople. The land around belongs to the Ottomans."
+          texte:
+            staende:
+              de: Stand der Karte
+              en: Stage of the map
+            gebiete:
+              de: "Gebiete:"
+              en: "Areas:"
+            orte:
+              de: "Orte:"
+              en: "Places:"
+            neu:
+              de: "Neu:"
+              en: "New:"
+            neuLegende:
+              de: "Neu:"
+              en: "New:"
+            schmal:
+              de: Die Kürzel stehen in der Karte, die Namen in der Liste.
+              en: The letters are in the map, the names in the list.
+            karte:
+              de: Karte der Mittelmeerwelt 1453.
+              en: Map of the Mediterranean world in 1453.
+        nojs:
+          de:
+            Karte der Mittelmeerwelt um 1100 und 1453. 1453 besteht Byzanz nur noch aus der Stadt Konstantinopel. Rundherum
+            liegt das Gebiet der Osmanen, das zur islamischen Welt zählt.
+          en:
+            Map of the Mediterranean world about 1100 and 1453. In 1453 Byzantium consists only of the city of Constantinople.
+            Around it lies the area of the Ottomans, which counts as part of the Islamic world.
+  - type: section
+    id: ereignis
+    title:
+      de: Was geschah 1453?
+      en: What happened in 1453?
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die **Osmanen** waren ein türkisches Herrscherhaus, das in Kleinasien groß geworden war. Ihr Sultan Mehmed II. wollte Konstantinopel erobern. Die Stadt hatte hohe Mauern, aber nur wenige Verteidiger. Vom 6. April an belagerten die Osmanen sie, mit großen Kanonen. Am 29. Mai 1453 drangen sie in die Stadt ein. Der letzte Kaiser, Konstantin XI., fiel im Kampf.
+
+            Danach wurde Konstantinopel die Hauptstadt der Osmanen, das heutige Istanbul. Die Hagia Sophia, die große Kirche, wurde zur Moschee. Die orthodoxe Kirche blieb aber bestehen. Viele Griechen blieben in der Stadt, einige zogen nach Italien.
+          en: |
+            The **Ottomans** were a Turkish ruling house that had grown great in Asia Minor. Their sultan Mehmed II wanted to conquer Constantinople. The city had high walls but only a few defenders. From 6 April the Ottomans besieged it with large cannons. On 29 May 1453 they entered the city. The last emperor, Constantine XI, fell in the fighting.
+
+            Afterwards Constantinople became the capital of the Ottomans, today’s Istanbul. The Hagia Sophia, the great church, became a mosque. The Orthodox church remained, however. Many Greeks stayed in the city, some moved to Italy.
+      - type: definition
+        term:
+          de: Osmanen
+          en: Ottomans
+        explanation:
+          de: Ein türkisches Herrscherhaus. Es gründete das Osmanische Reich, das 1453 Konstantinopel eroberte.
+          en: A Turkish ruling house. It founded the Ottoman Empire, which conquered Constantinople in 1453.
+  - type: section
+    id: wendepunkt
+    title:
+      de: Ein Wendepunkt?
+      en: A turning point?
+    blocks:
+      - type: text
+        text:
+          de:
+            "Viele Bücher sehen 1453 als Wendepunkt. Mit dem Ende von Byzanz endete das alte Römische Reich im Osten. Manche
+            sagen, hier ende das Mittelalter. Andere sagen: Der Weg nach Asien wurde schwerer, darum suchten Europäer später neue
+            Seewege. Das ist aber umstritten. Die Osmanen handelten weiter mit Venedig und Genua. Historiker streiten darüber,
+            wie groß die Folgen waren."
+          en:
+            Many books see 1453 as a turning point. With the end of Byzantium the old Roman Empire in the East ended. Some say
+            that the Middle Ages end here. Others say the way to Asia became harder, so later Europeans looked for new sea routes.
+            But this is disputed. The Ottomans went on trading with Venice and Genoa. Historians argue about how large the consequences
+            were.
+      - type: text
+        text:
+          de: |
+            **Stimmen aus der Stadt (alle erfunden, gestützt auf Quellen)**
+
+            **Anna** (Bäckerin in Konstantinopel, erfunden): Unsere Mauern waren hoch. Wir haben gebetet und gehofft, dass der Westen hilft. Er kam nicht rechtzeitig.
+
+            **Hasan** (Soldat im Heer des Sultans, erfunden): Wir haben die Stadt erobert, die so lange als uneinnehmbar galt. Der Sultan versprach, die Christen dürften ihren Glauben behalten.
+
+            **Giovanni** (Kaufmann aus Genua, erfunden): Für mein Geschäft ist es nicht nur schlecht. Ich handle weiter, aber ich muss mich mit den neuen Herren verständigen.
+          en: |
+            **Voices from the city (all invented, based on sources)**
+
+            **Anna** (a baker in Constantinople, invented): Our walls were high. We prayed and hoped that the West would help. It did not come in time.
+
+            **Hasan** (a soldier in the sultan’s army, invented): We have conquered the city that was thought impregnable for so long. The sultan promised that the Christians could keep their faith.
+
+            **Giovanni** (a merchant from Genoa, invented): For my business it is not all bad. I go on trading, but I have to come to terms with the new masters.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: stimmen
+        text:
+          de: Welche Person sagt was? Ordne jede Aussage der erfundenen Person zu.
+          en: Which person says what? Match each statement to the invented person.
+        explanation:
+          de: "Jede Person spricht aus ihrer Lage: Verteidigerin, Eroberer, Händler."
+          en: "Each person speaks from their situation: defender, conqueror, merchant."
+        pairs:
+          - left:
+              de: Wir haben gehofft, dass der Westen hilft.
+              en: We hoped that the West would help.
+            right:
+              de: Anna, die Bäckerin
+              en: Anna, the baker
+          - left:
+              de: Die Christen dürfen ihren Glauben behalten.
+              en: The Christians may keep their faith.
+            right:
+              de: Hasan, der Soldat
+              en: Hasan, the soldier
+          - left:
+              de: Ich handle weiter, aber mit neuen Herren.
+              en: I go on trading, but with new masters.
+            right:
+              de: Giovanni, der Kaufmann
+              en: Giovanni, the merchant
+      - type: single-choice
+        id: wann-1453
+        text:
+          de: Was geschah am 29. Mai 1453?
+          en: What happened on 29 May 1453?
+        explanation:
+          de: Der 29. Mai 1453 gilt als Ende von Byzanz.
+          en: 29 May 1453 is seen as the end of Byzantium.
+        options:
+          - text:
+              de: Die Osmanen eroberten Konstantinopel.
+              en: The Ottomans conquered Constantinople.
+            correct: true
+            info:
+              de: Damit endete das Oströmische Reich.
+              en: With this the Eastern Roman Empire ended.
+          - text:
+              de: Die Kreuzfahrer eroberten Jerusalem.
+              en: The Crusaders conquered Jerusalem.
+            correct: false
+            info:
+              de: Das war 1099.
+              en: That was in 1099.
+          - text:
+              de: Saladin gewann Jerusalem zurück.
+              en: Saladin won back Jerusalem.
+            correct: false
+            info:
+              de: Das war 1187.
+              en: That was in 1187.
+      - type: multiple-choice
+        id: wendepunkt-gruende
+        text:
+          de: Warum sehen manche Historikerinnen und Historiker 1453 als Wendepunkt? Wähle alle richtigen aus.
+          en: Why do some historians see 1453 as a turning point? Choose all that are right.
+        explanation:
+          de: 1453 gilt als Wendepunkt, weil Byzanz endete und die Osmanen aufstiegen. Wie groß die Folgen waren, ist umstritten.
+          en:
+            1453 is seen as a turning point because Byzantium ended and the Ottomans rose. How large the consequences were is
+            disputed.
+        options:
+          - text:
+              de: Das Oströmische Reich, das aus dem Römischen Reich kam, endete.
+              en: The Eastern Roman Empire, which came from the Roman Empire, ended.
+            correct: true
+            info:
+              de: Es hatte über tausend Jahre bestanden.
+              en: It had lasted for more than a thousand years.
+          - text:
+              de: Konstantinopel wurde Hauptstadt der Osmanen.
+              en: Constantinople became the capital of the Ottomans.
+            correct: true
+            info:
+              de: Die Osmanen wurden eine Großmacht am Mittelmeer.
+              en: The Ottomans became a great power on the Mediterranean.
+          - text:
+              de: Manche sagen, Europäer suchten danach neue Seewege.
+              en: Some say Europeans looked for new sea routes afterwards.
+            correct: true
+            info:
+              de: Das ist umstritten, aber ein häufiges Argument.
+              en: This is disputed, but a common argument.
+          - text:
+              de: Alle Länder am Mittelmeer waren danach muslimisch.
+              en: All countries on the Mediterranean were Muslim afterwards.
+            correct: false
+            info:
+              de: Das stimmt nicht. Das lateinische Europa blieb christlich.
+              en: That is not true. Latin Europe remained Christian.
+      - type: true-false
+        id: hagia-sophia
+        text:
+          de: Nach 1453 wurde die Hagia Sophia eine Moschee, und die orthodoxe Kirche in der Stadt blieb bestehen.
+          en: After 1453 the Hagia Sophia became a mosque, and the Orthodox church in the city remained.
+        explanation:
+          de: "Richtig. Beides stimmt: Die große Kirche wurde Moschee, und die orthodoxe Kirche durfte weiterbestehen."
+          en: "Right. Both are true: the great church became a mosque, and the Orthodox church was allowed to go on."
+        answer: true
+      - type: number
+        id: konstantinopel-dauer
+        text:
+          de: Das Oströmische Reich bestand ab 476 noch bis 1453. Wie viele Jahre waren das?
+          en: The Eastern Roman Empire went on from 476 until 1453. How many years was that?
+        explanation:
+          de: 1453 minus 476 sind 977 Jahre. Fast tausend Jahre lang bestand Byzanz nach dem Ende des Westens.
+          en: 1453 minus 476 is 977 years. For almost a thousand years Byzantium lasted after the end of the West.
+        answer: 977
+        tolerance: 0
+        unit:
+          de: Jahre
+          en: years
+  - type: section
+    id: urteil
+    title:
+      de: Zurück zur Leitfrage
+      en: Back to the key question
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Waren Christen und Muslime im Mittelalter nur Gegner?**
+
+            Eine Antwort könnte lauten: **Nein. Sie kämpften oft gegeneinander, aber sie handelten, schlossen Verträge und lernten voneinander.** Prüfe die Belege.
+          en: |
+            **Key question: Were Christians and Muslims in the Middle Ages only enemies?**
+
+            An answer could be: **No. They often fought each other, but they traded, made treaties and learned from each other.** Check the evidence.
+      - type: multiple-choice
+        id: urteil2-belege
+        text:
+          de: Welche Belege stützen diese Antwort? Wähle alle richtigen aus.
+          en: Which pieces of evidence support this answer? Choose all that are right.
+        explanation:
+          de: Die Antwort stützt sich auf Gewalt und auf Verhandlung und Lernen. Beides hat Belege.
+          en: The answer rests on violence and on negotiation and learning. Both have evidence.
+        options:
+          - text:
+              de: 1229 erhielt Friedrich II. Jerusalem durch einen Vertrag.
+              en: In 1229 Frederick II got Jerusalem by treaty.
+            correct: true
+            info:
+              de: Das zeigt Verhandlungen statt Krieg.
+              en: This shows negotiation instead of war.
+          - text:
+              de: In Toledo wurden arabische Bücher übersetzt.
+              en: In Toledo Arabic books were translated.
+            correct: true
+            info:
+              de: Das zeigt Lernen voneinander.
+              en: This shows learning from each other.
+          - text:
+              de: 1099 wurden in Jerusalem viele Menschen getötet.
+              en: In 1099 many people were killed in Jerusalem.
+            correct: true
+            info:
+              de: "Das zeigt: Es gab auch Gewalt. Die Antwort sagt „oft gegeneinander gekämpft“."
+              en: This shows that there was violence as well. The answer says “often fought each other”.
+          - text:
+              de: Alle Quellen berichten nur von Freundschaft.
+              en: All sources report only friendship.
+            correct: false
+            info:
+              de: Das stimmt nicht. Es gab viel Gewalt und Streit.
+              en: That is not true. There was much violence and quarrelling.
+      - type: single-choice
+        id: urteil2-art
+        text:
+          de: Welche Art Urteil ist die Antwort „Nein, nicht nur Gegner“?
+          en: What kind of judgement is the answer “No, not only enemies”?
+        explanation:
+          de: Gute Urteile nennen mehrere Sichten, stützen sich auf Belege und bewerten keine Religion.
+          en: Good judgements name several views, rely on evidence and do not judge any religion.
+        options:
+          - text:
+              de: Ein Urteil, das Gewalt und Austausch benennt und abwägt
+              en: A judgement that names violence and exchange and weighs them up
+            correct: true
+            info:
+              de: Es nennt Kampf und Lernen. Beides kommt vor.
+              en: It names fighting and learning. Both occur.
+          - text:
+              de: Ein Urteil, das alle Christen und Muslime gleich beschreibt
+              en: A judgement that describes all Christians and Muslims in the same way
+            correct: false
+            info:
+              de: Die Quellen zeigen sehr verschiedene Menschen und Zeiten.
+              en: The sources show very different people and times.
+          - text:
+              de: Ein Urteil, das eine Religion besser findet
+              en: A judgement that finds one religion better
+            correct: false
+            info:
+              de: Geschichte fragt, was geschah, nicht welche Religion besser ist.
+              en: History asks what happened, not which religion is better.
