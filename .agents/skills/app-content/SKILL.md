@@ -5,59 +5,79 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
-
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Fach Geschichte, Strang `geschichte/mittelalter` der Lernlandkarte (`map/geschichte.yaml` in lernapps/apps). Orientierung sind
+die Lehrpläne HE, BY und NW, wie in `.vibe/research-geschichte.md` von lernapps/apps zusammengefasst; sie sind
+Orientierung, nicht Pflicht. In Titeln und Texten steht keine Klassenstufe, weil die Themen je Bundesland in
+verschiedenen Jahren unterrichtet werden. Der Explainer folgt der Lernlandkarte, nicht einem Schulbuch.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Alle Ids stehen in der Lernlandkarte. Eine Seite nennt `competencies` (kurz, ohne Fach); Wiederholung `recap`.
+
+Kapitel `drei-religionen` (Drei Religionen am Mittelmeer):
+- `recap`: `geschichte/voelkerwanderung`, `geschichte/christen-im-roemischen-reich` (`das-brauchst-du.yaml`).
+- `islam-ausbreitung`: `mohammed-und-der-islam.yaml` (Übungen `mohammed-reihenfolge`, `koran-bedeutung`, `saeulen`, `hidschra-jahre`, `mohammed-gottes-sohn`), `ausbreitung.yaml`.
+- `drei-religionen`: `judentum-christentum-islam.yaml`, `synagoge-kirche-moschee.yaml` (Gegenwartsbezug: Gotteshäuser in der Stadt).
+- `dreiteilung-mittelmeerwelt`: `dreiteilung.yaml` mit Leitfrage und Urteil (`urteil-belege`, `urteil-art`).
+
+Kapitel `glaube-kreuzzuege` (Glaube, Kreuzzüge und Begegnung):
+- `glaube-im-mittelalter`: `glaube-und-kirche.yaml`.
+- `kreuzzuege`: `kreuzzuege-ursachen-verlauf.yaml`, `jerusalem-1099-christlich-muslimisch.yaml`, `jerusalem-1099-juedisch-byzantinisch.yaml`, `kreuzzuege-folgen.yaml`.
+- `kulturkontakt`: `kulturkontakt.yaml` (Gegenwartsbezug: Wörter aus dem Arabischen).
+- `konstantinopel-1453`: `konstantinopel-1453.yaml` mit Urteil (`urteil2-belege`, `urteil2-art`).
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Jede Seite: Abschnitt `einstieg` (Ziel, Leitfrage, erste Darstellung: Zeitstrahl, Karte, Bild oder Tabelle), Inhaltsabschnitte,
+Abschnitt `uebung` mit mindestens vier Übungen in verschiedenen Arten. Das erste Kapitel beginnt (nach der Wiederholung) mit
+der `ZeitstrahlAnzeige` und der Leitfrage; die Seite `dreiteilung` und `konstantinopel-1453` enden mit dem Abschnitt
+`urteil` („Zurück zur Leitfrage“): `multiple-choice` für Belege, `single-choice` für die Urteilsart. Jede Quelle ist ein
+`quote` mit Herkunft; direkt danach das Quellenkärtchen (`table`, Kopf Frage/Antwort, Zeilen Was? Wer? Wann? Für wen?
+Warum? Überrest oder Tradition?). Alle Texte sind `{ de, en }`.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+Du-Form, einfache Sprache. Jede Religion in ihren eigenen Worten: „Muslime glauben“, „nach dem Glauben der Muslime“, keine
+Wertung einer Religion. „Kreuzzug“, „Kreuzfahrer“ (nicht „Befreier“ oder „Eroberer“ als Wertung), „lateinisches Europa“,
+„Byzanz“ (Oströmisches Reich). Jahreszahlen „753 v. Chr.“, „800“, „um 1450“. Fachwörter beim ersten Vorkommen auf jeder Seite
+erklärt; ein Glossarbegriff (`definition`) steht nur einmal in der App. `ordering`: keine Zahl in den Optionen.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+Verwendet werden `single-choice`, `multiple-choice`, `true-false`, `number` (Jahresabstände, mit `mistakes`), `ordering`
+(Abläufe ohne Zahl), `matching` (Quelle und Sicht, Wort und Herkunft, Stimmen) und `matching` mit `pairsFrom: material`
+(`gotteshaus-erkennen` in `synagoge-kirche-moschee.yaml`, `wege-erkennen` in `kreuzzuege-ursachen-verlauf.yaml`). Beispiel für
+Quellenvergleich: `quelle-sicht` in `jerusalem-1099-christlich-muslimisch.yaml`.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+- `ZeitstrahlAnzeige` (G-01) und `KarteAnzeige` (G-02), kopiert aus dem Branch `vorgaben`; Herkunft im Dateikopf. Daten in
+  `src/data/`: `mittelmeer-grundkarte.yaml` (Natural Earth, gemeinfrei), `mittelalter-gebiete.yaml`, `mittelalter-orte.yaml`.
+- Karte in drei Farben: `Lateinisches Europa` (Muster 2), `Byzanz` (4), `Islamische Welt` (3); Stände `s600`, `s632`, `s650`,
+  `s750`, `s1100`, `s1453`. Gebiete sind stark vereinfachte Eigenzeichnungen nach Fachliteratur (Längen/Breiten), keine
+  Atlaskopien. Unveränderte Gebiete teilen die Id (`lat600`, `byz600`), damit nur Neues dick umrandet wird.
+- SVG (eigene Zeichnung, CC0-1.0, ohne Text im Bild): `images/gotteshaeuser.svg`, `images/kreuzzug-wege.svg`; Beschriftung als
+  `labelled-figure`-Labels in beiden Sprachen.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Lernlandkarte Geschichte; Natural Earth (Küsten). Alte Quellen sind gemeinfrei, aber in eigener Übersetzung oder Nacherzählung
+und als solche gekennzeichnet: Koran Sure 112; Dtn 6; Mt 22; Apostolisches Glaubensbekenntnis; Fulcher von Chartres;
+Raimund von Aguilers; Ibn al-Athir; Geniza-Briefe; Anna Komnena. Fachlich geprüft von einem Prüfer, Funde stehen im PR.
+Nicht verwendet: Schulbuch- und Atlasseiten, Fotos von Wikimedia (von hier oft gesperrt).
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Kompetenz in `map/geschichte.yaml` suchen (nicht ändern); Voraussetzungen prüfen (`requires`).
+2. Datei in `src/<kapitel>/`, Seite in `pages` der `chapter.yaml`, Kapitel in `chapters` der `app.yaml`.
+3. Mit Einstieg, Inhalt, `uebung` (vier Arten), Quellen mit Kärtchen bauen.
+4. Karte: neuen Stand in den `staende` der Seite, Gebiete in `src/data/mittelalter-gebiete.yaml`.
+5. `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`, Screenshots ansehen, committen.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- Jahr einer Quelle (`origin.year`) muss in jeder Sprache stehen (`{ de, en }`), sonst bricht der Build.
+- Eine Tabelle mit drei Spalten scrollt auf dem Telefon: zwei Spalten, längere Zellen.
+- Gebiete einer Karte mit gleicher Gestalt in mehreren Ständen teilen eine Id, sonst zeigt die Karte sie als neu.
