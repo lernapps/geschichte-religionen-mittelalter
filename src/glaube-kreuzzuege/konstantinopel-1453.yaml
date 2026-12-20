@@ -86,8 +86,8 @@ blocks:
               de: "Orte:"
               en: "Places:"
             neu:
-              de: "Neu:"
-              en: "New:"
+              de: neu
+              en: new
             neuLegende:
               de: "Neu:"
               en: "New:"

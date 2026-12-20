@@ -246,36 +246,23 @@ blocks:
             info:
               de: Das ist keine Frage der Geschichte. Die Geschichte fragt, was geschah und warum.
               en: That is not a question for history. History asks what happened and why.
-      - type: single-choice
-        id: geniza-warum
+      - type: number
+        id: rheinland-jerusalem
         text:
-          de: Warum sind die Geniza-Briefe eine besondere Art Quelle?
-          en: Why are the Geniza letters a special kind of source?
+          de:
+            Kreuzfahrer griffen 1096 jüdische Gemeinden im Rheinland an. Jerusalem wurde 1099 erobert. Wie viele Jahre liegen
+            dazwischen?
+          en:
+            Crusaders attacked Jewish communities in the Rhineland in 1096. Jerusalem was captured in 1099. How many years lie
+            between?
         explanation:
-          de: "Briefe und Alltagsdinge sind Überreste: Sie sind nicht geschrieben worden, um später gelesen zu werden."
-          en: "Letters and everyday things are unintentional remains: they were not written in order to be read later."
-        options:
-          - text:
-              de: Sie waren Briefe des Alltags und nicht für die Nachwelt geschrieben.
-              en: They were letters of daily life and not written for later times.
-            correct: true
-            info:
-              de: Solche Überreste zeigen, was Menschen damals taten.
-              en: Such remains show what people did at the time.
-          - text:
-              de: Sie wurden vom Papst diktiert.
-              en: They were dictated by the pope.
-            correct: false
-            info:
-              de: Es sind Briefe jüdischer Gemeinden.
-              en: They are letters from Jewish communities.
-          - text:
-              de: Sie sind erst im 20. Jahrhundert verfasst worden.
-              en: They were written only in the 20th century.
-            correct: false
-            info:
-              de: Sie sind fast tausend Jahre alt. Entdeckt wurden sie später.
-              en: They are almost a thousand years old. They were discovered later.
+          de: 1099 minus 1096 sind 3 Jahre. Die Gewalt gegen Juden begann also schon auf dem Weg ins Heilige Land.
+          en: 1099 minus 1096 is 3 years. So violence against Jews began already on the way to the Holy Land.
+        answer: 3
+        tolerance: 0
+        unit:
+          de: Jahre
+          en: years
       - type: true-false
         id: juden-nur-opfer
         text:
