@@ -167,35 +167,42 @@ blocks:
       en: Practice
     blocks:
       - type: single-choice
-        id: ausbreitung-erstes
+        id: folge-syrien
         text:
-          de: Welches Land eroberten die arabischen Heere nach Mohammeds Tod als eines der ersten?
-          en: Which country did the Arab armies conquer among the first after Mohammed’s death?
+          de: Syrien und Ägypten wurden nach 636 arabisch. Was bedeutete das für Byzanz?
+          en: Syria and Egypt became Arab after 636. What did this mean for Byzantium?
         explanation:
-          de: Die Eroberungen begannen im Osten des Mittelmeers, dort, wo Byzanz und Persien schwach waren.
-          en: The conquests began in the east of the Mediterranean, where Byzantium and Persia were weak.
+          de: Byzanz verlor den reichen Osten und Süden. Es blieb ein kleineres Reich um Konstantinopel.
+          en: Byzantium lost the rich East and South. It remained a smaller empire around Constantinople.
         options:
           - text:
-              de: Spanien
-              en: Spain
-            correct: false
-            info:
-              de: Spanien kam erst 711 dazu, also viel später.
-              en: Spain came only in 711, much later.
-          - text:
-              de: Frankreich
-              en: France
-            correct: false
-            info:
-              de: Nordfrankreich wurde nicht erobert. Bei Poitiers wurde ein Heer gestoppt.
-              en: Northern France was not conquered. An army was stopped at Poitiers.
-          - text:
-              de: Syrien
-              en: Syria
+              de: Es verlor reiche Provinzen im Osten und Süden an die Kalifen.
+              en: It lost rich provinces in the East and South to the caliphs.
             correct: true
             info:
-              de: Syrien fiel 636. Danach folgten Ägypten, Nordafrika und Spanien.
-              en: Syria fell in 636. Egypt, North Africa and Spain followed.
+              de: Syrien und Ägypten waren wichtige und reiche Gebiete von Byzanz.
+              en: Syria and Egypt were important and rich areas of Byzantium.
+          - text:
+              de: Es gab die Gebiete freiwillig an die Perser zurück.
+              en: It gave the areas back to the Persians of its own accord.
+            correct: false
+            info:
+              de: Auch das Perserreich wurde von den Arabern besiegt, es bekam nichts zurück.
+              en: The Persian Empire was also defeated by the Arabs and got nothing back.
+          - text:
+              de: Es musste die Gebiete mit dem Papst in Rom teilen.
+              en: It had to share the areas with the pope in Rome.
+            correct: false
+            info:
+              de: Der Papst herrschte dort nie. Die Gebiete gingen an die Kalifen.
+              en: The pope never ruled there. The areas went to the caliphs.
+          - text:
+              de: Es behielt die Gebiete, verlor aber seine Hauptstadt.
+              en: It kept the areas but lost its capital.
+            correct: false
+            info:
+              de: Konstantinopel blieb Hauptstadt, die Gebiete im Osten gingen verloren.
+              en: Constantinople remained the capital; the areas in the East were lost.
       - type: ordering
         id: eroberungen-reihenfolge
         text:
@@ -246,35 +253,55 @@ blocks:
               de: Das machte die neue Herrschaft für viele Menschen erträglich.
               en: This made the new rule bearable for many people.
           - text:
-              de: Die Araber besaßen Feuerwaffen.
-              en: The Arabs had firearms.
+              de: Die Heere der Kalifen waren viel größer als die ihrer Gegner.
+              en: The armies of the caliphs were much larger than those of their opponents.
             correct: false
             info:
-              de: Feuerwaffen gab es im 7. Jahrhundert in Europa und Arabien nicht.
-              en: Firearms did not exist in Europe and Arabia in the 7th century.
-      - type: number
-        id: mohammed-poitiers
+              de: Die Gegner waren nicht unterlegen an Zahl. Sie waren erschöpft und uneins.
+              en: The opponents were not smaller in number. They were exhausted and divided.
+      - type: single-choice
+        id: abfinden
         text:
-          de: Mohammed starb 632. Die Schlacht bei Poitiers war 732. Wie viele Jahre liegen dazwischen?
-          en: Mohammed died in 632. The Battle of Poitiers was in 732. How many years lie between them?
+          de: Viele Menschen in den eroberten Städten fanden sich mit den neuen Herren ab. Was erklärt das am besten?
+          en: Many people in the conquered cities came to terms with the new rulers. What explains this best?
         explanation:
-          de: 732 minus 632 sind 100 Jahre. In nur einem Jahrhundert reichte die islamische Welt von Arabien bis nach Spanien.
-          en: 732 minus 632 is 100 years. In only one century the Islamic world stretched from Arabia to Spain.
-        answer: 100
-        tolerance: 0
-        unit:
-          de: Jahre
-          en: years
+          de: "Ein wichtiger Grund war die Regel für Juden und Christen: Glaube bleibt, Schutzsteuer wird gezahlt."
+          en: "An important reason was the rule for Jews and Christians: faith stays, protection tax is paid."
+        options:
+          - text:
+              de: Die Kalifen ließen die alten Herrscher als Berater weiterregieren.
+              en: The caliphs let the old rulers go on governing as advisers.
+            correct: false
+            info:
+              de: Die Herrscher von Byzanz und Persien verloren ihre Macht.
+              en: The rulers of Byzantium and Persia lost their power.
+          - text:
+              de: Juden und Christen durften ihren Glauben behalten, wenn sie die Schutzsteuer zahlten.
+              en: Jews and Christians could keep their faith if they paid the protection tax.
+            correct: true
+            info:
+              de: Das Leben ging für viele weiter, mit Steuer und Einschränkungen.
+              en: For many, life went on, with a tax and restrictions.
+          - text:
+              de: Die Kalifen schafften alle Steuern für die eroberten Städte ab.
+              en: The caliphs abolished all taxes for the conquered cities.
+            correct: false
+            info:
+              de: Es gab Steuern, auch die Schutzsteuer.
+              en: There were taxes, including the protection tax.
+          - text:
+              de: Die meisten Einwohner wurden sofort Muslime und waren zufrieden.
+              en: Most inhabitants became Muslims at once and were content.
+            correct: false
+            info:
+              de: Der Glaubenswechsel geschah erst nach und nach.
+              en: Changing faith happened only gradually.
       - type: true-false
-        id: unterworfene-muslime
+        id: schutzsteuer
         text:
-          de: Wer von den Arabern erobert wurde, musste sofort Muslim werden.
-          en: Anyone conquered by the Arabs had to become a Muslim immediately.
+          de: Juden und Christen behielten unter den Kalifen in der Regel ihren Glauben, zahlten aber eine zusätzliche Steuer.
+          en: Under the caliphs Jews and Christians usually kept their faith but paid an additional tax.
         explanation:
-          de:
-            Falsch. Juden und Christen durften ihren Glauben behalten und zahlten eine Steuer, die Dschizya. Nach und nach nahmen
-            viele Menschen den Islam an.
-          en:
-            False. Jews and Christians were allowed to keep their faith and paid a tax. Little by little many people adopted
-            Islam.
-        answer: false
+          de: Richtig. Das war die Regel der Schutzsteuer. Dazu gab es Einschränkungen.
+          en: Right. That was the rule of the protection tax. There were also restrictions.
+        answer: true

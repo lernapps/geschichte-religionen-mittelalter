@@ -201,35 +201,42 @@ blocks:
               de: Giovanni, der Kaufmann
               en: Giovanni, the merchant
       - type: single-choice
-        id: wann-1453
+        id: nach-1453
         text:
-          de: Was geschah am 29. Mai 1453?
-          en: What happened on 29 May 1453?
+          de: Was blieb in Konstantinopel nach der Eroberung 1453 bestehen?
+          en: What continued to exist in Constantinople after the conquest in 1453?
         explanation:
-          de: Der 29. Mai 1453 gilt als Ende von Byzanz.
-          en: 29 May 1453 is seen as the end of Byzantium.
+          de: Die Stadt kam an die Osmanen, die orthodoxe Kirche blieb.
+          en: The city passed to the Ottomans, the Orthodox church remained.
         options:
           - text:
-              de: Saladin gewann Jerusalem zurück.
-              en: Saladin won back Jerusalem.
-            correct: false
-            info:
-              de: Das war 1187.
-              en: That was in 1187.
-          - text:
-              de: Die Osmanen eroberten Konstantinopel.
-              en: The Ottomans conquered Constantinople.
+              de: Die orthodoxe Kirche mit ihrem Patriarchen.
+              en: The Orthodox church with its patriarch.
             correct: true
             info:
-              de: Damit endete das Oströmische Reich.
-              en: With this the Eastern Roman Empire ended.
+              de: Sie durfte unter osmanischer Herrschaft weiterbestehen.
+              en: It was allowed to go on under Ottoman rule.
           - text:
-              de: Die Kreuzfahrer eroberten Jerusalem.
-              en: The Crusaders conquered Jerusalem.
+              de: Das Kaisertum unter einem byzantinischen Statthalter.
+              en: The imperial office under a Byzantine governor.
             correct: false
             info:
-              de: Das war 1099.
-              en: That was in 1099.
+              de: Der letzte Kaiser fiel, das Kaisertum endete.
+              en: The last emperor fell and the imperial office ended.
+          - text:
+              de: Die lateinische Kirche des Papstes.
+              en: The Latin church of the pope.
+            correct: false
+            info:
+              de: Die Stadt gehörte nicht zum Westen.
+              en: The city did not belong to the West.
+          - text:
+              de: Die Herrschaft Venedigs über die Stadt.
+              en: The rule of Venice over the city.
+            correct: false
+            info:
+              de: Venedig hatte dort Händler, herrschte aber nicht.
+              en: Venice had merchants there but did not rule.
       - type: multiple-choice
         id: wendepunkt-gruende
         text:
@@ -246,8 +253,8 @@ blocks:
               en: The Eastern Roman Empire, which came from the Roman Empire, ended.
             correct: true
             info:
-              de: Seit der Teilung des Römischen Reiches 395 hatte es mehr als tausend Jahre bestanden.
-              en: Since the division of the Roman Empire in 395 it had lasted for more than a thousand years.
+              de: Seit der Teilung 395 hatte es mehr als tausend Jahre bestanden.
+              en: Since the division in 395 it had lasted more than a thousand years.
           - text:
               de: Konstantinopel wurde Hauptstadt der Osmanen.
               en: Constantinople became the capital of the Ottomans.
@@ -263,12 +270,12 @@ blocks:
               de: Das ist umstritten, aber ein häufiges Argument.
               en: This is disputed, but a common argument.
           - text:
-              de: Alle Länder am Mittelmeer waren danach muslimisch.
-              en: All countries on the Mediterranean were Muslim afterwards.
+              de: Die Osmanen sperrten danach alle Handelswege nach Asien für immer.
+              en: Afterwards the Ottomans closed all trade routes to Asia for ever.
             correct: false
             info:
-              de: Das stimmt nicht. Das lateinische Europa blieb christlich.
-              en: That is not true. Latin Europe remained Christian.
+              de: Der Handel mit Venedig und Genua ging weiter.
+              en: Trade with Venice and Genoa went on.
       - type: true-false
         id: hagia-sophia
         text:
@@ -278,23 +285,23 @@ blocks:
           de: "Richtig. Beides stimmt: Die große Kirche wurde Moschee, und die orthodoxe Kirche durfte weiterbestehen."
           en: "Right. Both are true: the great church became a mosque, and the Orthodox church was allowed to go on."
         answer: true
-      - type: number
-        id: konstantinopel-dauer
+      - type: ordering
+        id: belagerung-ablauf
         text:
-          de:
-            Der Westen des Römischen Reiches endete 476, der Osten erst 1453. Wie viele Jahre bestand das Oströmische Reich
-            nach dem Ende des Westens noch?
-          en:
-            The West of the Roman Empire ended in 476, the East only in 1453. For how many years did the Eastern Roman Empire
-            last after the end of the West?
+          de: Bringe die Ereignisse von 1453 in die richtige Reihenfolge, das früheste zuerst.
+          en: Put the events of 1453 in the right order, the earliest first.
         explanation:
-          de: 1453 minus 476 sind 977 Jahre. Fast tausend Jahre lang bestand Byzanz nach dem Ende des Westens.
-          en: 1453 minus 476 is 977 years. For almost a thousand years Byzantium lasted after the end of the West.
-        answer: 977
-        tolerance: 0
-        unit:
-          de: Jahre
-          en: years
+          de: Am 6. April begann die Belagerung, am 29. Mai fiel die Stadt. Danach wurde die große Kirche Moschee.
+          en: On 6 April the siege began, on 29 May the city fell. Afterwards the great church became a mosque.
+        items:
+          - de: Die Osmanen beginnen die Belagerung
+            en: The Ottomans begin the siege
+          - de: Die Osmanen dringen in die Stadt ein
+            en: The Ottomans enter the city
+          - de: Der letzte Kaiser fällt im Kampf
+            en: The last emperor falls in the fighting
+          - de: Die Hagia Sophia wird Moschee
+            en: The Hagia Sophia becomes a mosque
   - type: section
     id: urteil
     title:
@@ -314,11 +321,11 @@ blocks:
       - type: multiple-choice
         id: urteil2-belege
         text:
-          de: Welche Belege stützen diese Antwort? Wähle alle richtigen aus.
-          en: Which pieces of evidence support this answer? Choose all that are right.
+          de: Welche Belege stützen die Antwort „Nein, nicht nur Gegner“? Wähle alle richtigen aus.
+          en: Which pieces of evidence support the answer “No, not only enemies”? Choose all that are right.
         explanation:
-          de: Die Antwort stützt sich auf Gewalt und auf Verhandlung und Lernen. Beides hat Belege.
-          en: The answer rests on violence and on negotiation and learning. Both have evidence.
+          de: Belege für „nicht nur Gegner“ sind Vertrag, Übersetzung und Zusammenarbeit.
+          en: Evidence for “not only enemies” is treaty, translation and cooperation.
         options:
           - text:
               de: 1229 erhielt Friedrich II. Jerusalem durch einen Vertrag.
@@ -335,46 +342,57 @@ blocks:
               de: Das zeigt Lernen voneinander.
               en: This shows learning from each other.
           - text:
-              de: 1099 wurden in Jerusalem viele Menschen getötet.
-              en: In 1099 many people were killed in Jerusalem.
+              de: Am Hof in Palermo arbeiteten Christen, Muslime und Juden.
+              en: At the court in Palermo Christians, Muslims and Jews worked.
             correct: true
             info:
-              de: "Das zeigt: Es gab auch Gewalt. Die Antwort sagt „oft gegeneinander gekämpft“."
-              en: This shows that there was violence as well. The answer says “often fought each other”.
+              de: Das zeigt Zusammenarbeit.
+              en: This shows cooperation.
           - text:
-              de: Alle Quellen berichten nur von Freundschaft.
-              en: All sources report only friendship.
+              de: 1099 töteten Kreuzfahrer viele Menschen in Jerusalem.
+              en: In 1099 Crusaders killed many people in Jerusalem.
             correct: false
             info:
-              de: Das stimmt nicht. Es gab viel Gewalt und Streit.
-              en: That is not true. There was much violence and quarrelling.
+              de: Das zeigt Gewalt. Es belegt die Antwort nicht, sondern den ersten Teil „oft gegeneinander“.
+              en: This shows violence. It does not support the answer but the part “often against each other”.
       - type: single-choice
-        id: urteil2-art
+        id: urteil2-widerspruch
         text:
-          de: Welche Art Urteil ist die Antwort „Nein, nicht nur Gegner“?
-          en: What kind of judgement is the answer “No, not only enemies”?
+          de:
+            "Jemand schreibt: „Die Kreuzzüge zeigen: Christen und Muslime konnten nur Krieg führen.“ Welcher Beleg widerspricht
+            dem am besten?"
+          en:
+            "Someone writes: “The Crusades show that Christians and Muslims could only wage war.” Which evidence contradicts
+            this best?"
         explanation:
-          de: Gute Urteile nennen mehrere Sichten, stützen sich auf Belege und bewerten keine Religion.
-          en: Good judgements name several views, rely on evidence and do not judge any religion.
+          de: "Verträge und Austausch zeigen: Es gab nicht nur Krieg."
+          en: "Treaties and exchange show: there was not only war."
         options:
           - text:
-              de: Ein Urteil, das Gewalt und Austausch benennt und abwägt
-              en: A judgement that names violence and exchange and weighs them up
+              de: Der Vertrag von 1229 zwischen Friedrich II. und al-Kamil
+              en: The treaty of 1229 between Frederick II and al-Kamil
             correct: true
             info:
-              de: Es nennt Kampf und Lernen. Beides kommt vor.
-              en: It names fighting and learning. Both occur.
+              de: Hier einigten sich beide Seiten ohne Schlacht.
+              en: Here both sides agreed without a battle.
           - text:
-              de: Ein Urteil, das alle Christen und Muslime gleich beschreibt
-              en: A judgement that describes all Christians and Muslims in the same way
+              de: Der Bericht Raimunds von Aguilers über 1099
+              en: The report of Raymond of Aguilers on 1099
             correct: false
             info:
-              de: Die Quellen zeigen sehr verschiedene Menschen und Zeiten.
-              en: The sources show very different people and times.
+              de: Er berichtet von Gewalt und stützt eher den Satz.
+              en: He reports violence and rather supports the sentence.
           - text:
-              de: Ein Urteil, das eine Religion besser findet
-              en: A judgement that finds one religion better
+              de: Der Bericht Ibn al-Athirs über 1099
+              en: The report of Ibn al-Athir on 1099
             correct: false
             info:
-              de: Geschichte fragt, was geschah, nicht welche Religion besser ist.
-              en: History asks what happened, not which religion is better.
+              de: Er berichtet von Gewalt und stützt eher den Satz.
+              en: He reports violence and rather supports the sentence.
+          - text:
+              de: Der Aufruf des Papstes in Clermont 1095
+              en: The call of the pope at Clermont in 1095
+            correct: false
+            info:
+              de: Der Aufruf rief zum Kampf auf.
+              en: The call urged people to fight.

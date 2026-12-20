@@ -281,59 +281,80 @@ blocks:
       de: Übung
       en: Practice
     blocks:
-      - type: ordering
-        id: mohammed-reihenfolge
-        text:
-          de: Bringe diese Stationen aus Mohammeds Leben in die richtige Reihenfolge, die früheste zuerst.
-          en: Put these stations of Mohammed’s life in the right order, the earliest first.
-        explanation:
-          de:
-            Mohammed wurde um 570 geboren. Um 610 empfing er nach muslimischem Glauben die ersten Worte Gottes. 622 zog er nach
-            Medina, 630 kehrte er zurück und 632 starb er.
-          en:
-            Mohammed was born around 570. Around 610 he received, according to Muslim belief, the first words of God. In 622
-            he moved to Medina, in 630 he returned and in 632 he died.
-        items:
-          - de: Mohammed wächst in Mekka auf
-            en: Mohammed grows up in Mecca
-          - de: Mohammed empfängt die ersten Worte Gottes
-            en: Mohammed receives the first words of God
-          - de: Mohammed zieht mit Anhängern nach Medina
-            en: Mohammed moves to Medina with his followers
-          - de: Mohammed kommt als Anführer nach Mekka zurück
-            en: Mohammed returns to Mecca as a leader
-          - de: Mohammed stirbt in Medina
-            en: Mohammed dies in Medina
       - type: single-choice
-        id: koran-bedeutung
+        id: sure112-deutung
         text:
-          de: Was ist der Koran für Muslime?
-          en: What is the Koran for Muslims?
+          de: "Sure 112 sagt: „Er hat nicht gezeugt und ist nicht gezeugt worden.“ Gegen welche Vorstellung richtet sich der Satz?"
+          en: "Sura 112 says: “He has not begotten and has not been begotten.” Against which idea is the sentence directed?"
         explanation:
-          de: Für Muslime ist der Koran das Wort Gottes. Darum wird er im Gebet gesprochen und mit Respekt behandelt.
-          en: For Muslims the Koran is the word of God. That is why it is recited in prayer and treated with respect.
+          de: "Die Sure betont: Gott ist einer und keiner ist ihm gleich."
+          en: "The sura stresses: God is one and none is like him."
         options:
           - text:
-              de: Ein Gesetzbuch des Kalifen
-              en: A law book of the caliph
-            correct: false
-            info:
-              de: Der Koran ist mehr als ein Gesetzbuch. Er ist vor allem das Buch des Glaubens.
-              en: The Koran is more than a law book. Above all it is the book of faith.
-          - text:
-              de: Das heilige Buch, in dem Gottes Wort steht
-              en: The holy book that holds the word of God
+              de: Gegen die Vorstellung, dass Gott einen Sohn hat.
+              en: Against the idea that God has a son.
             correct: true
             info:
-              de: Der Koran ist das heilige Buch des Islam. Nach dem Glauben der Muslime stammen seine Worte von Gott.
-              en: The Koran is the holy book of Islam. According to Muslim belief its words come from God.
+              de: Für Muslime ist Gott einzig. Er hat keine Kinder und keine Eltern.
+              en: For Muslims God is unique. He has no children and no parents.
           - text:
-              de: Ein Geschichtsbuch über Mohammeds Reisen
-              en: A history book about Mohammed’s journeys
+              de: Gegen die Vorstellung, dass Gott Mohammed berief.
+              en: Against the idea that God called Mohammed.
             correct: false
             info:
-              de: Der Koran ist kein Reisebericht. Er sammelt Worte, die Muslime als Gottes Worte ansehen.
-              en: The Koran is not a travel report. It collects words that Muslims regard as the words of God.
+              de: Das ist für Muslime der Kern ihres Glaubens.
+              en: For Muslims this is the core of their faith.
+          - text:
+              de: Gegen die Vorstellung, dass Gott in Mekka wohnt.
+              en: Against the idea that God lives in Mecca.
+            correct: false
+            info:
+              de: Davon spricht der Text nicht.
+              en: The text does not speak of this.
+          - text:
+              de: Gegen die Vorstellung, dass Menschen beten sollen.
+              en: Against the idea that people should pray.
+            correct: false
+            info:
+              de: Das Gebet ist eine Säule des Islam.
+              en: Prayer is a pillar of Islam.
+      - type: single-choice
+        id: koran-was
+        text:
+          de: Was ist der Koran nach dem Glauben der Muslime?
+          en: What is the Koran according to Muslim belief?
+        explanation:
+          de: Für Muslime ist der Koran das Wort Gottes, nicht das Werk eines Menschen.
+          en: For Muslims the Koran is the word of God, not the work of a human being.
+        options:
+          - text:
+              de: Eine Sammlung von Gebeten der Gelehrten von Medina.
+              en: A collection of prayers by the scholars of Medina.
+            correct: false
+            info:
+              de: Er gilt nicht als Werk von Gelehrten.
+              en: It is not regarded as the work of scholars.
+          - text:
+              de: Das Wort Gottes, das Mohammed empfing.
+              en: The word of God that Mohammed received.
+            correct: true
+            info:
+              de: Darum behandeln Muslime den Koran mit großer Achtung.
+              en: That is why Muslims treat the Koran with great respect.
+          - text:
+              de: Eine Lebensbeschreibung Mohammeds von seinen Schülern.
+              en: A biography of Mohammed by his pupils.
+            correct: false
+            info:
+              de: Der Koran ist keine Lebensbeschreibung.
+              en: The Koran is not a biography.
+          - text:
+              de: Ein Gesetzbuch, das der erste Kalif verfasste.
+              en: A law book written by the first caliph.
+            correct: false
+            info:
+              de: Der Koran gilt nicht als Werk eines Kalifen.
+              en: The Koran is not regarded as the work of a caliph.
       - type: matching
         id: saeulen
         text:
@@ -380,28 +401,43 @@ blocks:
         distractors:
           - de: Einen Pilgerweg nach Rom gehen
             en: Walking a pilgrim path to Rome
-      - type: number
-        id: hidschra-jahre
+      - type: single-choice
+        id: hidschra-grund
         text:
-          de: Mohammed zog 622 nach Medina. 632 starb er. Wie viele Jahre lebte er nach dem Auszug noch? Gib die Zahl an.
-          en: Mohammed moved to Medina in 622. He died in 632. For how many years did he live after the move? Give the number.
+          de: Die islamische Zeitrechnung beginnt mit dem Jahr 622. Warum gerade mit diesem Jahr?
+          en: The Islamic calendar begins with the year 622. Why with this year?
         explanation:
-          de: 632 minus 622 sind 10 Jahre. Er lebte also noch zehn Jahre.
-          en: 632 minus 622 is 10 years. So he lived for another ten years.
-        answer: 10
-        tolerance: 0
-        unit:
-          de: Jahre
-          en: years
-        mistakes:
-          - answer: 11
-            message:
-              de: Du hast ein Jahr zu viel gezählt. Rechne die Jahreszahlen einfach voneinander ab.
-              en: You counted one year too many. Simply subtract the years.
-          - answer: 9
-            message:
-              de: Du hast ein Jahr zu wenig gezählt. Rechne die Jahreszahlen einfach voneinander ab.
-              en: You counted one year too few. Simply subtract the years.
+          de: Die Hidschra gilt als Anfang der muslimischen Gemeinde und der Zeitrechnung.
+          en: The Hijra counts as the beginning of the Muslim community and of the calendar.
+        options:
+          - text:
+              de: In diesem Jahr eroberten die Muslime Mekka.
+              en: In this year the Muslims conquered Mecca.
+            correct: false
+            info:
+              de: Mekka kam erst 630 dazu.
+              en: Mecca came only in 630.
+          - text:
+              de: Mit dem Auszug nach Medina begann die erste Gemeinde der Muslime.
+              en: With the move to Medina the first community of Muslims began.
+            correct: true
+            info:
+              de: Dort konnten die Muslime als Gemeinde leben.
+              en: There the Muslims could live as a community.
+          - text:
+              de: In diesem Jahr wurde Mohammed geboren.
+              en: Mohammed was born in this year.
+            correct: false
+            info:
+              de: Mohammed wurde um 570 geboren.
+              en: Mohammed was born around 570.
+          - text:
+              de: In diesem Jahr war der Koran fertig aufgeschrieben.
+              en: In this year the Koran was completely written down.
+            correct: false
+            info:
+              de: Das geschah erst nach Mohammeds Tod.
+              en: That happened only after Mohammed’s death.
       - type: true-false
         id: mohammed-gottes-sohn
         text:

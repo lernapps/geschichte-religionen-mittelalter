@@ -219,72 +219,43 @@ blocks:
       de: Übung
       en: Practice
     blocks:
-      - type: matching
-        id: wege-erkennen
+      - type: single-choice
+        id: wege-unterschied
         text:
-          de: Welcher Buchstabe auf der Karte gehört zu welchem Ort? Die Karte zeigt die Wege der Kreuzzüge.
-          en: Which letter on the map belongs to which place? The map shows the routes of the Crusades.
-        material:
-          - type: labelled-figure
-            image: images/kreuzzug-wege.svg
-            alt:
-              de:
-                Karte des östlichen Mittelmeers mit Europa und Kleinasien. Eine durchgezogene Linie führt von Clermont (A) in
-                Frankreich über Konstantinopel (B) und Antiochia (C) nach Jerusalem (D). Eine gestrichelte Linie führt von Venedig
-                (E) über das Meer nach Konstantinopel.
-              en:
-                Map of the eastern Mediterranean with Europe and Asia Minor. A solid line leads from Clermont (A) in France via
-                Constantinople (B) and Antioch (C) to Jerusalem (D). A dashed line leads from Venice (E) across the sea to Constantinople.
-            caption:
-              de:
-                "Wege des ersten Kreuzzugs (durchgezogen) und des vierten Kreuzzugs (gestrichelt). Stark vereinfacht: Die Heere
-                zogen auf mehreren Wegen. Eigene Zeichnung nach Fachliteratur."
-              en:
-                "Routes of the First Crusade (solid) and the Fourth Crusade (dashed). Much simplified: the armies took several
-                routes. Own drawing after the specialist literature."
-            legend: false
-            source:
-              de: "eigene Zeichnung, Küsten: Natural Earth (gemeinfrei)"
-              en: "own drawing, coastlines: Natural Earth (public domain)"
-            licence: CC0-1.0
-            labels:
-              - marker: A
-                x: 11.8
-                y: 21.1
-                text:
-                  de: "Clermont: Aufruf des Papstes 1095"
-                  en: "Clermont: call of the pope in 1095"
-              - marker: B
-                x: 74
-                y: 45.1
-                text:
-                  de: Konstantinopel, die Hauptstadt von Byzanz
-                  en: Constantinople, the capital of Byzantium
-              - marker: C
-                x: 91.3
-                y: 69.1
-                text:
-                  de: Antiochia, 1098 erobert
-                  en: Antioch, captured in 1098
-              - marker: D
-                x: 88.9
-                y: 91.1
-                text:
-                  de: Jerusalem, 1099 erobert
-                  en: Jerusalem, captured in 1099
-              - marker: E
-                x: 33.9
-                y: 23.1
-                text:
-                  de: Venedig, Ausgangspunkt des vierten Kreuzzugs
-                  en: Venice, starting point of the Fourth Crusade
+          de: Wie unterschied sich der Weg des ersten Kreuzzugs von dem des vierten?
+          en: How did the route of the First Crusade differ from that of the Fourth?
         explanation:
-          de: Die Karte zeigt den Weg von Clermont über Konstantinopel und Antiochia nach Jerusalem.
-          en: The map shows the way from Clermont via Constantinople and Antioch to Jerusalem.
-        pairsFrom: material
-        distractors:
-          - de: Rom
-            en: Rome
+          de: Der Weg über das Meer hing mit Venedig zusammen. Die Heere des ersten Kreuzzugs zogen zu Fuß.
+          en: The sea route was linked to Venice. The armies of the First Crusade marched on foot.
+        options:
+          - text:
+              de: Beide zogen von Rom aus über die Alpen.
+              en: Both set out from Rome over the Alps.
+            correct: false
+            info:
+              de: Rom war nicht der Ausgangspunkt.
+              en: Rome was not the starting point.
+          - text:
+              de: Der erste zog über Land, der vierte fuhr mit Schiffen von Venedig.
+              en: The first went overland, the fourth sailed from Venice.
+            correct: true
+            info:
+              de: Venedig stellte die Schiffe für den vierten Kreuzzug.
+              en: Venice provided the ships for the Fourth Crusade.
+          - text:
+              de: Beide fuhren mit Schiffen von Venedig aus.
+              en: Both sailed from Venice.
+            correct: false
+            info:
+              de: Der erste Kreuzzug zog zu Land nach Konstantinopel.
+              en: The First Crusade went overland to Constantinople.
+          - text:
+              de: Der erste fuhr von Venedig, der vierte zog über Land.
+              en: The first sailed from Venice, the fourth went overland.
+            correct: false
+            info:
+              de: Es war umgekehrt.
+              en: It was the other way round.
       - type: ordering
         id: kreuzzug-ablauf
         text:
@@ -339,25 +310,67 @@ blocks:
             info:
               de: Die Seldschuken hatten Byzanz große Gebiete abgenommen.
               en: The Seljuks had taken large areas from Byzantium.
-      - type: number
-        id: clermont-jerusalem
+      - type: single-choice
+        id: versprechen
         text:
-          de: Der Papst rief 1095 zum Kreuzzug auf. Jerusalem wurde 1099 erobert. Wie viele Jahre liegen dazwischen?
-          en: The pope called for the Crusade in 1095. Jerusalem was captured in 1099. How many years lie between?
+          de: Was versprach der Papst denen, die an einem Kreuzzug teilnahmen?
+          en: What did the pope promise those who took part in a Crusade?
         explanation:
-          de: 1099 minus 1095 sind 4 Jahre.
-          en: 1099 minus 1095 is 4 years.
-        answer: 4
-        tolerance: 0
-        unit:
-          de: Jahre
-          en: years
-      - type: true-false
-        id: nur-ritter
+          de: Der Ablass war das geistliche Versprechen des Papstes.
+          en: Indulgence was the spiritual promise of the pope.
+        options:
+          - text:
+              de: Ein Stück Land in Jerusalem für jeden Teilnehmer.
+              en: A piece of land in Jerusalem for every participant.
+            correct: false
+            info:
+              de: Land wurde nicht an alle verteilt.
+              en: Land was not given to everyone.
+          - text:
+              de: Ein Amt am Hof des Kaisers von Byzanz.
+              en: An office at the court of the emperor of Byzantium.
+            correct: false
+            info:
+              de: Der Kaiser misstraute den Heeren.
+              en: The emperor distrusted the armies.
+          - text:
+              de: Eine Rente für die Familie zu Hause.
+              en: A pension for the family at home.
+            correct: false
+            info:
+              de: Eine Rente gab es nicht.
+              en: There was no pension.
+          - text:
+              de: Den Erlass von Strafen für Sünden, den Ablass.
+              en: The remission of punishments for sins, indulgence.
+            correct: true
+            info:
+              de: Das machte den Zug für viele Gläubige wichtig.
+              en: This made the expedition important for many believers.
+      - type: matching
+        id: orte-rolle
         text:
-          de: Am ersten Kreuzzug nahmen nur Ritter teil.
-          en: Only knights took part in the First Crusade.
+          de: Welche Rolle hatte der Ort bei den Kreuzzügen?
+          en: What role did the place play in the Crusades?
         explanation:
-          de: Falsch. Auch Bauern, Arme und Frauen zogen mit. Viele kamen unterwegs durch Hunger und Krankheit um.
-          en: False. Peasants, poor people and women went too. Many died on the way from hunger and illness.
-        answer: false
+          de: Orte erzählen die Geschichte der Kreuzzüge.
+          en: Places tell the story of the Crusades.
+        pairs:
+          - left:
+              de: Clermont
+              en: Clermont
+            right:
+              de: Hier rief der Papst 1095 zum Kreuzzug auf
+              en: Here the pope called for the Crusade in 1095
+          - left:
+              de: Konstantinopel
+              en: Constantinople
+            right:
+              de: Hauptstadt von Byzanz, Ziel der Heere und 1204 geplündert
+              en: Capital of Byzantium, goal of the armies and sacked in 1204
+          - left:
+              de: Venedig
+              en: Venice
+            right:
+              de: Stellte die Schiffe für den vierten Kreuzzug
+              en: Provided the ships for the Fourth Crusade

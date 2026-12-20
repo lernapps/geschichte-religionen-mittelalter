@@ -244,6 +244,13 @@ blocks:
           en: The mihrab helps everyone to pray in the same direction.
         options:
           - text:
+              de: Nach Mekka
+              en: Towards Mecca
+            correct: true
+            info:
+              de: Muslime beten in Richtung Mekka. Der Mihrab zeigt sie ihnen.
+              en: Muslims pray in the direction of Mecca. The mihrab shows it.
+          - text:
               de: Nach Jerusalem
               en: Towards Jerusalem
             correct: false
@@ -251,19 +258,19 @@ blocks:
               de: Zu Beginn des Islam betete man auch Richtung Jerusalem. Später wurde Mekka die Richtung.
               en: At the beginning of Islam people also prayed towards Jerusalem. Later Mecca became the direction.
           - text:
-              de: Nach Rom
-              en: Towards Rome
+              de: Nach Medina
+              en: Towards Medina
             correct: false
             info:
-              de: Rom ist die Stadt des Papstes, mit der Moschee hat sie nichts zu tun.
-              en: Rome is the city of the pope; it has nothing to do with the mosque.
+              de: Medina ist wichtig, aber die Gebetsrichtung ist Mekka.
+              en: Medina is important, but the direction of prayer is Mecca.
           - text:
-              de: Nach Mekka
-              en: Towards Mecca
-            correct: true
+              de: Nach Osten
+              en: Towards the east
+            correct: false
             info:
-              de: Muslime beten in Richtung Mekka. Der Mihrab zeigt sie ihnen.
-              en: Muslims pray in the direction of Mecca. The mihrab shows it.
+              de: "Die Richtung hängt vom Ort ab: Sie zeigt nach Mekka."
+              en: "The direction depends on the place: it points to Mecca."
       - type: true-false
         id: allah-gott
         text:
@@ -301,12 +308,12 @@ blocks:
           en: "Respect means: asking, listening and following the rules of the house."
         options:
           - text:
-              de: Laut reden und durch den Raum rennen
-              en: Talking loudly and running through the room
+              de: In jedem Gotteshaus laut mitsprechen, um dazuzugehören
+              en: Speaking along loudly in every house of worship to belong
             correct: false
             info:
-              de: Für die Menschen dort ist es ein Ort der Ruhe und des Gebets.
-              en: For the people there it is a place of quiet and prayer.
+              de: Gäste sprechen nicht mit, wenn sie den Glauben nicht teilen.
+              en: Guests do not speak along if they do not share the faith.
           - text:
               de: Vorher fragen, wann Besucher willkommen sind
               en: Asking beforehand when visitors are welcome
@@ -321,3 +328,10 @@ blocks:
             info:
               de: Das gehört in der Moschee zur Achtung vor dem Gebetsraum.
               en: In a mosque this shows respect for the prayer room.
+          - text:
+              de: Während einer Feier leise bleiben und zuhören
+              en: Staying quiet and listening during a service
+            correct: true
+            info:
+              de: Das zeigt Respekt vor den Betenden.
+              en: This shows respect for the people praying.

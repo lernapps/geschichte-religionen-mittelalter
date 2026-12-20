@@ -281,27 +281,27 @@ blocks:
       - type: matching
         id: quelle-sicht
         text:
-          de: Ordne jeder Quelle zu, aus welcher Sicht sie erzählt.
-          en: Match each source to the view from which it is told.
+          de: Ordne jede Beschreibung dem passenden Bericht zu.
+          en: Match each description to the fitting report.
         explanation:
-          de: Der Name der Quelle sagt oft schon etwas über die Sicht.
-          en: The name of the source often already says something about the view.
+          de: Autor, Zeit und Ort des Schreibens gehören zur Quelle.
+          en: Author, time and place of writing are part of the source.
         pairs:
           - left:
+              de: Schrieb als Priester im Heer und war bei der Eroberung dabei
+              en: Wrote as a priest in the army and was there at the capture
+            right:
               de: Raimund von Aguilers
               en: Raymond of Aguilers
-            right:
-              de: Christlich, Teilnehmer im Kreuzfahrerheer
-              en: Christian, a participant in the Crusader army
           - left:
+              de: Schrieb gut hundert Jahre später in Mosul
+              en: Wrote more than a hundred years later in Mosul
+            right:
               de: Ibn al-Athir
               en: Ibn al-Athir
-            right:
-              de: Muslimisch, Geschichtsschreiber aus Mosul
-              en: Muslim, historian from Mosul
         distractors:
-          - de: Jüdisch, Rabbiner in Mainz
-            en: Jewish, rabbi in Mainz
+          - de: Anna Komnena
+            en: Anna Komnena
       - type: single-choice
         id: augenzeuge
         text:
@@ -349,12 +349,12 @@ blocks:
               de: Die Absicht prägt, was erzählt wird.
               en: The intention shapes what is told.
           - text:
-              de: Einer von beiden hat die Stadt nie gesehen und deshalb gelogen.
-              en: One of them never saw the city and therefore lied.
+              de: Einer schrieb auf Latein, der andere auf Arabisch, darum erzählen sie anders.
+              en: One wrote in Latin, the other in Arabic, so they tell it differently.
             correct: false
             info:
-              de: Das lässt sich so nicht sagen. Auch ein späterer Bericht kann auf Zeugen beruhen. Man prüft solche Berichte.
-              en: That cannot be said like this. A later report can also rest on witnesses. Such reports are checked.
+              de: Die Sprache allein erklärt den Unterschied nicht.
+              en: The language alone does not explain the difference.
           - text:
               de: Die Autoren gehörten zu verschiedenen Religionen und Gruppen.
               en: The authors belonged to different religions and groups.
@@ -369,19 +369,43 @@ blocks:
             info:
               de: Einer schrieb kurz danach, der andere erst viel später.
               en: One wrote soon after, the other much later.
-      - type: true-false
-        id: zahl-uebertrieben
+      - type: single-choice
+        id: zahl-skepsis
         text:
-          de: Eine Zahl in einem alten Bericht ist immer genau richtig.
-          en: A number in an old report is always exactly right.
+          de: Ibn al-Athir nennt eine sehr hohe Zahl von Toten. Was macht Historiker bei dieser Zahl vorsichtig?
+          en: Ibn al-Athir names a very high number of dead. What makes historians careful about this number?
         explanation:
-          de:
-            Falsch. Alte Zahlen sind oft Schätzungen oder sollen etwas zeigen. Historiker prüfen sie, wie die hohe Zahl bei
-            Ibn al-Athir.
-          en:
-            False. Old numbers are often estimates or are meant to show something. Historians check them, like the high number
-            in Ibn al-Athir.
-        answer: false
+          de: "Historiker prüfen Zahlen: Wer schrieb sie, wann und warum?"
+          en: "Historians check numbers: who wrote them, when and why?"
+        options:
+          - text:
+              de: Zahlen aus dem Mittelalter sind immer vollständig erfunden.
+              en: Numbers from the Middle Ages are always completely invented.
+            correct: false
+            info:
+              de: Viele Zahlen sind Schätzungen, aber nicht alle sind erfunden.
+              en: Many numbers are estimates, but not all are invented.
+          - text:
+              de: Die Zahl stammt aus dem Bericht Raimunds von Aguilers.
+              en: The number comes from the report of Raymond of Aguilers.
+            correct: false
+            info:
+              de: Raimund nennt kein solches Bild für die Muslime.
+              en: Raymond gives no such figure for the Muslims.
+          - text:
+              de: Er schrieb mehr als hundert Jahre später und wollte Muslime ermutigen.
+              en: He wrote more than a hundred years later and wanted to encourage Muslims.
+            correct: true
+            info:
+              de: Zeitabstand und Absicht können Zahlen verändern.
+              en: Time gap and intention can change numbers.
+          - text:
+              de: Er war selbst in Jerusalem gewesen und zählte ungenau.
+              en: He had been in Jerusalem himself and counted inaccurately.
+            correct: false
+            info:
+              de: Er war kein Augenzeuge.
+              en: He was not an eyewitness.
       - type: ordering
         id: berichte-zeit
         text:

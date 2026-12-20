@@ -104,32 +104,32 @@ blocks:
       en: Practice
     blocks:
       - type: matching
-        id: woerter-herkunft
+        id: orte-austausch
         text:
-          de: Welches deutsche Wort kommt aus welchem arabischen Wort?
-          en: Which German word comes from which Arabic word?
+          de: Welcher Ort gehört zu welchem Beispiel für Austausch?
+          en: Which place belongs to which example of exchange?
         explanation:
-          de: Viele Wörter aus Handel, Wissenschaft und Alltag kommen aus dem Arabischen.
-          en: Many words from trade, science and daily life come from Arabic.
+          de: Jeder Ort steht für eine Art des Austauschs.
+          en: Each place stands for a kind of exchange.
         pairs:
           - left:
-              de: Zucker
-              en: Sugar
+              de: Toledo
+              en: Toledo
             right:
-              de: sukkar
-              en: sukkar
+              de: Arabische Bücher wurden ins Lateinische übersetzt
+              en: Arabic books were translated into Latin
           - left:
-              de: Admiral
-              en: Admiral
+              de: Palermo
+              en: Palermo
             right:
-              de: amir al-bahr, Herrscher über das Meer
-              en: amir al-bahr, ruler of the sea
+              de: Christen, Muslime und Juden arbeiteten am Hof zusammen
+              en: Christians, Muslims and Jews worked together at court
           - left:
-              de: Ziffer
-              en: Cipher
+              de: Nordafrika
+              en: North Africa
             right:
-              de: sifr, null
-              en: sifr, zero
+              de: Fibonacci lernte dort die neuen Ziffern kennen
+              en: Fibonacci got to know the new numerals there
       - type: multiple-choice
         id: toledo-beispiele
         text:
@@ -147,12 +147,12 @@ blocks:
               de: Fibonacci lernte sie in Nordafrika kennen.
               en: Fibonacci got to know them in North Africa.
           - text:
-              de: Es gab nie Handel zwischen Christen und Muslimen.
-              en: There was never any trade between Christians and Muslims.
+              de: Die Päpste ließen arabische Bücher sammeln und verbrennen.
+              en: The popes had Arabic books collected and burnt.
             correct: false
             info:
-              de: Es gab regen Handel zwischen den Teilen der Mittelmeerwelt.
-              en: There was lively trade between the parts of the Mediterranean world.
+              de: Die Bücher wurden übersetzt und genutzt.
+              en: The books were translated and used.
           - text:
               de: In Toledo wurden arabische Bücher ins Lateinische übersetzt.
               en: In Toledo Arabic books were translated into Latin.
@@ -168,57 +168,96 @@ blocks:
               de: Al-Idrisi zeichnete dort eine Weltkarte.
               en: Al-Idrisi drew a world map there.
       - type: single-choice
-        id: toledo-was
+        id: toledo-wissen
         text:
-          de: Was geschah in Toledo nach 1085?
-          en: What happened in Toledo after 1085?
+          de: Welches Wissen gelangte durch die Übersetzungen in Toledo nach Europa?
+          en: Which knowledge reached Europe through the translations in Toledo?
         explanation:
           de: Toledo wurde ein Ort, an dem Wissen wanderte.
           en: Toledo became a place where knowledge travelled.
         options:
           - text:
-              de: Arabische Bücher wurden ins Lateinische übersetzt.
-              en: Arabic books were translated into Latin.
+              de: Das Wissen über Schießpulver und Kanonen.
+              en: Knowledge of gunpowder and cannons.
+            correct: false
+            info:
+              de: Das spielte in Toledo keine Rolle.
+              en: That played no role in Toledo.
+          - text:
+              de: Die Regeln für den Bau gotischer Kathedralen.
+              en: The rules for building Gothic cathedrals.
+            correct: false
+            info:
+              de: Das gotische Bauen entstand in Europa selbst.
+              en: Gothic building arose in Europe itself.
+          - text:
+              de: Die Handelsregeln der Hanse.
+              en: The trade rules of the Hanseatic League.
+            correct: false
+            info:
+              de: Die Hanse lag im Norden Europas.
+              en: The Hanseatic League lay in northern Europe.
+          - text:
+              de: Wissen über Medizin, Mathematik und Sterne, auch antike Bücher.
+              en: Knowledge of medicine, mathematics and the stars, also ancient books.
             correct: true
             info:
-              de: Dadurch kam Wissen der Araber und der Antike nach Europa.
-              en: This brought knowledge of the Arabs and of antiquity to Europe.
+              de: Viele Werke kamen über arabische Übersetzungen.
+              en: Many works came through Arabic translations.
+      - type: single-choice
+        id: ziffern-neu
+        text:
+          de: Was war an den Ziffern neu, die Fibonacci 1202 in Europa bekannt machte?
+          en: What was new about the numerals that Fibonacci made known in Europe in 1202?
+        explanation:
+          de: Die neuen Ziffern kamen aus Indien über die arabische Welt.
+          en: The new numerals came from India via the Arab world.
+        options:
           - text:
-              de: Alle Muslime mussten die Stadt verlassen.
-              en: All Muslims had to leave the city.
+              de: Es waren römische Zahlen mit neuen Zeichen.
+              en: They were Roman numerals with new signs.
             correct: false
             info:
-              de: Viele blieben. Übersetzt wurde oft mit Hilfe von Juden und arabisch sprechenden Christen.
-              en: Many stayed. Translations were often made with the help of Jews and Arabic-speaking Christians.
+              de: Römische Zahlen hatten keine Null.
+              en: Roman numerals had no zero.
           - text:
-              de: Die Bibliothek wurde verbrannt.
-              en: The library was burnt.
+              de: Sie kamen aus Griechenland über Byzanz.
+              en: They came from Greece via Byzantium.
             correct: false
             info:
-              de: Die Bücher wurden gerade genutzt und übersetzt.
-              en: The books were in fact used and translated.
-      - type: number
-        id: fibonacci-jahre
+              de: Die Griechen rechneten anders.
+              en: The Greeks calculated differently.
+          - text:
+              de: Sie wurden von den Kreuzfahrern erfunden.
+              en: They were invented by the Crusaders.
+            correct: false
+            info:
+              de: Sie waren viel älter und aus Indien.
+              en: They were much older and from India.
+          - text:
+              de: Sie kamen aus Indien über die arabische Welt und hatten eine Null.
+              en: They came from India via the Arab world and had a zero.
+            correct: true
+            info:
+              de: Mit der Null lässt sich viel leichter rechnen.
+              en: With a zero calculating is much easier.
+      - type: ordering
+        id: wissen-weg
         text:
-          de: Fibonacci schrieb 1202 sein Rechenbuch. Wie viele Jahre liegen zwischen 1085 (Toledo) und 1202?
-          en: Fibonacci wrote his book of calculation in 1202. How many years lie between 1085 (Toledo) and 1202?
+          de: Wie kam antikes Wissen nach Europa? Bringe die Schritte in die richtige Reihenfolge, den frühesten zuerst.
+          en: How did ancient knowledge come to Europe? Put the steps in the right order, the earliest first.
         explanation:
-          de: 1202 minus 1085 sind 117 Jahre.
-          en: 1202 minus 1085 is 117 years.
-        answer: 117
-        tolerance: 0
-        unit:
-          de: Jahre
-          en: years
-      - type: true-false
-        id: nur-krieg
-        text:
-          de: Christen und Muslime kämpften im Mittelalter nur gegeneinander.
-          en: Christians and Muslims in the Middle Ages only fought each other.
-        explanation:
-          de: Falsch. Es gab auch Handel, Verträge und Austausch von Wissen und Wörtern.
-          en: False. There was also trade, treaties and an exchange of knowledge and words.
-        answer: false
+          de: Das Wissen wanderte von den Griechen über die Araber nach Europa.
+          en: The knowledge travelled from the Greeks via the Arabs to Europe.
+        items:
+          - de: Griechische Gelehrte schreiben Bücher
+            en: Greek scholars write books
+          - de: Arabische Gelehrte übersetzen sie ins Arabische
+            en: Arab scholars translate them into Arabic
+          - de: In Toledo übersetzt man sie ins Lateinische
+            en: In Toledo they are translated into Latin
+          - de: Die Bücher werden an europäischen Schulen gelesen
+            en: The books are read at European schools
   - type: section
     id: heute
     title:

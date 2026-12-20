@@ -210,48 +210,79 @@ blocks:
           - de: Araber setzen nach Spanien über
             en: Arabs cross over to Spain
       - type: single-choice
-        id: byzanz-hauptstadt
+        id: religionen-gemischt
         text:
-          de: Was war die Hauptstadt von Byzanz?
-          en: What was the capital of Byzantium?
+          de: Welche Aussage über die drei Teile der Mittelmeerwelt um 750 stimmt?
+          en: Which statement about the three parts of the Mediterranean world about 750 is right?
         explanation:
-          de: Konstantinopel, das heutige Istanbul, blieb bis 1453 die Hauptstadt.
-          en: Constantinople, today’s Istanbul, remained the capital until 1453.
+          de: Die Karte zeigt Herrschaft, nicht die Religion jedes Menschen.
+          en: The map shows rule, not the religion of each person.
         options:
           - text:
-              de: Bagdad
-              en: Baghdad
+              de: In jedem Teil gehörten alle Menschen derselben Religion an.
+              en: In each part all people belonged to the same religion.
             correct: false
             info:
-              de: Bagdad war ab 762 Hauptstadt der Kalifen.
-              en: Baghdad became the capital of the caliphs in 762.
+              de: Das war nirgends so.
+              en: That was nowhere so.
           - text:
-              de: Konstantinopel
-              en: Constantinople
+              de: Die Grenzen der Teile folgten genau den Grenzen der Religionen.
+              en: The borders of the parts followed exactly the borders of the religions.
+            correct: false
+            info:
+              de: Die Reiche und die Religionen deckten sich nicht.
+              en: The empires and the religions did not coincide.
+          - text:
+              de: Muslime lebten nur im Süden und Christen nur im Norden.
+              en: Muslims lived only in the south and Christians only in the north.
+            correct: false
+            info:
+              de: Christen lebten auch im Osten und unter muslimischer Herrschaft.
+              en: Christians also lived in the East and under Muslim rule.
+          - text:
+              de: In jedem Teil lebten auch Menschen anderer Religionen.
+              en: In each part there also lived people of other religions.
             correct: true
             info:
-              de: Die Stadt am Bosporus war das Zentrum von Byzanz.
-              en: The city on the Bosporus was the centre of Byzantium.
+              de: Zum Beispiel Juden in allen Teilen und Christen unter muslimischer Herrschaft.
+              en: For example Jews in all parts and Christians under Muslim rule.
+      - type: single-choice
+        id: mittelmeer-verband
+        text:
+          de: Warum verband das Mittelmeer die drei Teile und trennte sie auch?
+          en: Why did the Mediterranean connect the three parts and also separate them?
+        explanation:
+          de: Das Meer war Weg für Handel, Ideen und Heere zugleich.
+          en: The sea was a route for trade, ideas and armies at once.
+        options:
           - text:
-              de: Rom
-              en: Rome
+              de: Das Meer lag so weit weg, dass niemand es überquerte.
+              en: The sea lay so far away that nobody crossed it.
             correct: false
             info:
-              de: Rom lag im lateinischen Europa. Dort saß der Papst.
-              en: Rome lay in Latin Europe. The pope sat there.
-      - type: true-false
-        id: ein-reich
-        text:
-          de: Um 750 gehörten alle Länder rund ums Mittelmeer zu einem Reich.
-          en: About 750 all countries around the Mediterranean belonged to one empire.
-        explanation:
-          de:
-            "Falsch. Es gab drei große Teile: das lateinische Europa, Byzanz und die islamische Welt. Das Mittelmeer verband
-            sie, aber trennte sie auch."
-          en:
-            "False. There were three large parts: Latin Europe, Byzantium and the Islamic world. The Mediterranean connected
-            them, but also separated them."
-        answer: false
+              de: Das Mittelmeer war ein wichtiger Verkehrsweg.
+              en: The Mediterranean was an important route.
+          - text:
+              de: Schiffe brachten Waren und Ideen, aber auch Heere von Küste zu Küste.
+              en: Ships carried goods and ideas, but also armies from coast to coast.
+            correct: true
+            info:
+              de: So gab es Handel und Austausch und zugleich Kriege.
+              en: So there was trade and exchange, and also wars.
+          - text:
+              de: Es gab nur Handel, weil kein Herrscher Kriegsschiffe besaß.
+              en: There was only trade because no ruler owned warships.
+            correct: false
+            info:
+              de: Es gab Flotten und Seekriege.
+              en: There were fleets and sea wars.
+          - text:
+              de: Es gab nur Krieg, weil die Religionen jeden Handel verboten.
+              en: There was only war because the religions forbade all trade.
+            correct: false
+            info:
+              de: Handel zwischen den Teilen gab es immer.
+              en: There was always trade between the parts.
   - type: section
     id: urteil
     title:
@@ -306,32 +337,43 @@ blocks:
               de: Das ist ein Beleg für das Trennende in der Herrschaft. Zugleich lebten in jedem Reich Menschen mehrerer Religionen.
               en: This is evidence for what separated them in rule. At the same time people of several religions lived in each empire.
       - type: single-choice
-        id: urteil-art
+        id: urteil-fehlt
         text:
-          de: Welche Art von Urteil ist die Antwort „Sie waren verbunden und getrennt“?
-          en: What kind of judgement is the answer “They were connected and separated”?
+          de:
+            "Jemand schreibt: „Juden, Christen und Muslime waren Feinde, weil sie verschiedene Religionen hatten.“ Was fehlt
+            diesem Urteil?"
+          en:
+            "Someone writes: “Jews, Christians and Muslims were enemies because they had different religions.” What is missing
+            in this judgement?"
         explanation:
-          de: Gute Urteile in der Geschichte nennen mehrere Seiten und stützen sich auf Belege.
-          en: Good judgements in history name several sides and rely on evidence.
+          de: Gute Urteile nennen Belege für mehrere Seiten, nicht nur für eine.
+          en: Good judgements give evidence for several sides, not only for one.
         options:
           - text:
-              de: Ein Urteil, das nur das Trennende sieht
-              en: A judgement that sees only what separated them
+              de: Die genauen Jahreszahlen aller Religionen.
+              en: The exact years of all the religions.
             correct: false
             info:
-              de: Die Antwort nennt auch das Verbindende.
-              en: The answer also names what connected them.
+              de: Jahreszahlen allein machen ein Urteil nicht ausgewogen.
+              en: Years alone do not make a judgement balanced.
           - text:
-              de: Ein Urteil, das nur das Verbindende sieht
-              en: A judgement that sees only what connected them
+              de: Ein Urteil darüber, welche Religion die beste ist.
+              en: A judgement about which religion is the best.
             correct: false
             info:
-              de: Die Antwort nennt auch das Trennende.
-              en: The answer also names what separated them.
+              de: Die Geschichte bewertet Religionen nicht.
+              en: History does not rate religions.
           - text:
-              de: Ein Urteil, das beide Seiten nennt und abwägt
-              en: A judgement that names both sides and weighs them up
+              de: Eine Zahl über die Größe der Heere.
+              en: A number for the size of the armies.
+            correct: false
+            info:
+              de: Das sagt nichts über das Verhältnis der Religionen.
+              en: That says nothing about the relationship of the religions.
+          - text:
+              de: Belege für Verbindendes, etwa gemeinsame Wurzeln und Zusammenleben.
+              en: Evidence of what connected them, such as shared roots and living together.
             correct: true
             info:
-              de: Es nennt Verbindendes und Trennendes. Beides hat Belege.
-              en: It names what connected and what separated. Both have evidence.
+              de: Ein Urteil braucht Belege für beide Seiten, sonst sieht es nur eine.
+              en: A judgement needs evidence for both sides, otherwise it sees only one.

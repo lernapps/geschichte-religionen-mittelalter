@@ -230,32 +230,38 @@ blocks:
       en: Practice
     blocks:
       - type: matching
-        id: lebensstationen
+        id: kirche-begriffe
         text:
-          de: Welche Feier der Kirche gehörte zu welchem Abschnitt im Leben?
-          en: Which celebration of the church belonged to which stage of life?
+          de: Ordne jeden Begriff aus dem Leben der Kirche seiner Bedeutung zu.
+          en: Match each term from the life of the church to its meaning.
         explanation:
-          de: Die Kirche begleitete die Menschen von der Geburt bis zum Tod.
-          en: The church accompanied people from birth to death.
+          de: Diese Begriffe prägten das Leben der Menschen mit der Kirche.
+          en: These terms shaped the life of people with the church.
         pairs:
           - left:
-              de: Geburt
-              en: Birth
+              de: Zehnter
+              en: Tithe
             right:
-              de: Taufe
-              en: Baptism
+              de: Abgabe von einem Zehntel der Ernte
+              en: Payment of a tenth of the harvest
           - left:
-              de: Heirat
-              en: Marriage
+              de: Pilgerfahrt
+              en: Pilgrimage
             right:
-              de: Trauung in der Kirche
-              en: Wedding in the church
+              de: Reise zu einem heiligen Ort aus Glauben
+              en: Journey to a holy place out of faith
           - left:
-              de: Tod
-              en: Death
+              de: Ablass
+              en: Indulgence
             right:
-              de: Beerdigung mit Gebet
-              en: Burial with prayer
+              de: Erlass von Strafen für Sünden
+              en: Remission of punishments for sins
+          - left:
+              de: Reliquie
+              en: Relic
+            right:
+              de: Überrest eines Heiligen
+              en: Remains of a saint
       - type: multiple-choice
         id: kirche-rollen
         text:
@@ -266,12 +272,12 @@ blocks:
           en: "The church was more than a building: it shaped festivals, payments and help."
         options:
           - text:
-              de: Sie baute Fabriken und Eisenbahnen.
-              en: It built factories and railways.
+              de: Sie ließ alle Kinder im Dorf lesen und schreiben lernen.
+              en: It had all children in the village learn to read and write.
             correct: false
             info:
-              de: Fabriken und Eisenbahnen gibt es erst viel später.
-              en: Factories and railways came much later.
+              de: Lesen und Schreiben konnten nur wenige, meist Geistliche.
+              en: Only few could read and write, mostly clergy.
           - text:
               de: Sie feierte Taufe, Hochzeit und Beerdigung.
               en: It celebrated baptism, weddings and burials.
@@ -316,45 +322,48 @@ blocks:
               de: Du hast den Rest ausgerechnet, nicht den Zehnten.
               en: You worked out the rest, not the tithe.
       - type: single-choice
-        id: papst-spitze
+        id: west-ost
         text:
-          de: Wer stand im lateinischen Europa an der Spitze der Kirche?
-          en: Who stood at the head of the church in Latin Europe?
+          de: Welcher Unterschied bestand um das Jahr 1000 zwischen den Christen im Westen und im Osten?
+          en: What difference existed around the year 1000 between Christians in the West and in the East?
         explanation:
-          de: Im Westen war der Papst das Oberhaupt, im Osten gab es eine eigene orthodoxe Kirche.
-          en: In the West the pope was the head, in the East there was an Orthodox church of its own.
+          de: Die Kirchen im Westen und Osten hatten verschiedene Leitung und Sprache.
+          en: The churches in the West and East had different leadership and language.
         options:
           - text:
-              de: Der Kaiser in Konstantinopel
-              en: The emperor in Constantinople
+              de: Im Osten gehörten die Christen zur Kirche der Kalifen.
+              en: In the East the Christians belonged to the church of the caliphs.
             correct: false
             info:
-              de: Er war Herrscher von Byzanz. Die Kirche dort war orthodox.
-              en: He ruled Byzantium. The church there was Orthodox.
+              de: Die Kalifen führten keine christliche Kirche.
+              en: The caliphs did not lead a Christian church.
           - text:
-              de: Der Papst in Rom
-              en: The pope in Rome
+              de: Im Westen feierte man Weihnachten, im Osten gab es es nicht.
+              en: In the West people celebrated Christmas, in the East it did not exist.
+            correct: false
+            info:
+              de: Beide Kirchen kennen Weihnachten und Ostern.
+              en: Both churches know Christmas and Easter.
+          - text:
+              de: Im Westen führte der Papst die Kirche, im Osten gab es eine eigene Kirche.
+              en: In the West the pope led the church, in the East there was a church of its own.
             correct: true
             info:
-              de: Der Papst war das Oberhaupt der lateinischen Kirche.
-              en: The pope was the head of the Latin church.
+              de: Die orthodoxe Kirche erkannte den Papst nicht als Oberhaupt an.
+              en: The Orthodox church did not recognise the pope as its head.
           - text:
-              de: Der Kalif in Bagdad
-              en: The caliph in Baghdad
+              de: Im Westen sprach man in der Kirche Griechisch, im Osten Latein.
+              en: In the West church language was Greek, in the East Latin.
             correct: false
             info:
-              de: Der Kalif war der Führer der Muslime, nicht der Christen.
-              en: The caliph was the leader of the Muslims, not of the Christians.
+              de: "Es war umgekehrt: Im Westen Latein, im Osten Griechisch."
+              en: "It was the other way round: Latin in the West, Greek in the East."
       - type: true-false
-        id: eine-kirche
+        id: orthodox-papst
         text:
-          de: Im Mittelalter hatten alle Christen in Europa und Byzanz die gleiche Kirche mit dem gleichen Oberhaupt.
-          en: In the Middle Ages all Christians in Europe and Byzantium had the same church with the same head.
+          de: Die orthodoxe Kirche in Konstantinopel erkannte den Papst in Rom als ihr Oberhaupt an.
+          en: The Orthodox church in Constantinople recognised the pope in Rome as its head.
         explanation:
-          de:
-            Falsch. Im Westen war der Papst das Oberhaupt, im Osten die orthodoxe Kirche. 1054 begann die Spaltung der beiden
-            Kirchen.
-          en:
-            False. In the West the pope was the head, in the East the Orthodox church. In 1054 the split of the two churches
-            began.
+          de: Falsch. Die Kirchen gingen getrennte Wege. 1054 begann die Spaltung.
+          en: False. The churches went separate ways. In 1054 the split began.
         answer: false

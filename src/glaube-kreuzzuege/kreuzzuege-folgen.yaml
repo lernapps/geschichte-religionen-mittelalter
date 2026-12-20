@@ -157,58 +157,76 @@ blocks:
             en: Frederick II gets Jerusalem by treaty
           - de: Akkon fällt
             en: Acre falls
-      - type: number
-        id: jerusalem-dauer
-        text:
-          de: Jerusalem war von 1099 bis 1187 in der Hand der Kreuzfahrer. Wie viele Jahre waren das?
-          en: Jerusalem was in the hands of the Crusaders from 1099 to 1187. How many years was that?
-        explanation:
-          de: 1187 minus 1099 sind 88 Jahre.
-          en: 1187 minus 1099 is 88 years.
-        answer: 88
-        tolerance: 0
-        unit:
-          de: Jahre
-          en: years
-        mistakes:
-          - answer: 98
-            message:
-              de: Du hast die Zehnerstelle falsch abgezogen. Rechne 1187 minus 1099 noch einmal Schritt für Schritt.
-              en: You subtracted the tens place wrongly. Work out 1187 minus 1099 again step by step.
-          - answer: 87
-            message:
-              de: "Fast: Es fehlt ein Jahr. Zähle noch einmal nach."
-              en: "Nearly: one year is missing. Count again."
       - type: single-choice
-        id: vierter-kreuzzug
+        id: saladin-vergleich
         text:
-          de: Was geschah beim vierten Kreuzzug 1204?
-          en: What happened on the Fourth Crusade in 1204?
+          de: Wie ging Saladin 1187 nach den Berichten mit Jerusalem um, im Vergleich zu den Kreuzfahrern 1099?
+          en: How, according to the reports, did Saladin treat Jerusalem in 1187 compared with the Crusaders in 1099?
         explanation:
-          de: "Der vierte Kreuzzug zeigt: Kreuzzüge trafen auch Christen. Venedigs Interessen spielten eine große Rolle."
-          en: The Fourth Crusade shows that Crusades hit Christians, too. The interests of Venice played a large role.
+          de: Die Quellen sprechen von einem milderen Umgang, auch wenn Jerusalem wieder muslimisch wurde.
+          en: The sources speak of milder treatment, even though Jerusalem became Muslim again.
         options:
           - text:
-              de: Kreuzfahrer eroberten Jerusalem zurück.
-              en: Crusaders won back Jerusalem.
+              de: Er verbot allen Christen den Zugang zur Stadt.
+              en: He forbade all Christians access to the city.
             correct: false
             info:
-              de: Jerusalem fiel erst 1229 durch Vertrag wieder an die Christen.
-              en: Jerusalem returned to the Christians only in 1229 by treaty.
+              de: Pilger kamen weiter, später ausdrücklich erlaubt.
+              en: Pilgrims kept coming, later expressly allowed.
           - text:
-              de: Saladin besiegte die Kreuzfahrer bei Hattin.
-              en: Saladin defeated the Crusaders at Hattin.
+              de: Er schenkte die Stadt dem Papst.
+              en: He gave the city to the pope.
             correct: false
             info:
-              de: Das war 1187, also früher.
-              en: That was in 1187, so earlier.
+              de: Davon berichtet keine Quelle.
+              en: No source reports this.
           - text:
-              de: Kreuzfahrer plünderten die christliche Stadt Konstantinopel.
-              en: Crusaders plundered the Christian city of Constantinople.
+              de: Er ging milder mit den Besiegten um und ließ Juden zurückkehren.
+              en: He treated the defeated more mildly and let Jews return.
             correct: true
             info:
-              de: Das geschah, obwohl der Kreuzzug ursprünglich Ägypten treffen sollte.
-              en: This happened although the Crusade had originally been meant for Egypt.
+              de: So berichten muslimische und christliche Chroniken.
+              en: So report Muslim and Christian chronicles.
+          - text:
+              de: Er ließ die Stadt zerstören und die Mauern abtragen.
+              en: He had the city destroyed and the walls pulled down.
+            correct: false
+            info:
+              de: Jerusalem blieb bestehen.
+              en: Jerusalem remained.
+      - type: matching
+        id: jahr-ereignis
+        text:
+          de: Ordne jedem Ereignis sein Jahr zu.
+          en: Match each event to its year.
+        explanation:
+          de: Von 1187 bis 1291 verlor und gewann man Jerusalem, bis die Kreuzfahrer ihre letzte Stadt verloren.
+          en: From 1187 to 1291 Jerusalem was lost and won until the Crusaders lost their last city.
+        pairs:
+          - left:
+              de: Saladin gewinnt Jerusalem zurück
+              en: Saladin wins Jerusalem back
+            right:
+              de: "1187"
+              en: "1187"
+          - left:
+              de: Kreuzfahrer plündern Konstantinopel
+              en: Crusaders sack Constantinople
+            right:
+              de: "1204"
+              en: "1204"
+          - left:
+              de: Vertrag zwischen Friedrich II. und al-Kamil
+              en: Treaty between Frederick II and al-Kamil
+            right:
+              de: "1229"
+              en: "1229"
+          - left:
+              de: Akkon fällt
+              en: Acre falls
+            right:
+              de: "1291"
+              en: "1291"
       - type: multiple-choice
         id: folgen-kreuzzuege
         text:
@@ -233,12 +251,12 @@ blocks:
               de: Auch an die Gewalt gegen Juden 1096 erinnerte man sich lange.
               en: The violence against Jews in 1096 was remembered for a long time, too.
           - text:
-              de: Die Muslime eroberten danach ganz Europa.
-              en: The Muslims afterwards conquered all of Europe.
+              de: Die Kirche verlor danach jeden Einfluss auf die Herrscher.
+              en: The church afterwards lost all influence over rulers.
             correct: false
             info:
-              de: Das stimmt nicht. Die Kreuzzüge führten nicht dazu.
-              en: That is not true. The Crusades did not lead to this.
+              de: Die Kirche blieb sehr mächtig.
+              en: The church remained very powerful.
           - text:
               de: Venedig und Genua gewannen an Reichtum durch den Handel.
               en: Venice and Genoa gained wealth through trade.
@@ -247,11 +265,11 @@ blocks:
               de: Sie lieferten Schiffe und handelten mit Waren aus dem Osten.
               en: They supplied ships and traded in goods from the East.
       - type: true-false
-        id: vertrag-1229
+        id: tempelberg-1229
         text:
-          de: Jerusalem kam 1229 durch einen Vertrag an die Christen, ohne Schlacht.
-          en: Jerusalem came to the Christians in 1229 by treaty, without a battle.
+          de: Durch den Vertrag von 1229 kam auch der Tempelberg mit dem Felsendom an die Christen.
+          en: By the treaty of 1229 the Temple Mount with the Dome of the Rock also came to the Christians.
         explanation:
-          de: Richtig. Friedrich II. verhandelte mit dem Sultan al-Kamil. Es ging also nicht nur um Kampf.
-          en: Right. Frederick II negotiated with Sultan al-Kamil. So it was not only about fighting.
-        answer: true
+          de: Falsch. Der Tempelberg blieb in muslimischer Hand. Darum waren viele unzufrieden.
+          en: False. The Temple Mount stayed in Muslim hands. That is why many were unhappy.
+        answer: false

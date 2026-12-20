@@ -275,35 +275,42 @@ blocks:
               de: Koran
               en: Koran
       - type: single-choice
-        id: stammvater
+        id: abraham-gestalt
         text:
-          de: Von welcher Gestalt erzählen Juden, Christen und Muslime alle als Vorbild des Glaubens?
-          en: Of which figure do Jews, Christians and Muslims all tell as a model of faith?
+          de: Welche Gestalt ist Juden, Christen und Muslimen gemeinsam als Vorbild im Glauben wichtig?
+          en: Which figure is important to Jews, Christians and Muslims alike as a model of faith?
         explanation:
           de: Darum spricht man manchmal von den „abrahamitischen“ Religionen.
           en: This is why people sometimes speak of the “Abrahamic” religions.
         options:
           - text:
+              de: Mohammed
+              en: Mohammed
+            correct: false
+            info:
+              de: Mohammed ist ein Prophet nur im Islam.
+              en: Mohammed is a prophet only in Islam.
+          - text:
+              de: Jesus
+              en: Jesus
+            correct: false
+            info:
+              de: Für Juden ist Jesus kein Vorbild des Glaubens.
+              en: For Jews Jesus is not a model of faith.
+          - text:
+              de: Paulus
+              en: Paul
+            correct: false
+            info:
+              de: Paulus gehört nur zum Christentum.
+              en: Paul belongs only to Christianity.
+          - text:
               de: Abraham
               en: Abraham
             correct: true
             info:
-              de: Abraham ist die gemeinsame Gestalt der drei Religionen.
-              en: Abraham is the shared figure of the three religions.
-          - text:
-              de: Konstantin
-              en: Constantine
-            correct: false
-            info:
-              de: Konstantin war ein römischer Kaiser, kein Stammvater des Glaubens.
-              en: Constantine was a Roman emperor, not a father of faith.
-          - text:
-              de: Karl der Große
-              en: Charlemagne
-            correct: false
-            info:
-              de: Karl war ein Frankenkönig. Er lebte viel später.
-              en: Charlemagne was a Frankish king. He lived much later.
+              de: Von Abraham erzählen alle drei Religionen.
+              en: All three religions tell of Abraham.
       - type: multiple-choice
         id: gemeinsam
         text:
@@ -343,27 +350,67 @@ blocks:
             info:
               de: Beide kommen in den heiligen Büchern aller drei vor.
               en: Both appear in the holy books of all three.
-      - type: true-false
-        id: jesus-islam
+      - type: matching
+        id: jesus-sichten
         text:
-          de: Für Muslime ist Jesus ein Prophet.
-          en: For Muslims Jesus is a prophet.
+          de: Welche Sicht auf Jesus hat welche Religion?
+          en: Which view of Jesus belongs to which religion?
         explanation:
-          de: Richtig. Im Koran wird Jesus als Prophet verehrt. Muslime glauben aber nicht, dass er Gottes Sohn ist.
-          en: Right. In the Koran Jesus is honoured as a prophet. Muslims do not believe, however, that he is the Son of God.
-        answer: true
-      - type: ordering
-        id: religionen-entstehung
+          de: Jesus ist im Christentum und im Islam wichtig, aber jede Religion sieht ihn anders.
+          en: Jesus matters in Christianity and in Islam, but each religion sees him differently.
+        pairs:
+          - left:
+              de: Judentum
+              en: Judaism
+            right:
+              de: Ein Mensch, aber nicht der erwartete Retter
+              en: A human being, but not the expected saviour
+          - left:
+              de: Christentum
+              en: Christianity
+            right:
+              de: Der Sohn Gottes, der Christus
+              en: The Son of God, the Christ
+          - left:
+              de: Islam
+              en: Islam
+            right:
+              de: Ein großer Prophet, aber nicht Gottes Sohn
+              en: A great prophet, but not the Son of God
+      - type: single-choice
+        id: gebot-liebe
         text:
-          de: Die drei Religionen entstanden nacheinander. Welche kam zuerst, welche zuletzt? Bringe sie in die richtige Reihenfolge.
-          en: The three religions arose one after another. Which came first, which last? Put them in the right order.
+          de: Die Tora und Jesus nennen beide das Gebot, Gott zu lieben. Was zeigt das?
+          en: The Torah and Jesus both name the commandment to love God. What does this show?
         explanation:
-          de: Das Judentum ist die älteste Religion der drei. Das Christentum entstand im 1. Jahrhundert, der Islam im 7. Jahrhundert.
-          en: Judaism is the oldest of the three religions. Christianity arose in the 1st century, Islam in the 7th century.
-        items:
-          - de: Judentum
-            en: Judaism
-          - de: Christentum
-            en: Christianity
-          - de: Islam
-            en: Islam
+          de: Die Religionen haben gemeinsame Wurzeln, aber auch eigene Wege.
+          en: The religions have common roots, but also ways of their own.
+        options:
+          - text:
+              de: Muslime haben das Gebot zuerst aufgeschrieben.
+              en: Muslims were the first to write the commandment down.
+            correct: false
+            info:
+              de: Der Islam entstand erst viel später.
+              en: Islam arose much later.
+          - text:
+              de: Jesus griff ein Gebot aus der Tora auf.
+              en: Jesus took up a commandment from the Torah.
+            correct: true
+            info:
+              de: Das Christentum entstand im Judentum und kennt dessen Gebote.
+              en: Christianity arose within Judaism and knows its commandments.
+          - text:
+              de: Die Tora übernahm das Gebot aus dem Neuen Testament.
+              en: The Torah took the commandment over from the New Testament.
+            correct: false
+            info:
+              de: Die Tora ist viel älter als das Neue Testament.
+              en: The Torah is much older than the New Testament.
+          - text:
+              de: Juden und Christen haben dieselbe heilige Schrift.
+              en: Jews and Christians have the same holy scripture.
+            correct: false
+            info:
+              de: Die Christen haben zusätzlich das Neue Testament.
+              en: Christians also have the New Testament.

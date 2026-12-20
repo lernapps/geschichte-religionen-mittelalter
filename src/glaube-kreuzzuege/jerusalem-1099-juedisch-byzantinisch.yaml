@@ -222,8 +222,8 @@ blocks:
           de: Was gewinnt man, wenn man mehrere Sichten vergleicht? Wähle alle richtigen aus.
           en: What do you gain when you compare several views? Choose all that are right.
         explanation:
-          de: Mehrere Quellen helfen, ein Ereignis genauer zu verstehen. Eine Wertung der Religionen ist nicht ihre Aufgabe.
-          en: Several sources help to understand an event more precisely. Judging religions is not their task.
+          de: Mehrere Quellen helfen, ein Ereignis genauer zu verstehen.
+          en: Several sources help to understand an event more precisely.
         options:
           - text:
               de: Man sieht, wer was erlebte und warum es verschieden erzählt wird.
@@ -240,35 +240,57 @@ blocks:
               de: Was eine Quelle verschweigt, nennt oft eine andere.
               en: What one source leaves out, another often mentions.
           - text:
-              de: Man findet heraus, welche Religion recht hat.
-              en: You find out which religion is right.
+              de: Man findet die eine Quelle, die immer die volle Wahrheit sagt.
+              en: You find the one source that always tells the full truth.
             correct: false
             info:
-              de: Das ist keine Frage der Geschichte. Die Geschichte fragt, was geschah und warum.
-              en: That is not a question for history. History asks what happened and why.
-      - type: number
-        id: rheinland-jerusalem
+              de: Jede Quelle hat eine Sicht und Grenzen.
+              en: Every source has a view and limits.
+          - text:
+              de: Man entscheidet, welche Gruppe damals recht hatte.
+              en: You decide which group was right back then.
+            correct: false
+            info:
+              de: Es geht ums Verstehen, nicht um ein Urteil über Gruppen.
+              en: The aim is understanding, not a verdict on groups.
+      - type: matching
+        id: quellen-inhalt
         text:
-          de:
-            Kreuzfahrer griffen 1096 jüdische Gemeinden im Rheinland an. Jerusalem wurde 1099 erobert. Wie viele Jahre liegen
-            dazwischen?
-          en:
-            Crusaders attacked Jewish communities in the Rhineland in 1096. Jerusalem was captured in 1099. How many years lie
-            between?
+          de: Welche Quelle erzählt was?
+          en: Which source tells what?
         explanation:
-          de: 1099 minus 1096 sind 3 Jahre. Die Gewalt gegen Juden begann also schon auf dem Weg ins Heilige Land.
-          en: 1099 minus 1096 is 3 years. So violence against Jews began already on the way to the Holy Land.
-        answer: 3
-        tolerance: 0
-        unit:
-          de: Jahre
-          en: years
+          de: Jede Quelle zeigt einen anderen Teil des Geschehens.
+          en: Each source shows a different part of the events.
+        pairs:
+          - left:
+              de: Briefe der Geniza
+              en: Geniza letters
+            right:
+              de: Gemeinden kaufen Gefangene und Torarollen frei
+              en: Communities buy back prisoners and Torah scrolls
+          - left:
+              de: Anna Komnena
+              en: Anna Komnena
+            right:
+              de: Der Kaiser lässt die Anführer schwören, Städte zurückzugeben
+              en: The emperor makes the leaders swear to return cities
+          - left:
+              de: Chroniken von 1096
+              en: Chronicles of 1096
+            right:
+              de: Angriffe auf jüdische Gemeinden im Rheinland
+              en: Attacks on Jewish communities in the Rhineland
+        distractors:
+          - de: Der Papst ordnet Gewalt gegen Juden an
+            en: The pope orders violence against Jews
       - type: true-false
-        id: juden-nur-opfer
+        id: papst-1096
         text:
-          de: "Aus den Quellen lernen wir: Juden haben 1096 und 1099 Gewalt erlebt, und jüdische Gemeinden halfen einander."
-          en: "From the sources we learn: Jews experienced violence in 1096 and 1099, and Jewish communities helped each other."
+          de: Der Papst ordnete die Angriffe auf jüdische Gemeinden im Rheinland 1096 an.
+          en: The pope ordered the attacks on Jewish communities in the Rhineland in 1096.
         explanation:
-          de: "Richtig. Beides steht in den Quellen: die Gewalt und die Hilfe füreinander."
-          en: "Right. Both are in the sources: the violence and the help for one another."
-        answer: true
+          de:
+            Falsch. Der Aufruf von Clermont verlangte diese Gewalt nicht. Gruppen von Kreuzfahrern griffen aus eigenem Antrieb
+            an.
+          en: False. The call at Clermont did not demand this violence. Groups of Crusaders attacked on their own.
+        answer: false
