@@ -45,8 +45,8 @@ blocks:
                 de: Um 632
                 en: About 632
               gebiete:
-                - lat632
-                - byz632
+                - lat600
+                - byz600
                 - isl632
               orte:
                 - rom
@@ -62,7 +62,7 @@ blocks:
                 de: Um 650
                 en: About 650
               gebiete:
-                - lat650
+                - lat600
                 - byz650
                 - isl650
               orte:
@@ -102,8 +102,8 @@ blocks:
               de: "Orte:"
               en: "Places:"
             neu:
-              de: "Neu:"
-              en: "New:"
+              de: neu
+              en: new
             neuLegende:
               de: "Neu:"
               en: "New:"
@@ -111,8 +111,8 @@ blocks:
               de: Die Kürzel stehen in der Karte, die Namen in der Liste.
               en: The letters are in the map, the names in the list.
             karte:
-              de: Karte der Mittelmeerwelt.
-              en: Map of the Mediterranean world.
+              de: Karte der Mittelmeerwelt. Die Grenzen sind grob geschätzt.
+              en: Map of the Mediterranean world. The borders are roughly estimated.
         nojs:
           de:
             "Karte der Mittelmeerwelt in drei Ständen: um 632, um 650 und um 750. Die islamische Welt wächst von der Arabischen
@@ -131,11 +131,11 @@ blocks:
           de: |
             Nach Mohammeds Tod führten **Kalifen** die Muslime. „Kalif“ heißt „Nachfolger“. Die Kalifen waren politische und religiöse Führer.
 
-            Die Heere der Araber zogen schnell nach Norden, Westen und Osten. Sie besiegten Truppen von Byzanz und des Perserreiches. 636 fiel Syrien, kurz danach Ägypten. Bis 698 war Nordafrika erobert. 711 setzten Heere nach Spanien über. 732 stoppten Franken die Heere bei Poitiers in Frankreich. Die Hauptstadt der Kalifen war zuerst Damaskus, ab 762 Bagdad.
+            Die Heere der Araber zogen schnell nach Norden, Westen und Osten. Sie besiegten Truppen von Byzanz und des Perserreiches. 636 fiel Syrien, kurz danach Ägypten. Bis 698 war Nordafrika erobert. 711 setzten Heere nach Spanien über. 732 stoppten Franken die Heere bei Poitiers in Frankreich. Zuerst war Medina der Sitz der Kalifen, dann Damaskus, ab 762 Bagdad.
           en: |
             After Mohammed’s death **caliphs** led the Muslims. “Caliph” means “successor”. The caliphs were political and religious leaders.
 
-            The Arab armies moved quickly to the north, west and east. They defeated troops of Byzantium and of the Persian Empire. In 636 Syria fell, soon after Egypt. By 698 North Africa had been conquered. In 711 armies crossed over to Spain. In 732 the Franks stopped them at Poitiers in France. The capital of the caliphs was Damascus at first, and Baghdad from 762.
+            The Arab armies moved quickly to the north, west and east. They defeated troops of Byzantium and of the Persian Empire. In 636 Syria fell, soon after Egypt. By 698 North Africa had been conquered. In 711 armies crossed over to Spain. In 732 the Franks stopped them at Poitiers in France. The seat of the caliphs was Medina at first, then Damascus, and Baghdad from 762.
       - type: definition
         term:
           de: Kalif
@@ -155,11 +155,11 @@ blocks:
             Historikerinnen und Historiker nennen mehrere Gründe. Byzanz und Persien hatten lange gegeneinander Krieg geführt
             und waren erschöpft. Die arabischen Reiterheere waren beweglich. Viele Menschen in den eroberten Städten erlebten
             die neuen Herren als nicht schlimmer als die alten. Juden und Christen durften ihren Glauben behalten, sie zahlten
-            dafür eine Steuer.
+            dafür eine Schutzsteuer und hatten Einschränkungen.
           en:
             Historians name several reasons. Byzantium and Persia had fought each other for a long time and were exhausted.
             The Arab cavalry armies were mobile. Many people in the conquered cities found the new rulers no worse than the old
-            ones. Jews and Christians were allowed to keep their faith, but they paid a tax for this.
+            ones. Jews and Christians were allowed to keep their faith, but they paid a protection tax for this and faced restrictions.
   - type: section
     id: uebung
     title:
@@ -194,8 +194,8 @@ blocks:
               en: France
             correct: false
             info:
-              de: Frankreich wurde nicht erobert. Bei Poitiers wurde ein Heer gestoppt.
-              en: France was not conquered. An army was stopped at Poitiers.
+              de: Nordfrankreich wurde nicht erobert. Bei Poitiers wurde ein Heer gestoppt.
+              en: Northern France was not conquered. An army was stopped at Poitiers.
       - type: ordering
         id: eroberungen-reihenfolge
         text:
@@ -272,8 +272,8 @@ blocks:
           en: Anyone conquered by the Arabs had to become a Muslim immediately.
         explanation:
           de:
-            Falsch. Juden und Christen durften ihren Glauben behalten und zahlten eine Steuer. Nach und nach nahmen viele Menschen
-            den Islam an.
+            Falsch. Juden und Christen durften ihren Glauben behalten und zahlten eine Steuer, die Dschizya. Nach und nach nahmen
+            viele Menschen den Islam an.
           en:
             False. Jews and Christians were allowed to keep their faith and paid a tax. Little by little many people adopted
             Islam.

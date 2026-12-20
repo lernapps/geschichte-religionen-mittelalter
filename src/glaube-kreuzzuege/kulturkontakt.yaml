@@ -68,8 +68,8 @@ blocks:
               en: Lute
             - de: al-ud, ein Saiteninstrument
               en: al-ud, a stringed instrument
-          - - de: Kaffee
-              en: Coffee
+          - - de: Kaffee (kam erst später und gilt bis heute)
+              en: Coffee (came later and is still used today)
             - de: qahwa
               en: qahwa
         header:
@@ -86,13 +86,13 @@ blocks:
       - type: text
         text:
           de: |
-            **Toledo in Spanien:** 1085 eroberten Christen die Stadt von muslimischen Herrschern. Dort lagen viele arabische Bücher. Gelehrte, darunter Christen, Juden und Muslime, übersetzten sie ins Lateinische. So kam Wissen über Medizin, Mathematik und Sterne nach Europa. Viele Bücher der Antike, etwa von Aristoteles, kamen über arabische Übersetzungen zurück.
+            **Toledo in Spanien:** 1085 eroberten Christen die Stadt von muslimischen Herrschern. Dort lagen viele arabische Bücher. Gelehrte übersetzten sie ins Lateinische, oft mit jüdischen und mozarabischen Helfern, also arabisch sprechenden Christen. So kam Wissen über Medizin, Mathematik und Sterne nach Europa. Viele Bücher der Antike, etwa von Aristoteles, kamen über arabische Übersetzungen zurück. Arabische Gelehrte hatten sie vorher oft mit syrischen Christen ins Arabische übersetzt.
 
             **Sizilien:** Auf der Insel herrschten erst Araber, später Normannen. Am Hof von König Roger II. in Palermo arbeiteten Christen, Muslime und Juden zusammen. Ein arabischer Gelehrter, al-Idrisi, zeichnete für ihn eine Weltkarte.
 
             **Zahlen:** Die Ziffern, mit denen wir rechnen, kamen aus Indien über die arabische Welt nach Europa. Der Italiener Fibonacci lernte sie bei Kaufleuten in Nordafrika kennen und schrieb 1202 ein Buch darüber.
           en: |
-            **Toledo in Spain:** In 1085 Christians captured the city from Muslim rulers. Many Arabic books lay there. Scholars, among them Christians, Jews and Muslims, translated them into Latin. In this way knowledge of medicine, mathematics and the stars came to Europe. Many books of antiquity, for example by Aristotle, came back through Arabic translations.
+            **Toledo in Spain:** In 1085 Christians captured the city from Muslim rulers. Many Arabic books lay there. Scholars translated them into Latin, often with Jewish and Mozarab helpers, that is, Arabic-speaking Christians. In this way knowledge of medicine, mathematics and the stars came to Europe. Many books of antiquity, for example by Aristotle, came back through Arabic translations. Arab scholars had earlier translated them into Arabic, often with Syriac Christians.
 
             **Sicily:** On the island first Arabs ruled, later Normans. At the court of King Roger II in Palermo Christians, Muslims and Jews worked together. An Arab scholar, al-Idrisi, drew a world map for him.
 
@@ -188,8 +188,8 @@ blocks:
               en: All Muslims had to leave the city.
             correct: false
             info:
-              de: Viele blieben, und Gelehrte verschiedener Religionen arbeiteten zusammen.
-              en: Many stayed, and scholars of different religions worked together.
+              de: Viele blieben. Übersetzt wurde oft mit Hilfe von Juden und arabisch sprechenden Christen.
+              en: Many stayed. Translations were often made with the help of Jews and Arabic-speaking Christians.
           - text:
               de: Die Bibliothek wurde verbrannt.
               en: The library was burnt.

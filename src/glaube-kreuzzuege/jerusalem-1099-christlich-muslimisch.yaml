@@ -75,7 +75,6 @@ blocks:
                 - jerusalem
                 - antiochia
                 - edessa
-                - tripolis
                 - kairo
               satz:
                 de: "Um 1100: An der Küste im Osten sind die Kreuzfahrerstaaten entstanden. Jerusalem gehört dazu."
@@ -105,15 +104,15 @@ blocks:
               de: Die Kürzel stehen in der Karte, die Namen in der Liste.
               en: The letters are in the map, the names in the list.
             karte:
-              de: Karte der Kreuzfahrerstaaten.
-              en: Map of the Crusader states.
+              de: Karte der Kreuzfahrerstaaten. Die Grenzen sind grob geschätzt.
+              en: Map of the Crusader states. The borders are roughly estimated.
         nojs:
           de:
             Karte um 750 und um 1100 mit Ausschnitt des östlichen Mittelmeers. Um 1100 gibt es an der Küste die Kreuzfahrerstaaten
-            mit Jerusalem, Antiochia, Edessa und Tripolis.
+            mit Jerusalem, Antiochia und Edessa.
           en:
             Map about 750 and about 1100 showing the eastern Mediterranean. About 1100 there are Crusader states on the coast
-            with Jerusalem, Antioch, Edessa and Tripoli.
+            with Jerusalem, Antioch and Edessa.
   - type: section
     id: christlich
     title:
@@ -175,8 +174,8 @@ blocks:
               en: For Christian readers in the West.
           - - de: Warum?
               en: Why?
-            - de: Er wollte den Sieg als Willen Gottes zeigen und den Kreuzzug rechtfertigen.
-              en: He wanted to show the victory as God’s will and to justify the Crusade.
+            - de: Er wollte wohl den Sieg als Willen Gottes zeigen und den Kreuzzug rechtfertigen.
+              en: He probably wanted to show the victory as God’s will and to justify the Crusade.
           - - de: Überrest oder Tradition?
               en: Unintentional or intentional?
             - de: "Tradition: eine absichtlich geschriebene Chronik. Das Bild vom Blut ist wohl übertrieben."
@@ -204,12 +203,12 @@ blocks:
         text:
           de:
             Die Franken eroberten die Stadt. Eine Woche lang töteten sie Muslime. In der al-Aqsa-Moschee, so schreibt er, hätten
-            sie sehr viele Menschen umgebracht, auch Gelehrte und Fromme. Die Frommen hätten gebetet, und viele hätten Zuflucht
-            gesucht. Dann hätten die Franken die Schätze genommen.
+            sie nach seiner Angabe mehr als 70 000 Menschen umgebracht, auch Gelehrte und Fromme. Die Frommen hätten gebetet,
+            und viele hätten Zuflucht gesucht. Dann hätten die Franken die Schätze genommen.
           en:
-            The Franks captured the city. For a week they killed Muslims. In the al-Aqsa mosque, he writes, they killed very
-            many people, including scholars and pious men. The pious had been praying, and many had sought refuge. Then the Franks
-            took the treasures.
+            The Franks captured the city. For a week they killed Muslims. In the al-Aqsa mosque, he writes, they killed, by
+            his account, more than 70,000 people, including scholars and pious men. The pious had been praying, and many had sought
+            refuge. Then the Franks took the treasures.
         origin:
           author:
             de: Ibn al-Athir
@@ -248,8 +247,8 @@ blocks:
               en: For Muslim readers, to tell the history of the Muslims.
           - - de: Warum?
               en: Why?
-            - de: Er wollte zeigen, wie die Muslime verloren, weil sie uneins waren, und zum Widerstand ermutigen.
-              en: He wanted to show how the Muslims lost because they were disunited, and to encourage resistance.
+            - de: Er wollte vermutlich zeigen, wie die Muslime verloren, weil sie uneins waren, und zum Widerstand ermutigen.
+              en: He probably wanted to show how the Muslims lost because they were disunited, and to encourage resistance.
           - - de: Überrest oder Tradition?
               en: Unintentional or intentional?
             - de: "Tradition: ein später verfasstes Geschichtswerk. Seine hohe Opferzahl halten Historiker für übertrieben."

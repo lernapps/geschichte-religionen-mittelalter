@@ -42,12 +42,16 @@ blocks:
             Map of the eastern Mediterranean with Europe and Asia Minor. A solid line leads from Clermont (A) in France via
             Constantinople (B) and Antioch (C) to Jerusalem (D). A dashed line leads from Venice (E) across the sea to Constantinople.
         caption:
-          de: Wege des ersten Kreuzzugs (durchgezogen) und des vierten Kreuzzugs (gestrichelt). Eigene Zeichnung nach Fachliteratur.
-          en: Routes of the First Crusade (solid) and the Fourth Crusade (dashed). Own drawing after the specialist literature.
+          de:
+            "Wege des ersten Kreuzzugs (durchgezogen) und des vierten Kreuzzugs (gestrichelt). Stark vereinfacht: Die Heere
+            zogen auf mehreren Wegen. Eigene Zeichnung nach Fachliteratur."
+          en:
+            "Routes of the First Crusade (solid) and the Fourth Crusade (dashed). Much simplified: the armies took several routes.
+            Own drawing after the specialist literature."
         legend: true
         source:
-          de: eigene Zeichnung
-          en: own drawing
+          de: "eigene Zeichnung, Küsten: Natural Earth (gemeinfrei)"
+          en: "own drawing, coastlines: Natural Earth (public domain)"
         licence: CC0-1.0
         labels:
           - marker: A
@@ -121,11 +125,11 @@ blocks:
       - type: quote
         text:
           de:
-            "Der Papst rief die Ritter auf: Statt gegeneinander zu kämpfen, sollten sie den Christen im Osten helfen und Jerusalem
-            gewinnen. Wer dabei sterbe, dem würden seine Sünden vergeben."
+            "Der Papst rief die Ritter auf: Statt gegeneinander zu kämpfen, sollten sie den Christen im Osten helfen. Andere
+            Fassungen der Rede nennen Jerusalem als Ziel. Wer dabei sterbe, dem würden seine Sünden vergeben."
           en:
-            "The pope called on the knights: instead of fighting each other, they should help the Christians in the East and
-            win Jerusalem. Whoever died in doing so would have his sins forgiven."
+            "The pope called on the knights: instead of fighting each other, they should help the Christians in the East. Other
+            versions of the speech name Jerusalem as the goal. Whoever died in doing so would have his sins forgiven."
         origin:
           author:
             de: Fulcher von Chartres, Priester
@@ -152,12 +156,12 @@ blocks:
               en: A record of the pope’s speech at Clermont.
           - - de: Wer?
               en: Who?
-            - de: Fulcher von Chartres, ein Priester, der beim Aufruf dabei war oder kurz danach schrieb.
-              en: Fulcher of Chartres, a priest who was there or wrote soon after.
+            - de: Fulcher von Chartres, ein Priester, der wohl beim Konzil dabei war.
+              en: Fulcher of Chartres, a priest who was probably at the council.
           - - de: Wann?
               en: When?
-            - de: Einige Jahre nach 1095. Mehrere Fassungen der Rede sind erhalten, sie unterscheiden sich.
-              en: Some years after 1095. Several versions of the speech survive and they differ.
+            - de: Geschrieben zwischen etwa 1100 und 1127. Mehrere Fassungen der Rede sind erhalten, sie unterscheiden sich.
+              en: Written between about 1100 and 1127. Several versions of the speech survive and they differ.
           - - de: Für wen?
               en: For whom?
             - de: Für christliche Leser im Westen.
@@ -186,11 +190,11 @@ blocks:
           de: |
             1096 brachen mehrere Heere auf. Sie zogen über Land nach Konstantinopel und dann durch Kleinasien. Sie eroberten Nikaia und 1098 Antiochia. Am 15. Juli 1099 nahmen sie Jerusalem ein. Dort und an der Küste gründeten sie **Kreuzfahrerstaaten**.
 
-            Sie hatten Erfolg, weil die Muslime zerstritten waren. Seldschuken und die Fatimiden in Ägypten standen gegeneinander.
+            Sie hatten auch Erfolg, weil die Muslime zerstritten waren. Seldschuken und die Fatimiden in Ägypten standen gegeneinander.
           en: |
             In 1096 several armies set out. They went overland to Constantinople and then through Asia Minor. They captured Nicaea and, in 1098, Antioch. On 15 July 1099 they took Jerusalem. There and on the coast they founded **Crusader states**.
 
-            They succeeded because the Muslims were divided. The Seljuks and the Fatimids in Egypt were against each other.
+            They also succeeded because the Muslims were divided. The Seljuks and the Fatimids in Egypt were against each other.
       - type: definition
         term:
           de: Kreuzfahrerstaaten
@@ -225,12 +229,16 @@ blocks:
                 Map of the eastern Mediterranean with Europe and Asia Minor. A solid line leads from Clermont (A) in France via
                 Constantinople (B) and Antioch (C) to Jerusalem (D). A dashed line leads from Venice (E) across the sea to Constantinople.
             caption:
-              de: Wege des ersten Kreuzzugs (durchgezogen) und des vierten Kreuzzugs (gestrichelt). Eigene Zeichnung nach Fachliteratur.
-              en: Routes of the First Crusade (solid) and the Fourth Crusade (dashed). Own drawing after the specialist literature.
+              de:
+                "Wege des ersten Kreuzzugs (durchgezogen) und des vierten Kreuzzugs (gestrichelt). Stark vereinfacht: Die Heere
+                zogen auf mehreren Wegen. Eigene Zeichnung nach Fachliteratur."
+              en:
+                "Routes of the First Crusade (solid) and the Fourth Crusade (dashed). Much simplified: the armies took several
+                routes. Own drawing after the specialist literature."
             legend: false
             source:
-              de: eigene Zeichnung
-              en: own drawing
+              de: "eigene Zeichnung, Küsten: Natural Earth (gemeinfrei)"
+              en: "own drawing, coastlines: Natural Earth (public domain)"
             licence: CC0-1.0
             labels:
               - marker: A

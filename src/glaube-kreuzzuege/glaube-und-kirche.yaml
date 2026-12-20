@@ -129,13 +129,13 @@ blocks:
       - type: text
         text:
           de: |
-            Im lateinischen Europa gehörten fast alle Menschen zur Kirche. Sie stand in jedem Dorf, oft in der Mitte. Dort wurden Kinder getauft, Paare getraut und Tote beerdigt. Am Sonntag gingen die Menschen zur Messe. Der Pfarrer predigte auf Latein, aber auch in der eigenen Sprache.
+            Im lateinischen Europa gehörten fast alle Menschen zur Kirche. Sie stand in jedem Dorf, oft in der Mitte. Dort wurden Kinder getauft, Paare getraut und Tote beerdigt. Am Sonntag gingen die Menschen zur Messe. Die Messe war lateinisch, die Predigt hielt der Pfarrer meist in der eigenen Sprache.
 
             Die Menschen glaubten, dass Gott ihr Leben lenkt. Sie hofften auf den Himmel und fürchteten die Hölle. Heilige und Reliquien, also Überreste von Heiligen, sollten helfen. Viele gingen auf **Pilgerfahrt**, zum Beispiel nach Rom, nach Santiago de Compostela oder nach Jerusalem.
 
             Die Kirche forderte auch etwas: den **Zehnten**, also den zehnten Teil der Ernte. Sie half aber auch Armen und Kranken in Klöstern und Spitälern. An der Spitze stand der **Papst** in Rom.
           en: |
-            In Latin Europe almost everyone belonged to the church. It stood in every village, often in the middle. There children were baptised, couples married and the dead buried. On Sunday people went to Mass. The priest preached in Latin, but also in the local language.
+            In Latin Europe almost everyone belonged to the church. It stood in every village, often in the middle. There children were baptised, couples married and the dead buried. On Sunday people went to Mass. Mass was in Latin; the priest mostly preached in the local language.
 
             People believed that God steers their lives. They hoped for heaven and feared hell. Saints and relics, that is, remains of saints, were meant to help. Many went on a **pilgrimage**, for example to Rome, to Santiago de Compostela or to Jerusalem.
 
@@ -162,8 +162,10 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Ein Text, den Christen jeden Sonntag sprachen, ist das Glaubensbekenntnis. Es fasst zusammen, was sie glaubten.
-          en: A text that Christians recited every Sunday is the Creed. It sums up what they believed.
+          de:
+            Ein Text, den Christen bei der Taufe und im Gebet sprachen, ist das Apostolische Glaubensbekenntnis. Es fasst zusammen,
+            was sie glaubten.
+          en: A text that Christians recited at baptism and in prayer is the Apostles’ Creed. It sums up what they believed.
       - type: quote
         text:
           de:
@@ -180,8 +182,8 @@ blocks:
             de: Anfang des Textes
             en: Beginning of the text
           year:
-            de: frühes Christentum, im Mittelalter überall gesprochen
-            en: early Christianity, recited everywhere in the Middle Ages
+            de: Frühchristlich, die heutige Form etwa 8. Jahrhundert
+            en: early Christian, today’s form about the 8th century
         source:
           de: Apostolisches Glaubensbekenntnis, lateinischer Text, Anfang (eigene Übersetzung, gekürzt)
           en: Apostles’ Creed, Latin text, beginning (own translation, shortened)
@@ -202,8 +204,8 @@ blocks:
               en: Arose in the early church, not to be ascribed to a single author.
           - - de: Wann?
               en: When?
-            - de: In den ersten Jahrhunderten, im Mittelalter in der Messe gesprochen.
-              en: In the first centuries, recited in Mass in the Middle Ages.
+            - de: In den ersten Jahrhunderten entstanden, im Mittelalter bei der Taufe und im Gebet gesprochen.
+              en: Arose in the first centuries, recited at baptism and in prayer in the Middle Ages.
           - - de: Für wen?
               en: For whom?
             - de: Für alle Gläubigen der Gemeinde.
@@ -349,6 +351,10 @@ blocks:
           de: Im Mittelalter hatten alle Christen in Europa und Byzanz die gleiche Kirche mit dem gleichen Oberhaupt.
           en: In the Middle Ages all Christians in Europe and Byzantium had the same church with the same head.
         explanation:
-          de: Falsch. Im Westen war der Papst das Oberhaupt, im Osten die orthodoxe Kirche. 1054 trennten sich beide Kirchen endgültig.
-          en: False. In the West the pope was the head, in the East the Orthodox church. In 1054 the two churches finally split.
+          de:
+            Falsch. Im Westen war der Papst das Oberhaupt, im Osten die orthodoxe Kirche. 1054 begann die Spaltung der beiden
+            Kirchen.
+          en:
+            False. In the West the pope was the head, in the East the Orthodox church. In 1054 the split of the two churches
+            began.
         answer: false

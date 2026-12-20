@@ -151,8 +151,8 @@ blocks:
       - type: quote
         text:
           de:
-            "Sprich: Er ist Gott, der Eine, Gott, der Undurchdringliche. Er hat nicht gezeugt und ist nicht gezeugt worden.
-            Und keiner ist ihm gleich."
+            "Sprich: Er ist Gott, der Eine, Gott, der Ewige. Er hat nicht gezeugt und ist nicht gezeugt worden. Und keiner ist
+            ihm gleich."
           en: "Say: He is God, the One, God, the Eternal. He has not begotten and has not been begotten. And none is like Him."
         origin:
           author:
@@ -165,8 +165,8 @@ blocks:
             de: 7. Jahrhundert
             en: 7th century
         source:
-          de: Koran, Sure 112 (eigene Übersetzung aus dem Arabischen, gekürzt)
-          en: Koran, sura 112 (own translation from the Arabic, shortened)
+          de: Koran, Sure 112 (eigene Übersetzung nach dem arabischen Text, vollständig)
+          en: Koran, sura 112 (own translation after the Arabic text, complete)
         licence: CC0-1.0
       - type: table
         caption:
@@ -196,8 +196,8 @@ blocks:
               en: "It says in a few words what Muslims believe about God: He is one."
           - - de: Überrest oder Tradition?
               en: Unintentional or intentional?
-            - de: "Tradition: ein überlieferter Text. Die ältesten Handschriften sind Abschriften."
-              en: "Tradition: a handed-down text. The oldest manuscripts are copies."
+            - de: "Tradition: ein überlieferter Text. Die ältesten erhaltenen Handschriften stammen aus dem 7. und 8. Jahrhundert."
+              en: "Tradition: a handed-down text. The oldest surviving manuscripts date from the 7th and 8th centuries."
         header:
           - de: Frage
             en: Question
@@ -313,12 +313,18 @@ blocks:
           en: Match each of the five pillars to its meaning.
         explanation:
           de:
-            "Die fünf Säulen verbinden alle Muslime. Zur fünften Säule gehört auch das Glaubensbekenntnis: Es gibt nur einen
-            Gott, und Mohammed ist sein Gesandter."
+            "Die fünf Säulen verbinden alle Muslime. Die erste Säule, das Glaubensbekenntnis, sagt: Es gibt nur einen Gott,
+            und Mohammed ist sein Gesandter."
           en:
-            "The five pillars connect all Muslims. The declaration of faith is also part of them: there is only one God, and
-            Mohammed is his messenger."
+            "The five pillars connect all Muslims. The first pillar, the declaration of faith, says: there is only one God,
+            and Mohammed is his messenger."
         pairs:
+          - left:
+              de: Glaubensbekenntnis
+              en: Declaration of faith
+            right:
+              de: "Bekennen: Es gibt nur einen Gott, und Mohammed ist sein Gesandter"
+              en: "Declaring: there is only one God, and Mohammed is his messenger"
           - left:
               de: Gebet
               en: Prayer

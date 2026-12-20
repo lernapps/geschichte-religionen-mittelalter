@@ -93,12 +93,13 @@ blocks:
       - type: text
         text:
           de:
-            Alle drei Religionen glauben an einen einzigen Gott. Alle drei nennen **Abraham** einen Vater des Glaubens. Moses
-            und viele Propheten kommen in allen drei heiligen Büchern vor. Auch Jerusalem ist allen heilig. Hier siehst du zwei
-            Quellen in eigener Übersetzung.
+            Alle drei Religionen glauben an einen einzigen Gott. Alle drei erzählen von **Abraham** (arabisch Ibrahim) als Vorbild
+            des Glaubens. Moses und viele Propheten kommen in allen drei heiligen Büchern vor. Auch Jerusalem ist allen heilig.
+            Hier siehst du zwei Quellen in eigener Übersetzung.
           en:
-            All three religions believe in one God only. All three call **Abraham** a father of faith. Moses and many prophets
-            appear in all three holy books. Jerusalem is holy to all of them, too. Here are two sources in our own translation.
+            All three religions believe in one God only. All three tell of **Abraham** (Arabic Ibrahim) as a model of faith.
+            Moses and many prophets appear in all three holy books. Jerusalem is holy to all of them, too. Here are two sources
+            in our own translation.
       - type: quote
         text:
           de:
@@ -113,12 +114,47 @@ blocks:
             de: Kapitel 6, Verse 4 bis 5
             en: Chapter 6, verses 4 to 5
           year:
-            de: Hebräische Bibel
-            en: Hebrew Bible
+            de: Texte aus dem ersten Jahrtausend v. Chr., später gesammelt
+            en: texts from the first millennium BC, collected later
         source:
-          de: Tora, 5. Buch Mose 6 (eigene Übersetzung aus dem Hebräischen, gekürzt)
-          en: Torah, Deuteronomy 6 (own translation from the Hebrew, shortened)
+          de: Tora, 5. Buch Mose 6 (eigene Übersetzung nach dem Hebräischen, Verse 4 und 5 zusammengefasst)
+          en: Torah, Deuteronomy 6 (own translation after the Hebrew, verses 4 and 5 condensed)
         licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zum „Schma Israel“
+          en: Source card for the “Shema Israel”
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Text aus der Tora, der als „Schma Israel“ im jüdischen Gebet gesprochen wird.
+              en: A text from the Torah that is recited as the “Shema Israel” in Jewish prayer.
+          - - de: Wer?
+              en: Who?
+            - de: Überliefert als Worte der Tora, nach jüdischem Glauben von Mose.
+              en: Handed down as words of the Torah, according to Jewish belief from Moses.
+          - - de: Wann?
+              en: When?
+            - de: Alt, in der Hebräischen Bibel gesammelt.
+              en: Old, collected in the Hebrew Bible.
+          - - de: Für wen?
+              en: For whom?
+            - de: Für das Volk Israel.
+              en: For the people of Israel.
+          - - de: Warum?
+              en: Why?
+            - de: Es sagt, dass Gott einer ist und geliebt werden soll.
+              en: It says that God is one and shall be loved.
+          - - de: Überrest oder Tradition?
+              en: Unintentional or intentional?
+            - de: "Tradition: ein absichtlich überlieferter Text."
+              en: "Intentional: a text handed down on purpose."
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
       - type: quote
         text:
           de:
@@ -138,9 +174,44 @@ blocks:
             de: 1. Jahrhundert
             en: 1st century
         source:
-          de: Matthäusevangelium 22 (eigene Übersetzung aus dem Griechischen, gekürzt)
-          en: Gospel of Matthew 22 (own translation from the Greek, shortened)
+          de: Matthäusevangelium 22 (eigene Übersetzung nach dem Griechischen, zusammengefasst)
+          en: Gospel of Matthew 22 (own translation after the Greek, condensed)
         licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zum Doppelgebot der Liebe
+          en: Source card for the double commandment of love
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Wort Jesu, das im Matthäusevangelium überliefert ist.
+              en: A saying of Jesus handed down in the Gospel of Matthew.
+          - - de: Wer?
+              en: Who?
+            - de: Jesus von Nazaret, aufgeschrieben von einem Evangelisten.
+              en: Jesus of Nazareth, written down by an evangelist.
+          - - de: Wann?
+              en: When?
+            - de: Im 1. Jahrhundert aufgeschrieben.
+              en: Written down in the 1st century.
+          - - de: Für wen?
+              en: For whom?
+            - de: Für die frühen christlichen Gemeinden.
+              en: For the early Christian communities.
+          - - de: Warum?
+              en: Why?
+            - de: Es fasst zusammen, was für Christen am wichtigsten ist.
+              en: It sums up what matters most to Christians.
+          - - de: Überrest oder Tradition?
+              en: Unintentional or intentional?
+            - de: "Tradition: ein absichtlich aufgeschriebener Text."
+              en: "Intentional: a text written down on purpose."
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
       - type: note
         title:
           de: Merke
@@ -206,8 +277,8 @@ blocks:
       - type: single-choice
         id: stammvater
         text:
-          de: Wen nennen Juden, Christen und Muslime alle einen Vater des Glaubens?
-          en: Whom do Jews, Christians and Muslims all call a father of faith?
+          de: Von welcher Gestalt erzählen Juden, Christen und Muslime alle als Vorbild des Glaubens?
+          en: Of which figure do Jews, Christians and Muslims all tell as a model of faith?
         explanation:
           de: Darum spricht man manchmal von den „abrahamitischen“ Religionen.
           en: This is why people sometimes speak of the “Abrahamic” religions.

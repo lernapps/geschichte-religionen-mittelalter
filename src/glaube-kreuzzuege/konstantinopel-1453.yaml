@@ -73,8 +73,12 @@ blocks:
                 - rom
                 - adrianopel
               satz:
-                de: "1453: Byzanz besteht nur noch aus der Stadt Konstantinopel. Das Gebiet ringsum gehört den Osmanen."
-                en: "1453: Byzantium consists only of the city of Constantinople. The land around belongs to the Ottomans."
+                de:
+                  "1453: Byzanz besteht fast nur noch aus der Stadt Konstantinopel, die Morea fällt erst 1460. Gefärbt ist nach
+                  Herrschaft, nicht nach dem Glauben der Menschen."
+                en:
+                  "1453: Byzantium consists almost only of the city of Constantinople; the Morea falls only in 1460. The colours
+                  show rule, not the faith of the people."
           texte:
             staende:
               de: Stand der Karte
@@ -95,14 +99,14 @@ blocks:
               de: Die Kürzel stehen in der Karte, die Namen in der Liste.
               en: The letters are in the map, the names in the list.
             karte:
-              de: Karte der Mittelmeerwelt 1453.
-              en: Map of the Mediterranean world in 1453.
+              de: Karte der Mittelmeerwelt 1453. Die Grenzen sind grob geschätzt.
+              en: Map of the Mediterranean world in 1453. The borders are roughly estimated.
         nojs:
           de:
-            Karte der Mittelmeerwelt um 1100 und 1453. 1453 besteht Byzanz nur noch aus der Stadt Konstantinopel. Rundherum
+            Karte der Mittelmeerwelt um 1100 und 1453. 1453 besteht Byzanz fast nur noch aus der Stadt Konstantinopel. Rundherum
             liegt das Gebiet der Osmanen, das zur islamischen Welt zählt.
           en:
-            Map of the Mediterranean world about 1100 and 1453. In 1453 Byzantium consists only of the city of Constantinople.
+            Map of the Mediterranean world about 1100 and 1453. In 1453 Byzantium consists almost only of the city of Constantinople.
             Around it lies the area of the Ottomans, which counts as part of the Islamic world.
   - type: section
     id: ereignis
@@ -113,11 +117,11 @@ blocks:
       - type: text
         text:
           de: |
-            Die **Osmanen** waren ein türkisches Herrscherhaus, das in Kleinasien groß geworden war. Ihr Sultan Mehmed II. wollte Konstantinopel erobern. Die Stadt hatte hohe Mauern, aber nur wenige Verteidiger. Vom 6. April an belagerten die Osmanen sie, mit großen Kanonen. Am 29. Mai 1453 drangen sie in die Stadt ein. Der letzte Kaiser, Konstantin XI., fiel im Kampf.
+            Die **Osmanen** waren ein türkisches Herrscherhaus, das in Kleinasien groß geworden war. Ihr Sultan Mehmed II. wollte Konstantinopel erobern. Die Stadt hatte hohe Mauern, aber nur wenige Verteidiger. Vom 6. April an belagerten die Osmanen sie, mit großen Kanonen. Am 29. Mai 1453 drangen sie in die Stadt ein. Der letzte Kaiser, Konstantin XI., fiel im Kampf. Die Soldaten plünderten die Stadt drei Tage lang, und viele Menschen wurden versklavt.
 
             Danach wurde Konstantinopel die Hauptstadt der Osmanen, das heutige Istanbul. Die Hagia Sophia, die große Kirche, wurde zur Moschee. Die orthodoxe Kirche blieb aber bestehen. Viele Griechen blieben in der Stadt, einige zogen nach Italien.
           en: |
-            The **Ottomans** were a Turkish ruling house that had grown great in Asia Minor. Their sultan Mehmed II wanted to conquer Constantinople. The city had high walls but only a few defenders. From 6 April the Ottomans besieged it with large cannons. On 29 May 1453 they entered the city. The last emperor, Constantine XI, fell in the fighting.
+            The **Ottomans** were a Turkish ruling house that had grown great in Asia Minor. Their sultan Mehmed II wanted to conquer Constantinople. The city had high walls but only a few defenders. From 6 April the Ottomans besieged it with large cannons. On 29 May 1453 they entered the city. The last emperor, Constantine XI, fell in the fighting. The soldiers plundered the city for three days, and many people were enslaved.
 
             Afterwards Constantinople became the capital of the Ottomans, today’s Istanbul. The Hagia Sophia, the great church, became a mosque. The Orthodox church remained, however. Many Greeks stayed in the city, some moved to Italy.
       - type: definition
@@ -242,8 +246,8 @@ blocks:
               en: The Eastern Roman Empire, which came from the Roman Empire, ended.
             correct: true
             info:
-              de: Es hatte über tausend Jahre bestanden.
-              en: It had lasted for more than a thousand years.
+              de: Seit der Teilung des Römischen Reiches 395 hatte es mehr als tausend Jahre bestanden.
+              en: Since the division of the Roman Empire in 395 it had lasted for more than a thousand years.
           - text:
               de: Konstantinopel wurde Hauptstadt der Osmanen.
               en: Constantinople became the capital of the Ottomans.
@@ -277,8 +281,12 @@ blocks:
       - type: number
         id: konstantinopel-dauer
         text:
-          de: Das Oströmische Reich bestand ab 476 noch bis 1453. Wie viele Jahre waren das?
-          en: The Eastern Roman Empire went on from 476 until 1453. How many years was that?
+          de:
+            Der Westen des Römischen Reiches endete 476, der Osten erst 1453. Wie viele Jahre bestand das Oströmische Reich
+            nach dem Ende des Westens noch?
+          en:
+            The West of the Roman Empire ended in 476, the East only in 1453. For how many years did the Eastern Roman Empire
+            last after the end of the West?
         explanation:
           de: 1453 minus 476 sind 977 Jahre. Fast tausend Jahre lang bestand Byzanz nach dem Ende des Westens.
           en: 1453 minus 476 is 977 years. For almost a thousand years Byzantium lasted after the end of the West.

@@ -26,12 +26,15 @@ blocks:
       - type: text
         text:
           de:
-            Stell dir vor, du gehst nacheinander in eine Synagoge, eine Kirche und eine Moschee. Was siehst du? Diese Seite
-            führt dich durch. Danach kannst du die drei Häuser unterscheiden und sagen, wofür sie dienen. Die Zeichnung ist ein
-            Entwurf, keine Fotografie.
+            "Stell dir vor, du gehst nacheinander in eine Synagoge, eine Kirche und eine Moschee. Was siehst du? Diese Seite
+            führt dich durch. Danach kannst du die drei Häuser unterscheiden und sagen, wofür sie dienen. Die Zeichnung ist eine
+            heutige Darstellung und keine Fotografie. Im Mittelalter sahen die Häuser oft anders aus: Der Davidstern wurde erst
+            später ein Zeichen der Synagoge, und frühe Moscheen hatten oft kein Minarett."
           en:
-            Imagine you go in turn into a synagogue, a church and a mosque. What do you see? This page guides you. Afterwards
-            you can tell the three buildings apart and say what they are for. The drawing is a sketch, not a photograph.
+            "Imagine you go in turn into a synagogue, a church and a mosque. What do you see? This page guides you. Afterwards
+            you can tell the three buildings apart and say what they are for. The drawing is a present-day representation and
+            not a photograph. In the Middle Ages the buildings often looked different: the Star of David became a sign of the
+            synagogue only later, and early mosques often had no minaret."
       - type: labelled-figure
         image: images/gotteshaeuser.svg
         alt:

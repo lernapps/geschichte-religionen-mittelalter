@@ -44,14 +44,24 @@ blocks:
               en: "1099"
             - de: Kreuzfahrer erobern Jerusalem.
               en: Crusaders capture Jerusalem.
+          - - de: "1144"
+              en: "1144"
+            - de: Edessa fällt an die Muslime. Der zweite Kreuzzug (bis 1149) scheitert.
+              en: Edessa falls to the Muslims. The Second Crusade (until 1149) fails.
           - - de: "1187"
               en: "1187"
             - de: Der muslimische Herrscher Saladin gewinnt Jerusalem zurück.
               en: The Muslim ruler Saladin wins Jerusalem back.
+          - - de: "1189"
+              en: "1189"
+            - de: Der dritte Kreuzzug (bis 1192) erobert Jerusalem nicht zurück, Pilger bekommen aber Zugang.
+              en: The Third Crusade (until 1192) does not win Jerusalem back, but pilgrims get access.
           - - de: "1204"
               en: "1204"
-            - de: Beim vierten Kreuzzug plündern Kreuzfahrer das christliche Konstantinopel.
-              en: On the Fourth Crusade Crusaders sack the Christian city of Constantinople.
+            - de:
+                Beim vierten Kreuzzug plündern Kreuzfahrer das christliche Konstantinopel. Es entsteht bis 1261 ein Lateinisches
+                Kaiserreich.
+              en: On the Fourth Crusade Crusaders sack the Christian city of Constantinople. A Latin Empire lasts there until 1261.
           - - de: "1229"
               en: "1229"
             - de: Kaiser Friedrich II. erhält Jerusalem durch einen Vertrag, ohne Schlacht.
@@ -78,13 +88,13 @@ blocks:
 
             **1204, der vierte Kreuzzug:** Die Heere wollten nach Ägypten. Venedig stellte die Schiffe, aber die Kreuzfahrer konnten nicht zahlen. Sie halfen Venedig, eine Stadt zu erobern, und griffen dann Konstantinopel an. Sie plünderten die größte christliche Stadt des Ostens. Byzanz wurde sehr geschwächt.
 
-            **1229, ein Vertrag:** Friedrich II. verhandelte mit dem ägyptischen Sultan al-Kamil. Jerusalem kam durch einen Vertrag an die Christen, ohne Kampf. Beide Seiten hatten Gründe zu verhandeln. Viele auf beiden Seiten waren damit unzufrieden.
+            **1229, ein Vertrag:** Friedrich II. verhandelte mit dem ägyptischen Sultan al-Kamil. Jerusalem kam durch einen Vertrag an die Christen, ohne Kampf. Der Tempelberg mit dem Felsendom und der al-Aqsa-Moschee blieb in muslimischer Hand. Beide Seiten hatten Gründe zu verhandeln. Viele auf beiden Seiten waren damit unzufrieden.
           en: |
             **1187, Saladin:** Saladin united large parts of the Muslims. He defeated the Crusaders at Hattin and won Jerusalem back. According to Muslim and Christian chronicles he treated the defeated more mildly than the Crusaders had in 1099. He let Jews return to the city.
 
             **1204, the Fourth Crusade:** The armies wanted to go to Egypt. Venice provided the ships, but the Crusaders could not pay. They helped Venice to capture a city and then attacked Constantinople. They plundered the largest Christian city of the East. Byzantium was badly weakened.
 
-            **1229, a treaty:** Frederick II negotiated with the Egyptian sultan al-Kamil. Jerusalem came to the Christians by treaty, without fighting. Both sides had reasons to negotiate. Many on both sides were unhappy with it.
+            **1229, a treaty:** Frederick II negotiated with the Egyptian sultan al-Kamil. Jerusalem came to the Christians by treaty, without fighting. The Temple Mount with the Dome of the Rock and the al-Aqsa mosque stayed in Muslim hands. Both sides had reasons to negotiate. Many on both sides were unhappy with it.
       - type: note
         title:
           de: Merke
@@ -111,7 +121,7 @@ blocks:
 
             **Für Byzanz:** Seit 1204 war das Reich schwächer.
 
-            **Für Juden:** 1096 trafen Angriffe die Gemeinden im Rheinland. Das Misstrauen gegen Juden wuchs.
+            **Für Juden:** Schon 1096 trafen Angriffe die Gemeinden im Rheinland. Die Erinnerung daran und das Misstrauen blieben.
 
             **Für Muslime und Christen im Osten:** Es gab Kriege, aber auch Handel und Verträge. Das Misstrauen blieb lange.
           en: |
@@ -119,7 +129,7 @@ blocks:
 
             **For Byzantium:** From 1204 the empire was weaker.
 
-            **For Jews:** In 1096 attacks hit the communities in the Rhineland. Mistrust of Jews grew.
+            **For Jews:** Already in 1096 attacks hit the communities in the Rhineland. The memory of this and the mistrust remained.
 
             **For Muslims and Christians in the East:** There were wars, but also trade and treaties. Mistrust remained for a long time.
   - type: section
@@ -223,12 +233,12 @@ blocks:
               de: Die Plünderung Konstantinopels traf das Reich schwer.
               en: The sack of Constantinople hit the empire hard.
           - text:
-              de: Das Misstrauen zwischen Gruppen wuchs.
-              en: Mistrust between groups grew.
+              de: Das Misstrauen zwischen Gruppen blieb lange.
+              en: Mistrust between groups lasted a long time.
             correct: true
             info:
-              de: Besonders Juden im Rheinland litten unter Angriffen.
-              en: Jews in the Rhineland in particular suffered from attacks.
+              de: Auch an die Gewalt gegen Juden 1096 erinnerte man sich lange.
+              en: The violence against Jews in 1096 was remembered for a long time, too.
           - text:
               de: Die Muslime eroberten danach ganz Europa.
               en: The Muslims afterwards conquered all of Europe.

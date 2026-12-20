@@ -39,11 +39,11 @@ blocks:
       - type: text
         text:
           de: |
-            1096 zogen Gruppen von Kreuzfahrern durch das Rheinland. In Städten wie Speyer, Worms und Mainz griffen sie jüdische Gemeinden an. Viele Jüdinnen und Juden wurden getötet. Einige Bischöfe und Nachbarn versuchten, sie zu schützen. Jüdische Chroniken erzählen davon.
+            1096 zogen Gruppen von Kreuzfahrern durch das Rheinland. In Städten wie Speyer, Worms und Mainz griffen sie jüdische Gemeinden an. Viele Jüdinnen und Juden wurden getötet. Einige Bischöfe und Nachbarn versuchten, sie zu schützen. Jüdische Chroniken erzählen davon. Der Aufruf des Papstes verlangte diese Gewalt nicht. Die hebräischen Chroniken sind eine weitere Quelle, die hier nicht abgedruckt ist.
 
             1099 wurden auch in Jerusalem Juden getötet oder gefangen genommen. Briefe aus der Kairoer Geniza, einer Sammlung alter jüdischer Texte, zeigen: Jüdische Gemeinden in Ägypten sammelten Geld und kauften Gefangene und Torarollen frei.
           en: |
-            In 1096 groups of Crusaders marched through the Rhineland. In towns such as Speyer, Worms and Mainz they attacked Jewish communities. Many Jews were killed. Some bishops and neighbours tried to protect them. Jewish chronicles tell of this.
+            In 1096 groups of Crusaders marched through the Rhineland. In towns such as Speyer, Worms and Mainz they attacked Jewish communities. Many Jews were killed. Some bishops and neighbours tried to protect them. Jewish chronicles tell of this. The pope’s call did not demand this violence. The Hebrew chronicles are another source that is not printed here.
 
             In 1099 Jews were also killed or taken prisoner in Jerusalem. Letters from the Cairo Geniza, a collection of old Jewish texts, show that Jewish communities in Egypt raised money and bought back prisoners and Torah scrolls.
       - type: quote
@@ -211,8 +211,8 @@ blocks:
               de: Jüdische Gemeinde
               en: Jewish community
           - left:
-              de: Die Heere hielten sich nicht an Absprachen.
-              en: The armies did not keep to agreements.
+              de: Der Kaiser ließ die Anführer schwören, Städte zurückzugeben.
+              en: The emperor made the leaders swear to return cities.
             right:
               de: Kaisertochter in Byzanz
               en: Emperor’s daughter in Byzantium

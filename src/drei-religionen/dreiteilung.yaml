@@ -57,7 +57,6 @@ blocks:
               orte:
                 - rom
                 - konstantinopel
-                - ravenna
               satz:
                 de: "Um 600: Es gibt das lateinische Europa im Westen und Byzanz im Osten und Süden. Den Islam gibt es noch nicht."
                 en: "About 600: There is Latin Europe in the West and Byzantium in the East and South. Islam does not exist yet."
@@ -89,8 +88,8 @@ blocks:
               de: "Orte:"
               en: "Places:"
             neu:
-              de: "Neu:"
-              en: "New:"
+              de: neu
+              en: new
             neuLegende:
               de: "Neu:"
               en: "New:"
@@ -98,8 +97,8 @@ blocks:
               de: Die Kürzel stehen in der Karte, die Namen in der Liste.
               en: The letters are in the map, the names in the list.
             karte:
-              de: Karte der Mittelmeerwelt in drei Teilen.
-              en: Map of the Mediterranean world in three parts.
+              de: Karte der Mittelmeerwelt in drei Teilen. Die Grenzen sind grob geschätzt.
+              en: Map of the Mediterranean world in three parts. The borders are roughly estimated.
         nojs:
           de:
             "Karte der Mittelmeerwelt um 600 und um 750. Um 750 gibt es drei Teile: das lateinische Europa im Norden und Westen,
@@ -120,15 +119,15 @@ blocks:
           de: |
             **Das lateinische Europa:** Nach 476 herrschten im Westen germanische Könige, später vor allem die Franken. Die Kirche in Rom, mit dem Papst an der Spitze, hielt die Menschen zusammen. Die Sprache der Kirche war Latein.
 
-            **Byzanz:** Das Oströmische Reich mit der Hauptstadt Konstantinopel. Hier sprach man Griechisch. Der Kaiser regierte, und die Kirche war orthodox.
+            **Byzanz:** Das Oströmische Reich mit der Hauptstadt Konstantinopel. Hier sprach man Griechisch. Der Kaiser regierte. Die Kirche dort nennt man später orthodox.
 
-            **Die islamische Welt:** Seit dem 7. Jahrhundert herrschten die Kalifen von Damaskus, später von Bagdad. Die Sprache des Korans ist Arabisch. Das Reich verband viele Völker.
+            **Die islamische Welt:** Seit dem 7. Jahrhundert herrschten die Kalifen, zuerst von Medina und Damaskus aus, später von Bagdad. Die Sprache des Korans ist Arabisch. Das Reich verband viele Völker.
           en: |
             **Latin Europe:** After 476 Germanic kings ruled in the West, later mostly the Franks. The church in Rome, with the pope at its head, held people together. The language of the church was Latin.
 
-            **Byzantium:** The Eastern Roman Empire with its capital Constantinople. People spoke Greek here. The emperor ruled, and the church was Orthodox.
+            **Byzantium:** The Eastern Roman Empire with its capital Constantinople. People spoke Greek here. The emperor ruled. The church there is later called Orthodox.
 
-            **The Islamic world:** From the 7th century the caliphs ruled, from Damascus and later from Baghdad. The language of the Koran is Arabic. The empire joined many peoples.
+            **The Islamic world:** From the 7th century the caliphs ruled, first from Medina and Damascus and later from Baghdad. The language of the Koran is Arabic. The empire joined many peoples.
       - type: definition
         term:
           de: Byzanz
@@ -257,11 +256,11 @@ blocks:
           de: |
             **Leitfrage: Was verband und was trennte Juden, Christen und Muslime am Mittelmeer?**
 
-            Ein Urteil beginnt mit einer Antwort und nennt dann Gründe. Hier ist eine Antwort: **Sie waren durch viele gemeinsame Wurzeln verbunden, aber Glaube und Herrschaft trennten sie.** Prüfe, welche Belege diese Antwort stützen.
+            Ein Urteil beginnt mit einer Antwort und nennt dann Gründe. Hier ist eine Antwort: **Sie waren durch viele gemeinsame Wurzeln verbunden, aber Glaube und Reiche trennten sie. Dabei verliefen die Grenzen der Reiche nicht entlang der Religionen.** Prüfe, welche Belege diese Antwort stützen.
           en: |
             **Key question: What connected and what separated Jews, Christians and Muslims around the Mediterranean?**
 
-            A judgement begins with an answer and then gives reasons. Here is an answer: **They were connected by many shared roots, but faith and rule separated them.** Check which pieces of evidence support this answer.
+            A judgement begins with an answer and then gives reasons. Here is an answer: **They were connected by many shared roots, but faith and empires separated them. The borders of the empires did not follow the religions.** Check which pieces of evidence support this answer.
       - type: multiple-choice
         id: urteil-belege
         text:
@@ -283,8 +282,8 @@ blocks:
               en: The Mediterranean world split into three parts with different rulers.
             correct: true
             info:
-              de: Das ist ein Beleg für das Trennende in der Herrschaft.
-              en: This is evidence for what separated them in rule.
+              de: Das ist ein Beleg für das Trennende in der Herrschaft. Zugleich lebten in jedem Reich Menschen mehrerer Religionen.
+              en: This is evidence for what separated them in rule. At the same time people of several religions lived in each empire.
           - text:
               de: Jede Religion hat ein eigenes heiliges Buch und glaubt Verschiedenes über Jesus.
               en: Each religion has its own holy book and believes different things about Jesus.
