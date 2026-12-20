@@ -49,8 +49,8 @@ blocks:
                 de: Um 750
                 en: About 750
               gebiete:
-                - lat750
-                - byz750
+                - lat600
+                - byz600
                 - isl750
               orte:
                 - rom
@@ -98,8 +98,8 @@ blocks:
               de: neu
               en: new
             neuLegende:
-              de: "Neu:"
-              en: "New:"
+              de: "neu seit dem Stand davor"
+              en: "new since the previous stage"
             schmal:
               de: Die Kürzel stehen in der Karte, die Namen in der Liste.
               en: The letters are in the map, the names in the list.
