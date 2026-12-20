@@ -46,6 +46,21 @@ blocks:
             In 1096 groups of Crusaders marched through the Rhineland. In towns such as Speyer, Worms and Mainz they attacked Jewish communities. Many Jews were killed. Some bishops and neighbours tried to protect them. Jewish chronicles tell of this. The pope’s call did not demand this violence. The Hebrew chronicles are another source that is not printed here.
 
             In 1099 Jews were also killed or taken prisoner in Jerusalem. Letters from the Cairo Geniza, a collection of old Jewish texts, show that Jewish communities in Egypt raised money and bought back prisoners and Torah scrolls.
+      - type: figure
+        image: images/kairoer-geniza-brief.jpg
+        alt:
+          de: Ein Blatt mit dicht beschriebenen Zeilen in hebräischer Schrift, mit Rissen und Flecken.
+          en: A sheet densely covered with lines in Hebrew script, with tears and stains.
+        caption:
+          de:
+            Beispiel eines Briefes aus der Kairoer Geniza, geschrieben von Abraham, dem Sohn des Maimonides, im frühen 13. Jahrhundert.
+            Er stammt nicht von 1099, zeigt aber, wie solche Briefe aussehen.
+          en:
+            Example of a letter from the Cairo Geniza, written by Abraham, the son of Maimonides, in the early 13th century.
+            It is not from 1099, but shows what such letters look like.
+        source: https://commons.wikimedia.org/wiki/File:Cairo_Genizah_Fragment.jpg
+        author: Abraham ben Maimonides (Schreiber)
+        licence: gemeinfrei
       - type: quote
         text:
           de:

@@ -124,6 +124,21 @@ blocks:
             The **Ottomans** were a Turkish ruling house that had grown great in Asia Minor. Their sultan Mehmed II wanted to conquer Constantinople. The city had high walls but only a few defenders. From 6 April the Ottomans besieged it with large cannons. On 29 May 1453 they entered the city. The last emperor, Constantine XI, fell in the fighting. The soldiers plundered the city for three days, and many people were enslaved.
 
             Afterwards Constantinople became the capital of the Ottomans, today’s Istanbul. The Hagia Sophia, the great church, became a mosque. The Orthodox church remained, however. Many Greeks stayed in the city, some moved to Italy.
+      - type: figure
+        image: images/hagia-sophia-aussen.jpg
+        alt:
+          de: Ein riesiges Gebäude mit einer flachen Kuppel und vier hohen, schlanken Türmen an den Ecken.
+          en: A huge building with a flat dome and four tall slim towers at the corners.
+        caption:
+          de:
+            "Die Hagia Sophia in Istanbul. Gebaut 532 bis 537 als Kirche, seit 1453 eine Moschee. Die vier Minarette kamen unter
+            den Osmanen dazu. Foto: Arild Vågen."
+          en:
+            "The Hagia Sophia in Istanbul. Built 532 to 537 as a church, a mosque since 1453. The four minarets were added under
+            the Ottomans. Photo: Arild Vågen."
+        source: https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg
+        author: Arild Vågen
+        licence: CC-BY-SA-3.0
       - type: definition
         term:
           de: Osmanen

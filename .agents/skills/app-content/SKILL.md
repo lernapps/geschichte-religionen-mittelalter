@@ -58,15 +58,18 @@ Quellenvergleich: `quelle-sicht` in `jerusalem-1099-christlich-muslimisch.yaml`.
 - Karte in drei Farben: `Lateinisches Europa` (Muster 2), `Byzanz` (4), `Islamische Welt` (3); Stände `s600`, `s632`, `s650`,
   `s750`, `s1100`, `s1453`. Gebiete sind stark vereinfachte Eigenzeichnungen nach Fachliteratur (Längen/Breiten), keine
   Atlaskopien. Unveränderte Gebiete teilen die Id (`lat600`, `byz600`), damit nur Neues dick umrandet wird.
-- SVG (eigene Zeichnung, CC0-1.0, ohne Text im Bild): `images/gotteshaeuser.svg`, `images/kreuzzug-wege.svg`; Beschriftung als
-  `labelled-figure`-Labels in beiden Sprachen.
+- Original-Fotos statt Nachzeichnungen (Nachtrag 4), Nachweis je `figure` mit `source`, `author`, `licence`: `synagoge-worms-innen.jpg`,
+  `speyerer-dom-aussen.jpg`, `cordoba-mihrab.jpg` (Seite `synagoge-kirche-moschee`, Übungen `foto-1`, `foto-2`), `hagia-sophia-aussen.jpg`,
+  `blauer-koran-kufisch.jpg`, `kairoer-geniza-brief.jpg` (Brief aus dem frühen 13. Jahrhundert, nicht von 1099; die Bildunterschrift sagt das).
+  Lieferung der Bilder-Session aus `vorgaben` → `bilder/geschichte-religionen-mittelalter/` mit `nachweis.yaml`.
+- Eigene SVG nur für Karten: `images/kreuzzug-wege.svg` (CC0-1.0, ohne Text im Bild; Beschriftung als `labelled-figure`-Labels).
 
 ## Sources
 
 Lernlandkarte Geschichte; Natural Earth (Küsten). Alte Quellen sind gemeinfrei, aber in eigener Übersetzung oder Nacherzählung
 und als solche gekennzeichnet: Koran Sure 112; Dtn 6; Mt 22; Apostolisches Glaubensbekenntnis; Fulcher von Chartres;
 Raimund von Aguilers; Ibn al-Athir; Geniza-Briefe; Anna Komnena. Fachlich geprüft von einem Prüfer, Funde stehen im PR.
-Nicht verwendet: Schulbuch- und Atlasseiten, Fotos von Wikimedia (von hier oft gesperrt).
+Nicht verwendet: Schulbuch- und Atlasseiten, gezeichnete Gebäude oder Personen.
 
 ## Adding a chapter or round
 

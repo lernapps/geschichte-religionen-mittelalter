@@ -148,6 +148,21 @@ blocks:
             Muslims believe: around 610 Mohammed received the first words of God. They were collected in a book, the **Koran**. For Muslims the Koran is the word of God. The word “Islam” means “surrender” to God. Someone who surrenders to God is a **Muslim**.
 
             Here is a source: a short text from the Koran, in our own translation.
+      - type: figure
+        image: images/blauer-koran-kufisch.jpg
+        alt:
+          de: Ein Blatt aus Pergament, blau gefärbt, mit goldener arabischer Schrift in breiten Zeilen.
+          en: A leaf of parchment, dyed blue, with golden Arabic writing in wide lines.
+        caption:
+          de:
+            Ein Blatt aus einer Koranhandschrift in kufischer Schrift, Nordafrika, spätes 9. bis frühes 10. Jahrhundert. So
+            wurde der Koran überliefert. Der Text von Sure 112 steht nicht auf diesem Blatt. Denver Art Museum.
+          en:
+            A leaf from a Koran manuscript in Kufic script, North Africa, late 9th to early 10th century. This is how the Koran
+            was handed down. The text of sura 112 is not on this leaf. Denver Art Museum.
+        source: https://commons.wikimedia.org/wiki/File:North_Africa_-_Qur%27an_leaf_in_Kufic_script_-_Google_Art_Project.jpg
+        author: unbekannt
+        licence: gemeinfrei
       - type: quote
         text:
           de:

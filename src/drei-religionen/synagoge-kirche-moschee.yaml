@@ -26,53 +26,48 @@ blocks:
       - type: text
         text:
           de:
-            "Stell dir vor, du gehst nacheinander in eine Synagoge, eine Kirche und eine Moschee. Was siehst du? Diese Seite
-            führt dich durch. Danach kannst du die drei Häuser unterscheiden und sagen, wofür sie dienen. Die Zeichnung ist eine
-            heutige Darstellung und keine Fotografie. Im Mittelalter sahen die Häuser oft anders aus: Der Davidstern wurde erst
-            später ein Zeichen der Synagoge, und frühe Moscheen hatten oft kein Minarett."
+            Stell dir vor, du gehst nacheinander in eine Synagoge, eine Kirche und eine Moschee. Was siehst du? Diese Seite
+            zeigt dir drei echte Gotteshäuser. Danach kannst du solche Häuser unterscheiden und sagen, wofür sie dienen. Die Fotos
+            sind von heute. Die Synagoge in Worms wurde im 20. Jahrhundert originalgetreu wieder aufgebaut. Das Westwerk des Doms
+            in Speyer stammt aus dem 19. Jahrhundert. Zu einem Foto einer Moschee mit Minarett kommst du auf der Seite zu 1453.
           en:
-            "Imagine you go in turn into a synagogue, a church and a mosque. What do you see? This page guides you. Afterwards
-            you can tell the three buildings apart and say what they are for. The drawing is a present-day representation and
-            not a photograph. In the Middle Ages the buildings often looked different: the Star of David became a sign of the
-            synagogue only later, and early mosques often had no minaret."
-      - type: labelled-figure
-        image: images/gotteshaeuser.svg
+            Imagine you go in turn into a synagogue, a church and a mosque. What do you see? This page shows you three real
+            houses of worship. Afterwards you can tell such houses apart and say what they are for. The photos are from today.
+            The synagogue in Worms was rebuilt true to the original in the 20th century. The west front of the cathedral in Speyer
+            dates from the 19th century. You will see a mosque with minarets on the page about 1453.
+      - type: figure
+        image: images/synagoge-worms-innen.jpg
         alt:
-          de:
-            "Drei einfache Gebäude nebeneinander. A: links ein Haus mit Dreiecksdach und einem Davidstern an der Wand, die Synagoge.
-            B: in der Mitte ein Haus mit hohem Turm, der ein Kreuz trägt, die Kirche. C: rechts ein Haus mit Kuppel und einem
-            schlanken Turm daneben, die Moschee mit dem Minarett."
-          en:
-            "Three simple buildings side by side. A: on the left a house with a triangular roof and a Star of David on the wall,
-            the synagogue. B: in the middle a house with a tall tower carrying a cross, the church. C: on the right a house with
-            a dome and a slim tower next to it, the mosque with its minaret."
+          de: "Innenraum einer Synagoge (A): Gewölbe, in der Mitte ein erhöhtes Lesepult, an der Wand ein verzierter Schrein."
+          en: "Interior of a synagogue (A): vaults, in the middle a raised reading desk, on the wall a decorated ark."
         caption:
-          de: "Drei Gotteshäuser: Synagoge (A), Kirche (B) und Moschee (C). Eigene Zeichnung."
-          en: "Three houses of worship: synagogue (A), church (B) and mosque (C). Own drawing."
-        legend: true
-        source:
-          de: eigene Zeichnung
-          en: own drawing
-        licence: CC0-1.0
-        labels:
-          - marker: A
-            x: 17
-            y: 57
-            text:
-              de: Synagoge, erkennbar am Davidstern
-              en: Synagogue, recognisable by the Star of David
-          - marker: B
-            x: 57
-            y: 8
-            text:
-              de: Kirche, erkennbar am Kreuz auf dem Turm
-              en: Church, recognisable by the cross on the tower
-          - marker: C
-            x: 96
-            y: 45
-            text:
-              de: Moschee, erkennbar am Minarett, dem schlanken Turm
-              en: Mosque, recognisable by the minaret, the slim tower
+          de: "A: Die Alte Synagoge in Worms, gegründet 1034, mit Toraschrein und Lesepult (Bima). Foto: Ramessos."
+          en: "A: The Old Synagogue in Worms, founded in 1034, with Torah ark and reading desk (bimah). Photo: Ramessos."
+        source: https://commons.wikimedia.org/wiki/File:WormsSynagogeInnen.jpg
+        author: Ramessos
+        licence: gemeinfrei
+      - type: figure
+        image: images/speyerer-dom-aussen.jpg
+        alt:
+          de: "Außenansicht einer großen Kirche (B): ein langes Gebäude mit Rundbögen und vier Türmen, darauf ein Kreuz."
+          en: "Outside view of a large church (B): a long building with round arches and four towers, with a cross on top."
+        caption:
+          de: "B: Der Dom in Speyer, begonnen um 1030, eine Kirche der Kaiser. Foto: Michielverbeek."
+          en: "B: The cathedral in Speyer, begun around 1030, a church of the emperors. Photo: Michielverbeek."
+        source: https://commons.wikimedia.org/wiki/File:Speyer,_Speyerer_Dom_KDm_IMG_2147_2022-05-23_17.10.jpg
+        author: Michielverbeek
+        licence: CC-BY-SA-4.0
+      - type: figure
+        image: images/cordoba-mihrab.jpg
+        alt:
+          de: "Gebetsnische (C) in einer Moschee: ein hoher Bogen mit goldenen Mustern und Schrift in der Wand."
+          en: "Prayer niche (C) in a mosque: a tall arch with golden patterns and writing in the wall."
+        caption:
+          de: "C: Der Mihrab der Moschee von Córdoba, um 965. Foto: Ingo Mehling."
+          en: "C: The mihrab of the mosque of Córdoba, about 965. Photo: Ingo Mehling."
+        source: https://commons.wikimedia.org/wiki/File:Mezquita_de_Cordoba_Mihrab.jpg
+        author: Ingo Mehling
+        licence: CC-BY-SA-4.0
   - type: section
     id: innen
     title:
@@ -127,57 +122,104 @@ blocks:
       de: Übung
       en: Practice
     blocks:
-      - type: matching
-        id: gotteshaus-erkennen
+      - type: single-choice
+        id: foto-1
         text:
-          de: Benenne die drei Gotteshäuser. Welcher Buchstabe gehört zu welchem Haus? Die Zeichnung zeigt die drei Häuser.
-          en: Name the three houses of worship. Which letter belongs to which building? The drawing shows the three buildings.
+          de: Welches Gotteshaus zeigt dieses Foto? Es zeigt einen Raum, in dem Rollen der Tora in einem Schrein aufbewahrt werden.
+          en: Which house of worship does this photo show? It shows a room where Torah scrolls are kept in an ark.
         material:
-          - type: labelled-figure
-            image: images/gotteshaeuser.svg
+          - type: figure
+            image: images/synagoge-worms-innen.jpg
             alt:
-              de:
-                "Drei einfache Gebäude nebeneinander. A: links ein Haus mit Dreiecksdach und einem Davidstern an der Wand, die
-                Synagoge. B: in der Mitte ein Haus mit hohem Turm, der ein Kreuz trägt, die Kirche. C: rechts ein Haus mit Kuppel
-                und einem schlanken Turm daneben, die Moschee mit dem Minarett."
-              en:
-                "Three simple buildings side by side. A: on the left a house with a triangular roof and a Star of David on the
-                wall, the synagogue. B: in the middle a house with a tall tower carrying a cross, the church. C: on the right a
-                house with a dome and a slim tower next to it, the mosque with its minaret."
+              de: Gewölbter Innenraum mit einem erhöhten Lesepult in der Mitte und einem verzierten Schrein an der Wand.
+              en: Vaulted interior with a raised reading desk in the middle and a decorated ark on the wall.
             caption:
-              de: Drei Gotteshäuser, mit Buchstaben markiert. Eigene Zeichnung.
-              en: Three houses of worship, marked with letters. Own drawing.
-            legend: false
-            source:
-              de: eigene Zeichnung
-              en: own drawing
-            licence: CC0-1.0
-            labels:
-              - marker: A
-                x: 17
-                y: 57
-                text:
-                  de: Synagoge
-                  en: Synagogue
-              - marker: B
-                x: 57
-                y: 8
-                text:
-                  de: Kirche
-                  en: Church
-              - marker: C
-                x: 96
-                y: 45
-                text:
-                  de: Moschee
-                  en: Mosque
+              de: "Innenraum eines Gotteshauses. Foto: Ramessos."
+              en: "Interior of a house of worship. Photo: Ramessos."
+            source: https://commons.wikimedia.org/wiki/File:WormsSynagogeInnen.jpg
+            author: Ramessos
+            licence: gemeinfrei
         explanation:
-          de: "Jedes Haus hat ein Zeichen: den Davidstern, das Kreuz und das Minarett."
-          en: "Each building has a sign: the Star of David, the cross and the minaret."
-        pairsFrom: material
-        distractors:
-          - de: Tempel der Römer
-            en: Roman temple
+          de: Der Schrein mit den Torarollen macht den Raum zur Synagoge.
+          en: The ark with the Torah scrolls makes the room a synagogue.
+        options:
+          - text:
+              de: Eine Moschee
+              en: A mosque
+            correct: false
+            info:
+              de: In einer Moschee gibt es eine Gebetsnische, aber keine Torarollen.
+              en: In a mosque there is a prayer niche, but no Torah scrolls.
+          - text:
+              de: Ein Rathaus
+              en: A town hall
+            correct: false
+            info:
+              de: Das Haus dient dem Gebet und dem Lernen, nicht der Stadtverwaltung.
+              en: The house serves prayer and learning, not town administration.
+          - text:
+              de: Eine Synagoge
+              en: A synagogue
+            correct: true
+            info:
+              de: In der Synagoge steht der Toraschrein vorn, davor das Lesepult.
+              en: In the synagogue the Torah ark stands at the front with the reading desk before it.
+          - text:
+              de: Eine Kirche
+              en: A church
+            correct: false
+            info:
+              de: Eine Kirche hat einen Altar als Mittelpunkt, keinen Schrein für Schriftrollen.
+              en: A church has an altar at its centre, not an ark for scrolls.
+      - type: single-choice
+        id: foto-2
+        text:
+          de: Welche Besonderheit dieses Gotteshauses zeigt das Foto? Es zeigt eine Nische in der Wand, die nach Mekka zeigt.
+          en: Which feature of this house of worship does the photo show? It shows a niche in the wall that points to Mecca.
+        material:
+          - type: figure
+            image: images/cordoba-mihrab.jpg
+            alt:
+              de: Ein hoher, reich verzierter Bogen in einer Wand, mit goldenen Mustern und Schrift.
+              en: A tall richly decorated arch in a wall, with golden patterns and writing.
+            caption:
+              de: "Ein Teil eines Gotteshauses. Foto: Ingo Mehling."
+              en: "Part of a house of worship. Photo: Ingo Mehling."
+            source: https://commons.wikimedia.org/wiki/File:Mezquita_de_Cordoba_Mihrab.jpg
+            author: Ingo Mehling
+            licence: CC-BY-SA-4.0
+        explanation:
+          de: Der Mihrab ist das Zeichen der Moschee, an dem sich alle Betenden ausrichten.
+          en: The mihrab is the sign of the mosque on which all who pray align themselves.
+        options:
+          - text:
+              de: Das Taufbecken einer Kirche
+              en: The baptismal font of a church
+            correct: false
+            info:
+              de: Ein Taufbecken ist ein Becken, keine Nische mit Bogen.
+              en: A font is a basin, not an arched niche.
+          - text:
+              de: Den Mihrab, die Gebetsnische einer Moschee
+              en: The mihrab, the prayer niche of a mosque
+            correct: true
+            info:
+              de: Der Mihrab zeigt die Gebetsrichtung nach Mekka.
+              en: The mihrab shows the direction of prayer to Mecca.
+          - text:
+              de: Den Altar einer Kirche
+              en: The altar of a church
+            correct: false
+            info:
+              de: Ein Altar ist ein Tisch, keine Nische in der Wand.
+              en: An altar is a table, not a niche in the wall.
+          - text:
+              de: Den Toraschrein einer Synagoge
+              en: The Torah ark of a synagogue
+            correct: false
+            info:
+              de: Der Toraschrein bewahrt Schriftrollen und weist nach Jerusalem.
+              en: The Torah ark keeps scrolls and points towards Jerusalem.
       - type: matching
         id: gegenstaende
         text:
@@ -289,13 +331,13 @@ blocks:
       - type: text
         text:
           de:
-            Gibt es bei dir in der Nähe eine Synagoge, eine Kirche oder eine Moschee? Sieh dir zuerst ihre Häuser von außen
-            an und finde die Zeichen aus der Zeichnung. Frage Erwachsene oder ein Gotteshaus nach einem Besuch, wenn du etwas
-            wissen willst. Viele Gemeinden laden Gäste ein, zum Beispiel am Tag der offenen Moschee.
+            "Gibt es bei dir in der Nähe eine Synagoge, eine Kirche oder eine Moschee? Sieh dir zuerst ihre Häuser von außen
+            an und suche nach den Zeichen aus den Fotos: Schrein, Kreuz oder Gebetsnische. Frage Erwachsene oder ein Gotteshaus
+            nach einem Besuch, wenn du etwas wissen willst. Viele Gemeinden laden Gäste ein, zum Beispiel am Tag der offenen Moschee."
           en:
-            Is there a synagogue, a church or a mosque near you? First look at the buildings from the outside and find the signs
-            from the drawing. Ask adults, or ask at a house of worship about a visit, if you want to know something. Many communities
-            invite guests, for example on the open day of mosques.
+            "Is there a synagogue, a church or a mosque near you? First look at the buildings from the outside and look for
+            the signs from the photos: ark, cross or prayer niche. Ask adults, or ask at a house of worship about a visit, if
+            you want to know something. Many communities invite guests, for example on the open day of mosques."
       - type: multiple-choice
         id: heute-gotteshaus
         text:
