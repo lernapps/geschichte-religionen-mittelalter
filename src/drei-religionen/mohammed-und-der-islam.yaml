@@ -39,8 +39,8 @@ blocks:
             von: 570
             bis: 750
             name:
-              de: Islam und die drei Teile der Mittelmeerwelt
-              en: Islam and the three parts of the Mediterranean world
+              de: Islam
+              en: Islam
           frueher:
             - name:
                 de: Rom

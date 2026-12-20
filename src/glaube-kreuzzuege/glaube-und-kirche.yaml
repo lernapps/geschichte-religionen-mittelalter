@@ -39,8 +39,8 @@ blocks:
             von: 1000
             bis: 1453
             name:
-              de: Glaube, Kreuzzüge und Begegnung
-              en: Faith, Crusades and encounter
+              de: Kreuzzüge
+              en: Crusades
           frueher:
             - name:
                 de: Rom
