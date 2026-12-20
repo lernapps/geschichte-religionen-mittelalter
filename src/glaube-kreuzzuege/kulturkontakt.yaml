@@ -140,20 +140,6 @@ blocks:
           en: There was exchange in trade, science, language and at court.
         options:
           - text:
-              de: In Toledo wurden arabische Bücher ins Lateinische übersetzt.
-              en: In Toledo Arabic books were translated into Latin.
-            correct: true
-            info:
-              de: So kam Wissen nach Europa.
-              en: This is how knowledge came to Europe.
-          - text:
-              de: Am Hof in Palermo arbeiteten Christen, Muslime und Juden zusammen.
-              en: At the court in Palermo Christians, Muslims and Jews worked together.
-            correct: true
-            info:
-              de: Al-Idrisi zeichnete dort eine Weltkarte.
-              en: Al-Idrisi drew a world map there.
-          - text:
               de: Die indisch-arabischen Ziffern kamen nach Europa.
               en: The Indian-Arabic numerals came to Europe.
             correct: true
@@ -167,6 +153,20 @@ blocks:
             info:
               de: Es gab regen Handel zwischen den Teilen der Mittelmeerwelt.
               en: There was lively trade between the parts of the Mediterranean world.
+          - text:
+              de: In Toledo wurden arabische Bücher ins Lateinische übersetzt.
+              en: In Toledo Arabic books were translated into Latin.
+            correct: true
+            info:
+              de: So kam Wissen nach Europa.
+              en: This is how knowledge came to Europe.
+          - text:
+              de: Am Hof in Palermo arbeiteten Christen, Muslime und Juden zusammen.
+              en: At the court in Palermo Christians, Muslims and Jews worked together.
+            correct: true
+            info:
+              de: Al-Idrisi zeichnete dort eine Weltkarte.
+              en: Al-Idrisi drew a world map there.
       - type: single-choice
         id: toledo-was
         text:

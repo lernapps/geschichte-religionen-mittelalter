@@ -215,9 +215,9 @@ blocks:
             - de: Er sollte den Glauben in kurzen Worten festhalten, damit alle ihn kannten.
               en: It was meant to hold the faith in a few words so that everyone knew it.
           - - de: Überrest oder Tradition?
-              en: Unintentional or intentional?
+              en: Remains or tradition?
             - de: "Tradition: ein absichtlich überlieferter Text."
-              en: "Intentional: a text that was handed down on purpose."
+              en: "Tradition: a text that was handed down on purpose."
         header:
           - de: Frage
             en: Question
@@ -266,6 +266,13 @@ blocks:
           en: "The church was more than a building: it shaped festivals, payments and help."
         options:
           - text:
+              de: Sie baute Fabriken und Eisenbahnen.
+              en: It built factories and railways.
+            correct: false
+            info:
+              de: Fabriken und Eisenbahnen gibt es erst viel später.
+              en: Factories and railways came much later.
+          - text:
               de: Sie feierte Taufe, Hochzeit und Beerdigung.
               en: It celebrated baptism, weddings and burials.
             correct: true
@@ -286,13 +293,6 @@ blocks:
             info:
               de: Dort gab es Pflege und Essen.
               en: There people found care and food.
-          - text:
-              de: Sie baute Fabriken und Eisenbahnen.
-              en: It built factories and railways.
-            correct: false
-            info:
-              de: Fabriken und Eisenbahnen gibt es erst viel später.
-              en: Factories and railways came much later.
       - type: number
         id: zehnt
         text:
@@ -325,6 +325,13 @@ blocks:
           en: In the West the pope was the head, in the East there was an Orthodox church of its own.
         options:
           - text:
+              de: Der Kaiser in Konstantinopel
+              en: The emperor in Constantinople
+            correct: false
+            info:
+              de: Er war Herrscher von Byzanz. Die Kirche dort war orthodox.
+              en: He ruled Byzantium. The church there was Orthodox.
+          - text:
               de: Der Papst in Rom
               en: The pope in Rome
             correct: true
@@ -338,13 +345,6 @@ blocks:
             info:
               de: Der Kalif war der Führer der Muslime, nicht der Christen.
               en: The caliph was the leader of the Muslims, not of the Christians.
-          - text:
-              de: Der Kaiser in Konstantinopel
-              en: The emperor in Constantinople
-            correct: false
-            info:
-              de: Er war Herrscher von Byzanz. Die Kirche dort war orthodox.
-              en: He ruled Byzantium. The church there was Orthodox.
       - type: true-false
         id: eine-kirche
         text:

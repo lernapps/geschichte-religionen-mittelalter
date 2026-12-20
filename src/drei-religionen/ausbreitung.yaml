@@ -131,11 +131,11 @@ blocks:
           de: |
             Nach Mohammeds Tod führten **Kalifen** die Muslime. „Kalif“ heißt „Nachfolger“. Die Kalifen waren politische und religiöse Führer.
 
-            Die Heere der Araber zogen schnell nach Norden, Westen und Osten. Sie besiegten Truppen von Byzanz und des Perserreiches. 636 fiel Syrien, kurz danach Ägypten. Bis 698 war Nordafrika erobert. 711 setzten Heere nach Spanien über. 732 stoppten Franken die Heere bei Poitiers in Frankreich. Zuerst war Medina der Sitz der Kalifen, dann Damaskus, ab 762 Bagdad.
+            Die Heere der Araber zogen schnell nach Norden, Westen und Osten. Sie besiegten Truppen von Byzanz und des Perserreiches. 636 fiel Syrien, kurz danach Ägypten. Bis 698 war Nordafrika erobert, auch die Stadt Karthago. 711 setzten Heere nach Spanien über. 732 stoppten Franken die Heere bei Poitiers in Frankreich. Zuerst war Medina der Sitz der Kalifen, dann Damaskus, ab 762 Bagdad.
           en: |
             After Mohammed’s death **caliphs** led the Muslims. “Caliph” means “successor”. The caliphs were political and religious leaders.
 
-            The Arab armies moved quickly to the north, west and east. They defeated troops of Byzantium and of the Persian Empire. In 636 Syria fell, soon after Egypt. By 698 North Africa had been conquered. In 711 armies crossed over to Spain. In 732 the Franks stopped them at Poitiers in France. The seat of the caliphs was Medina at first, then Damascus, and Baghdad from 762.
+            The Arab armies moved quickly to the north, west and east. They defeated troops of Byzantium and of the Persian Empire. In 636 Syria fell, soon after Egypt. By 698 North Africa had been conquered, including the city of Carthage. In 711 armies crossed over to Spain. In 732 the Franks stopped them at Poitiers in France. The seat of the caliphs was Medina at first, then Damascus, and Baghdad from 762.
       - type: definition
         term:
           de: Kalif
@@ -159,7 +159,7 @@ blocks:
           en:
             Historians name several reasons. Byzantium and Persia had fought each other for a long time and were exhausted.
             The Arab cavalry armies were mobile. Many people in the conquered cities found the new rulers no worse than the old
-            ones. Jews and Christians were allowed to keep their faith, but they paid a protection tax for this and faced restrictions.
+            ones. Jews and Christians were allowed to keep their faith, if they paid a protection tax and accepted restrictions.
   - type: section
     id: uebung
     title:
@@ -176,13 +176,6 @@ blocks:
           en: The conquests began in the east of the Mediterranean, where Byzantium and Persia were weak.
         options:
           - text:
-              de: Syrien
-              en: Syria
-            correct: true
-            info:
-              de: Syrien fiel 636. Danach folgten Ägypten, Nordafrika und Spanien.
-              en: Syria fell in 636. Egypt, North Africa and Spain followed.
-          - text:
               de: Spanien
               en: Spain
             correct: false
@@ -196,6 +189,13 @@ blocks:
             info:
               de: Nordfrankreich wurde nicht erobert. Bei Poitiers wurde ein Heer gestoppt.
               en: Northern France was not conquered. An army was stopped at Poitiers.
+          - text:
+              de: Syrien
+              en: Syria
+            correct: true
+            info:
+              de: Syrien fiel 636. Danach folgten Ägypten, Nordafrika und Spanien.
+              en: Syria fell in 636. Egypt, North Africa and Spain followed.
       - type: ordering
         id: eroberungen-reihenfolge
         text:

@@ -122,11 +122,11 @@ blocks:
       - type: text
         text:
           de:
-            Raimund von Aguilers war Priester im Heer der Kreuzfahrer. Er schrieb seinen Bericht kurz nach 1099. Hier ist eine
-            Nacherzählung seiner Worte.
+            Raimund von Aguilers war Priester im Heer der Kreuzfahrer. Er schrieb seinen Bericht kurz nach 1099. Der nächste
+            Text beschreibt Gewalt. Hier ist eine Nacherzählung seiner Worte.
           en:
-            Raymond of Aguilers was a priest in the army of the Crusaders. He wrote his report soon after 1099. Here is a retelling
-            of his words.
+            Raymond of Aguilers was a priest in the army of the Crusaders. He wrote his report soon after 1099. The next text
+            describes violence. Here is a retelling of his words.
       - type: quote
         text:
           de:
@@ -177,9 +177,9 @@ blocks:
             - de: Er wollte wohl den Sieg als Willen Gottes zeigen und den Kreuzzug rechtfertigen.
               en: He probably wanted to show the victory as God’s will and to justify the Crusade.
           - - de: Überrest oder Tradition?
-              en: Unintentional or intentional?
+              en: Remains or tradition?
             - de: "Tradition: eine absichtlich geschriebene Chronik. Das Bild vom Blut ist wohl übertrieben."
-              en: "Intentional: a chronicle written on purpose. The picture of the blood is probably exaggerated."
+              en: "Tradition: a chronicle written on purpose. The picture of the blood is probably exaggerated."
         header:
           - de: Frage
             en: Question
@@ -202,13 +202,14 @@ blocks:
       - type: quote
         text:
           de:
-            Die Franken eroberten die Stadt. Eine Woche lang töteten sie Muslime. In der al-Aqsa-Moschee, so schreibt er, hätten
-            sie nach seiner Angabe mehr als 70 000 Menschen umgebracht, auch Gelehrte und Fromme. Die Frommen hätten gebetet,
-            und viele hätten Zuflucht gesucht. Dann hätten die Franken die Schätze genommen.
+            Die Franken eroberten die Stadt. (Muslime nannten damals alle Kreuzfahrer „Franken“.) Eine Woche lang töteten sie
+            Muslime. In der al-Aqsa-Moschee, so schreibt er, hätten sie nach seiner Angabe mehr als 70 000 Menschen umgebracht,
+            auch Gelehrte und Fromme. Die Frommen hätten gebetet, und viele hätten Zuflucht gesucht. Dann hätten die Franken die
+            Schätze genommen.
           en:
-            The Franks captured the city. For a week they killed Muslims. In the al-Aqsa mosque, he writes, they killed, by
-            his account, more than 70,000 people, including scholars and pious men. The pious had been praying, and many had sought
-            refuge. Then the Franks took the treasures.
+            The Franks captured the city. (Muslims at the time called all Crusaders “Franks”.) For a week they killed Muslims.
+            In the al-Aqsa mosque, he writes, they killed, by his account, more than 70,000 people, including scholars and pious
+            men. The pious had been praying, and many had sought refuge. Then the Franks took the treasures.
         origin:
           author:
             de: Ibn al-Athir
@@ -250,9 +251,9 @@ blocks:
             - de: Er wollte vermutlich zeigen, wie die Muslime verloren, weil sie uneins waren, und zum Widerstand ermutigen.
               en: He probably wanted to show how the Muslims lost because they were disunited, and to encourage resistance.
           - - de: Überrest oder Tradition?
-              en: Unintentional or intentional?
+              en: Remains or tradition?
             - de: "Tradition: ein später verfasstes Geschichtswerk. Seine hohe Opferzahl halten Historiker für übertrieben."
-              en: "Intentional: a history written later. Historians think his high number of victims is exaggerated."
+              en: "Tradition: a history written later. Historians think his high number of victims is exaggerated."
         header:
           - de: Frage
             en: Question
@@ -299,8 +300,8 @@ blocks:
               de: Muslimisch, Geschichtsschreiber aus Mosul
               en: Muslim, historian from Mosul
         distractors:
-          - de: Byzantinisch, Kaiserin in Konstantinopel
-            en: Byzantine, empress in Constantinople
+          - de: Jüdisch, Rabbiner in Mainz
+            en: Jewish, rabbi in Mainz
       - type: single-choice
         id: augenzeuge
         text:
@@ -311,13 +312,6 @@ blocks:
           en: An eyewitness was there. This makes the report close, but not neutral.
         options:
           - text:
-              de: Raimund von Aguilers
-              en: Raymond of Aguilers
-            correct: true
-            info:
-              de: Er war Priester im Kreuzfahrerheer und schrieb kurz danach.
-              en: He was a priest in the Crusader army and wrote soon after.
-          - text:
               de: Ibn al-Athir
               en: Ibn al-Athir
             correct: false
@@ -325,12 +319,19 @@ blocks:
               de: Er schrieb gut hundert Jahre später.
               en: He wrote more than a hundred years later.
           - text:
-              de: Wir selbst
-              en: We ourselves
+              de: Papst Urban II.
+              en: Pope Urban II
             correct: false
             info:
-              de: Wir kennen die Eroberung nur aus Quellen und Darstellungen.
-              en: We know the capture only from sources and accounts.
+              de: Er starb 1099 in Rom, kurz nach der Eroberung, und war nicht in Jerusalem.
+              en: He died in Rome in 1099, soon after the capture, and was not in Jerusalem.
+          - text:
+              de: Raimund von Aguilers
+              en: Raymond of Aguilers
+            correct: true
+            info:
+              de: Er war Priester im Kreuzfahrerheer und schrieb kurz danach.
+              en: He was a priest in the Crusader army and wrote soon after.
       - type: multiple-choice
         id: berichte-unterschiede
         text:
@@ -340,20 +341,6 @@ blocks:
           de: Autor, Zeit und Leser prägen einen Bericht. Darum vergleicht man mehrere Quellen.
           en: Author, time and readers shape a report. That is why several sources are compared.
         options:
-          - text:
-              de: Die Autoren gehörten zu verschiedenen Religionen und Gruppen.
-              en: The authors belonged to different religions and groups.
-            correct: true
-            info:
-              de: Wer zu einer Seite gehört, sieht oft mit ihren Augen.
-              en: Whoever belongs to one side often sees through its eyes.
-          - text:
-              de: Sie schrieben zu verschiedenen Zeiten.
-              en: They wrote at different times.
-            correct: true
-            info:
-              de: Einer schrieb kurz danach, der andere erst viel später.
-              en: One wrote soon after, the other much later.
           - text:
               de: Sie wollten verschiedene Leser erreichen.
               en: They wanted to reach different readers.
@@ -368,6 +355,20 @@ blocks:
             info:
               de: Das lässt sich so nicht sagen. Auch ein späterer Bericht kann auf Zeugen beruhen. Man prüft solche Berichte.
               en: That cannot be said like this. A later report can also rest on witnesses. Such reports are checked.
+          - text:
+              de: Die Autoren gehörten zu verschiedenen Religionen und Gruppen.
+              en: The authors belonged to different religions and groups.
+            correct: true
+            info:
+              de: Wer zu einer Seite gehört, sieht oft mit ihren Augen.
+              en: Whoever belongs to one side often sees through its eyes.
+          - text:
+              de: Sie schrieben zu verschiedenen Zeiten.
+              en: They wrote at different times.
+            correct: true
+            info:
+              de: Einer schrieb kurz danach, der andere erst viel später.
+              en: One wrote soon after, the other much later.
       - type: true-false
         id: zahl-uebertrieben
         text:

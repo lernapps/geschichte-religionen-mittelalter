@@ -130,6 +130,13 @@ blocks:
             **The Islamic world:** From the 7th century the caliphs ruled, first from Medina and Damascus and later from Baghdad. The language of the Koran is Arabic. The empire joined many peoples.
       - type: definition
         term:
+          de: Orthodoxe Kirche
+          en: Orthodox church
+        explanation:
+          de: Die christliche Kirche im Osten, mit dem Zentrum in Konstantinopel. Sie ist von der Kirche des Papstes getrennt.
+          en: The Christian church in the East, centred on Constantinople. It is separate from the church of the pope.
+      - type: definition
+        term:
           de: Byzanz
           en: Byzantium
         explanation:
@@ -212,6 +219,13 @@ blocks:
           en: Constantinople, today’s Istanbul, remained the capital until 1453.
         options:
           - text:
+              de: Bagdad
+              en: Baghdad
+            correct: false
+            info:
+              de: Bagdad war ab 762 Hauptstadt der Kalifen.
+              en: Baghdad became the capital of the caliphs in 762.
+          - text:
               de: Konstantinopel
               en: Constantinople
             correct: true
@@ -225,13 +239,6 @@ blocks:
             info:
               de: Rom lag im lateinischen Europa. Dort saß der Papst.
               en: Rome lay in Latin Europe. The pope sat there.
-          - text:
-              de: Bagdad
-              en: Baghdad
-            correct: false
-            info:
-              de: Bagdad war ab 762 Hauptstadt der Kalifen.
-              en: Baghdad became the capital of the caliphs in 762.
       - type: true-false
         id: ein-reich
         text:
@@ -271,20 +278,6 @@ blocks:
           en: The first three pieces of evidence support the answer. The fourth contradicts the map.
         options:
           - text:
-              de: Alle drei Religionen glauben an einen einzigen Gott und kennen Abraham.
-              en: All three religions believe in one single God and know Abraham.
-            correct: true
-            info:
-              de: Das ist ein Beleg für das Verbindende.
-              en: This is evidence for what connected them.
-          - text:
-              de: Die Mittelmeerwelt zerfiel in drei Teile mit verschiedenen Herrschern.
-              en: The Mediterranean world split into three parts with different rulers.
-            correct: true
-            info:
-              de: Das ist ein Beleg für das Trennende in der Herrschaft. Zugleich lebten in jedem Reich Menschen mehrerer Religionen.
-              en: This is evidence for what separated them in rule. At the same time people of several religions lived in each empire.
-          - text:
               de: Jede Religion hat ein eigenes heiliges Buch und glaubt Verschiedenes über Jesus.
               en: Each religion has its own holy book and believes different things about Jesus.
             correct: true
@@ -298,6 +291,20 @@ blocks:
             info:
               de: "Das stimmt nicht: Nach der Antike gab es drei Teile."
               en: "That is not true: after ancient times there were three parts."
+          - text:
+              de: Alle drei Religionen glauben an einen einzigen Gott und kennen Abraham.
+              en: All three religions believe in one single God and know Abraham.
+            correct: true
+            info:
+              de: Das ist ein Beleg für das Verbindende.
+              en: This is evidence for what connected them.
+          - text:
+              de: Die Mittelmeerwelt zerfiel in drei Teile mit verschiedenen Herrschern.
+              en: The Mediterranean world split into three parts with different rulers.
+            correct: true
+            info:
+              de: Das ist ein Beleg für das Trennende in der Herrschaft. Zugleich lebten in jedem Reich Menschen mehrerer Religionen.
+              en: This is evidence for what separated them in rule. At the same time people of several religions lived in each empire.
       - type: single-choice
         id: urteil-art
         text:
@@ -307,13 +314,6 @@ blocks:
           de: Gute Urteile in der Geschichte nennen mehrere Seiten und stützen sich auf Belege.
           en: Good judgements in history name several sides and rely on evidence.
         options:
-          - text:
-              de: Ein Urteil, das beide Seiten nennt und abwägt
-              en: A judgement that names both sides and weighs them up
-            correct: true
-            info:
-              de: Es nennt Verbindendes und Trennendes. Beides hat Belege.
-              en: It names what connected and what separated. Both have evidence.
           - text:
               de: Ein Urteil, das nur das Trennende sieht
               en: A judgement that sees only what separated them
@@ -328,3 +328,10 @@ blocks:
             info:
               de: Die Antwort nennt auch das Trennende.
               en: The answer also names what separated them.
+          - text:
+              de: Ein Urteil, das beide Seiten nennt und abwägt
+              en: A judgement that names both sides and weighs them up
+            correct: true
+            info:
+              de: Es nennt Verbindendes und Trennendes. Beides hat Belege.
+              en: It names what connected and what separated. Both have evidence.

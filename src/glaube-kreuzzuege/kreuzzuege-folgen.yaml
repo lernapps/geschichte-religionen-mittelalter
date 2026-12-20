@@ -86,13 +86,13 @@ blocks:
           de: |
             **1187, Saladin:** Saladin einte große Teile der Muslime. Er besiegte die Kreuzfahrer bei Hattin und gewann Jerusalem zurück. Nach muslimischen Berichten und christlichen Chroniken ging er mit den Besiegten milder um als die Kreuzfahrer 1099. Er ließ Juden wieder in die Stadt.
 
-            **1204, der vierte Kreuzzug:** Die Heere wollten nach Ägypten. Venedig stellte die Schiffe, aber die Kreuzfahrer konnten nicht zahlen. Sie halfen Venedig, eine Stadt zu erobern, und griffen dann Konstantinopel an. Sie plünderten die größte christliche Stadt des Ostens. Byzanz wurde sehr geschwächt.
+            **1204, der vierte Kreuzzug:** Die Heere wollten nach Ägypten. Venedig stellte die Schiffe, aber die Kreuzfahrer konnten nicht zahlen. Sie halfen Venedig, die christliche Stadt Zara an der Adria zu erobern, und griffen dann Konstantinopel an. Sie plünderten die größte christliche Stadt des Ostens. Byzanz wurde sehr geschwächt.
 
             **1229, ein Vertrag:** Friedrich II. verhandelte mit dem ägyptischen Sultan al-Kamil. Jerusalem kam durch einen Vertrag an die Christen, ohne Kampf. Der Tempelberg mit dem Felsendom und der al-Aqsa-Moschee blieb in muslimischer Hand. Beide Seiten hatten Gründe zu verhandeln. Viele auf beiden Seiten waren damit unzufrieden.
           en: |
             **1187, Saladin:** Saladin united large parts of the Muslims. He defeated the Crusaders at Hattin and won Jerusalem back. According to Muslim and Christian chronicles he treated the defeated more mildly than the Crusaders had in 1099. He let Jews return to the city.
 
-            **1204, the Fourth Crusade:** The armies wanted to go to Egypt. Venice provided the ships, but the Crusaders could not pay. They helped Venice to capture a city and then attacked Constantinople. They plundered the largest Christian city of the East. Byzantium was badly weakened.
+            **1204, the Fourth Crusade:** The armies wanted to go to Egypt. Venice provided the ships, but the Crusaders could not pay. They helped Venice to capture the Christian city of Zara on the Adriatic and then attacked Constantinople. They plundered the largest Christian city of the East. Byzantium was badly weakened.
 
             **1229, a treaty:** Frederick II negotiated with the Egyptian sultan al-Kamil. Jerusalem came to the Christians by treaty, without fighting. The Temple Mount with the Dome of the Rock and the al-Aqsa mosque stayed in Muslim hands. Both sides had reasons to negotiate. Many on both sides were unhappy with it.
       - type: note
@@ -117,7 +117,7 @@ blocks:
       - type: text
         text:
           de: |
-            **Für Europa:** Italienische Handelsstädte wie Venedig und Genua wurden reich. Waren aus dem Osten wie Gewürze, Zucker und Seide kamen häufiger nach Westen. Ritterorden wie die Templer und die Johanniter entstanden.
+            **Für Europa:** Italienische Handelsstädte wie Venedig und Genua wurden reich. Waren aus dem Osten wie Gewürze, Zucker und Seide kamen häufiger nach Westen. Ritterorden, also Gemeinschaften von Mönchen und Rittern, wie die Templer und die Johanniter entstanden.
 
             **Für Byzanz:** Seit 1204 war das Reich schwächer.
 
@@ -125,7 +125,7 @@ blocks:
 
             **Für Muslime und Christen im Osten:** Es gab Kriege, aber auch Handel und Verträge. Das Misstrauen blieb lange.
           en: |
-            **For Europe:** Italian trading cities such as Venice and Genoa became rich. Goods from the East such as spices, sugar and silk came more often to the West. Orders of knights such as the Templars and the Hospitallers arose.
+            **For Europe:** Italian trading cities such as Venice and Genoa became rich. Goods from the East such as spices, sugar and silk came more often to the West. Orders of knights, that is, communities of monks and knights, such as the Templars and the Hospitallers arose.
 
             **For Byzantium:** From 1204 the empire was weaker.
 
@@ -189,13 +189,6 @@ blocks:
           en: The Fourth Crusade shows that Crusades hit Christians, too. The interests of Venice played a large role.
         options:
           - text:
-              de: Kreuzfahrer plünderten die christliche Stadt Konstantinopel.
-              en: Crusaders plundered the Christian city of Constantinople.
-            correct: true
-            info:
-              de: Das geschah, obwohl der Kreuzzug ursprünglich Ägypten treffen sollte.
-              en: This happened although the Crusade had originally been meant for Egypt.
-          - text:
               de: Kreuzfahrer eroberten Jerusalem zurück.
               en: Crusaders won back Jerusalem.
             correct: false
@@ -209,6 +202,13 @@ blocks:
             info:
               de: Das war 1187, also früher.
               en: That was in 1187, so earlier.
+          - text:
+              de: Kreuzfahrer plünderten die christliche Stadt Konstantinopel.
+              en: Crusaders plundered the Christian city of Constantinople.
+            correct: true
+            info:
+              de: Das geschah, obwohl der Kreuzzug ursprünglich Ägypten treffen sollte.
+              en: This happened although the Crusade had originally been meant for Egypt.
       - type: multiple-choice
         id: folgen-kreuzzuege
         text:
@@ -218,13 +218,6 @@ blocks:
           de: "Die Folgen waren verschieden für verschiedene Gruppen: Gewinn für Händler, Schaden für Byzanz, Leid für Juden."
           en: "The consequences differed for different groups: gain for merchants, damage for Byzantium, suffering for Jews."
         options:
-          - text:
-              de: Venedig und Genua gewannen an Reichtum durch den Handel.
-              en: Venice and Genoa gained wealth through trade.
-            correct: true
-            info:
-              de: Sie lieferten Schiffe und handelten mit Waren aus dem Osten.
-              en: They supplied ships and traded in goods from the East.
           - text:
               de: Byzanz wurde nach 1204 schwächer.
               en: Byzantium became weaker after 1204.
@@ -246,6 +239,13 @@ blocks:
             info:
               de: Das stimmt nicht. Die Kreuzzüge führten nicht dazu.
               en: That is not true. The Crusades did not lead to this.
+          - text:
+              de: Venedig und Genua gewannen an Reichtum durch den Handel.
+              en: Venice and Genoa gained wealth through trade.
+            correct: true
+            info:
+              de: Sie lieferten Schiffe und handelten mit Waren aus dem Osten.
+              en: They supplied ships and traded in goods from the East.
       - type: true-false
         id: vertrag-1229
         text:

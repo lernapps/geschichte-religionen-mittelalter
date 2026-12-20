@@ -210,6 +210,13 @@ blocks:
           en: 29 May 1453 is seen as the end of Byzantium.
         options:
           - text:
+              de: Saladin gewann Jerusalem zurück.
+              en: Saladin won back Jerusalem.
+            correct: false
+            info:
+              de: Das war 1187.
+              en: That was in 1187.
+          - text:
               de: Die Osmanen eroberten Konstantinopel.
               en: The Ottomans conquered Constantinople.
             correct: true
@@ -223,13 +230,6 @@ blocks:
             info:
               de: Das war 1099.
               en: That was in 1099.
-          - text:
-              de: Saladin gewann Jerusalem zurück.
-              en: Saladin won back Jerusalem.
-            correct: false
-            info:
-              de: Das war 1187.
-              en: That was in 1187.
       - type: multiple-choice
         id: wendepunkt-gruende
         text:

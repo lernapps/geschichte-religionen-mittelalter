@@ -40,13 +40,13 @@ blocks:
           - - de: Judentum
               en: Judaism
             - de: |
-                Anfang: Das Volk Israel erzählt von Abraham und Mose.
+                Anfang: Juden glauben an den einen Gott, der sich dem Volk Israel zeigte. Sie erzählen von Abraham und Mose.
 
                 Heilige Schrift: die Tora (die fünf Bücher Mose) und der Tanach, dazu der Talmud.
 
                 Gotteshaus: Synagoge. Ruhetag: der Sabbat. Feste: Pessach, Rosch ha-Schana, Jom Kippur.
               en: |
-                Beginning: The people of Israel tell of Abraham and Moses.
+                Beginning: Jews believe in the one God who revealed himself to the people of Israel. They tell of Abraham and Moses.
 
                 Holy scripture: the Torah (the five books of Moses) and the Tanakh, plus the Talmud.
 
@@ -54,13 +54,13 @@ blocks:
           - - de: Christentum
               en: Christianity
             - de: |
-                Anfang: Christen glauben an Jesus von Nazaret als Christus und Sohn Gottes.
+                Anfang: Christen glauben an den einen Gott und an Jesus von Nazaret als Christus und Sohn Gottes.
 
                 Heilige Schrift: die Bibel mit Altem und Neuem Testament.
 
                 Gotteshaus: Kirche. Besonderer Tag: Sonntag. Feste: Weihnachten, Ostern, Pfingsten.
               en: |
-                Beginning: Christians believe in Jesus of Nazareth as Christ and Son of God.
+                Beginning: Christians believe in the one God and in Jesus of Nazareth as Christ and Son of God.
 
                 Holy scripture: the Bible with Old and New Testament.
 
@@ -68,13 +68,13 @@ blocks:
           - - de: Islam
               en: Islam
             - de: |
-                Anfang: Muslime glauben an die Worte Gottes, die Mohammed empfing.
+                Anfang: Muslime glauben an den einen Gott und an Mohammed als seinen Propheten.
 
                 Heilige Schrift: der Koran.
 
                 Gotteshaus: Moschee. Besonderer Tag: Freitag, das gemeinsame Gebet. Feste: Fest des Fastenbrechens, Opferfest.
               en: |
-                Beginning: Muslims believe in the words of God that Mohammed received.
+                Beginning: Muslims believe in the one God and in Mohammed as his prophet.
 
                 Holy scripture: the Koran.
 
@@ -94,7 +94,7 @@ blocks:
         text:
           de:
             Alle drei Religionen glauben an einen einzigen Gott. Alle drei erzählen von **Abraham** (arabisch Ibrahim) als Vorbild
-            des Glaubens. Moses und viele Propheten kommen in allen drei heiligen Büchern vor. Auch Jerusalem ist allen heilig.
+            des Glaubens. Mose und viele Propheten kommen in allen drei heiligen Büchern vor. Auch Jerusalem ist allen heilig.
             Hier siehst du zwei Quellen in eigener Übersetzung.
           en:
             All three religions believe in one God only. All three tell of **Abraham** (Arabic Ibrahim) as a model of faith.
@@ -147,9 +147,9 @@ blocks:
             - de: Es sagt, dass Gott einer ist und geliebt werden soll.
               en: It says that God is one and shall be loved.
           - - de: Überrest oder Tradition?
-              en: Unintentional or intentional?
+              en: Remains or tradition?
             - de: "Tradition: ein absichtlich überlieferter Text."
-              en: "Intentional: a text handed down on purpose."
+              en: "Tradition: a text handed down on purpose."
         header:
           - de: Frage
             en: Question
@@ -204,9 +204,9 @@ blocks:
             - de: Es fasst zusammen, was für Christen am wichtigsten ist.
               en: It sums up what matters most to Christians.
           - - de: Überrest oder Tradition?
-              en: Unintentional or intentional?
+              en: Remains or tradition?
             - de: "Tradition: ein absichtlich aufgeschriebener Text."
-              en: "Intentional: a text written down on purpose."
+              en: "Tradition: a text written down on purpose."
         header:
           - de: Frage
             en: Question
@@ -253,7 +253,7 @@ blocks:
           de: Ordne jeder Religion ihr heiliges Buch zu.
           en: Match each religion to its holy book.
         explanation:
-          de: Jede Religion hat ihr eigenes heiliges Buch, doch alle drei kennen Abraham und Moses.
+          de: Jede Religion hat ihr eigenes heiliges Buch, doch alle drei kennen Abraham und Mose.
           en: Each religion has its own holy book, but all three know Abraham and Moses.
         pairs:
           - left:
@@ -316,20 +316,6 @@ blocks:
           en: The one God, important figures and holy places are shared. Books, festivals and the belief about Jesus differ.
         options:
           - text:
-              de: Der Glaube an einen einzigen Gott
-              en: Belief in one single God
-            correct: true
-            info:
-              de: Alle drei sind Religionen mit einem einzigen Gott.
-              en: All three are religions with one single God.
-          - text:
-              de: Abraham und Moses sind wichtige Gestalten.
-              en: Abraham and Moses are important figures.
-            correct: true
-            info:
-              de: Beide kommen in den heiligen Büchern aller drei vor.
-              en: Both appear in the holy books of all three.
-          - text:
               de: Jerusalem ist ein heiliger Ort.
               en: Jerusalem is a holy place.
             correct: true
@@ -343,6 +329,20 @@ blocks:
             info:
               de: "Der Ruhetag ist verschieden: Sabbat, Freitagsgebet, Sonntag."
               en: "The day of rest differs: Sabbath, Friday prayer, Sunday."
+          - text:
+              de: Der Glaube an einen einzigen Gott
+              en: Belief in one single God
+            correct: true
+            info:
+              de: Alle drei sind Religionen mit einem einzigen Gott.
+              en: All three are religions with one single God.
+          - text:
+              de: Abraham und Mose sind wichtige Gestalten.
+              en: Abraham and Moses are important figures.
+            correct: true
+            info:
+              de: Beide kommen in den heiligen Büchern aller drei vor.
+              en: Both appear in the holy books of all three.
       - type: true-false
         id: jesus-islam
         text:

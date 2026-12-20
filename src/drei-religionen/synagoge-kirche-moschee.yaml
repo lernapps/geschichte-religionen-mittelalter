@@ -86,13 +86,13 @@ blocks:
 
             **Kirche:** Hier feiern Christen den Gottesdienst, vor allem am Sonntag. Im Mittelpunkt steht der Altar. Dort wird das Abendmahl gefeiert, zur Erinnerung an das letzte Mahl Jesu. Es gibt eine Kanzel für die Predigt und oft Bilder und Kreuze.
 
-            **Moschee:** Hier beten Muslime, besonders beim gemeinsamen Gebet am Freitag. Vor dem Gebet ziehen sie die Schuhe aus und waschen sich. Eine Nische in der Wand, der Mihrab, zeigt die Richtung nach Mekka. Vom Minarett ruft der Muezzin zum Gebet. Bilder von Gott gibt es nicht. Die Wände schmücken Schrift und Muster.
+            **Moschee:** Hier beten Muslime, besonders beim gemeinsamen Gebet am Freitag. Vor dem Gebet ziehen sie die Schuhe aus und waschen sich. Eine Nische in der Wand, der Mihrab, zeigt die Richtung nach Mekka. Vom Minarett ruft der Muezzin zum Gebet. Bilder von Gott gibt es nicht. Das arabische Wort für Gott ist „Allah“. Auch arabisch sprechende Christen und Juden verwenden es. Die Wände schmücken Schrift und Muster.
           en: |
             **Synagogue:** Here Jews gather for prayer and for learning. The Torah ark holds the Torah scrolls, rolls with the text of the five books of Moses. On the Sabbath they are read from. The Sabbath lasts from Friday evening to Saturday evening.
 
             **Church:** Here Christians hold their service, above all on Sunday. The altar is at the centre. Communion is celebrated there, in memory of the last meal of Jesus. There is a pulpit for the sermon and often pictures and crosses.
 
-            **Mosque:** Here Muslims pray, especially at the shared prayer on Friday. Before the prayer they take off their shoes and wash. A niche in the wall, the mihrab, shows the direction of Mecca. From the minaret the muezzin calls to prayer. There are no pictures of God. The walls are decorated with writing and patterns.
+            **Mosque:** Here Muslims pray, especially at the shared prayer on Friday. Before the prayer they take off their shoes and wash. A niche in the wall, the mihrab, shows the direction of Mecca. From the minaret the muezzin calls to prayer. There are no pictures of God. The Arabic word for God is “Allah”. Arabic-speaking Christians and Jews use it, too. The walls are decorated with writing and patterns.
       - type: definition
         term:
           de: Synagoge
@@ -100,6 +100,13 @@ blocks:
         explanation:
           de: Das Haus, in dem Jüdinnen und Juden beten und lernen.
           en: The house where Jews pray and study.
+      - type: definition
+        term:
+          de: Mihrab
+          en: Mihrab
+        explanation:
+          de: Die Nische in der Wand einer Moschee. Sie zeigt die Richtung nach Mekka.
+          en: The niche in the wall of a mosque. It shows the direction of Mecca.
       - type: definition
         term:
           de: Moschee
@@ -237,13 +244,6 @@ blocks:
           en: The mihrab helps everyone to pray in the same direction.
         options:
           - text:
-              de: Nach Mekka
-              en: Towards Mecca
-            correct: true
-            info:
-              de: Muslime beten in Richtung Mekka. Der Mihrab zeigt sie ihnen.
-              en: Muslims pray in the direction of Mecca. The mihrab shows it.
-          - text:
               de: Nach Jerusalem
               en: Towards Jerusalem
             correct: false
@@ -257,6 +257,13 @@ blocks:
             info:
               de: Rom ist die Stadt des Papstes, mit der Moschee hat sie nichts zu tun.
               en: Rome is the city of the pope; it has nothing to do with the mosque.
+          - text:
+              de: Nach Mekka
+              en: Towards Mecca
+            correct: true
+            info:
+              de: Muslime beten in Richtung Mekka. Der Mihrab zeigt sie ihnen.
+              en: Muslims pray in the direction of Mecca. The mihrab shows it.
       - type: true-false
         id: allah-gott
         text:
@@ -294,6 +301,13 @@ blocks:
           en: "Respect means: asking, listening and following the rules of the house."
         options:
           - text:
+              de: Laut reden und durch den Raum rennen
+              en: Talking loudly and running through the room
+            correct: false
+            info:
+              de: Für die Menschen dort ist es ein Ort der Ruhe und des Gebets.
+              en: For the people there it is a place of quiet and prayer.
+          - text:
               de: Vorher fragen, wann Besucher willkommen sind
               en: Asking beforehand when visitors are welcome
             correct: true
@@ -307,10 +321,3 @@ blocks:
             info:
               de: Das gehört in der Moschee zur Achtung vor dem Gebetsraum.
               en: In a mosque this shows respect for the prayer room.
-          - text:
-              de: Laut reden und durch den Raum rennen
-              en: Talking loudly and running through the room
-            correct: false
-            info:
-              de: Für die Menschen dort ist es ein Ort der Ruhe und des Gebets.
-              en: For the people there it is a place of quiet and prayer.

@@ -100,7 +100,7 @@ blocks:
       - type: text
         text:
           de: |
-            **Hilferuf aus Byzanz:** Die Seldschuken, ein türkisches Volk, hatten 1071 das Heer von Byzanz besiegt und Kleinasien erobert. Der Kaiser in Konstantinopel bat 1095 den Papst um Hilfe.
+            **Hilferuf aus Byzanz:** Die **Seldschuken**, ein türkisches Volk, hatten 1071 das Heer von Byzanz besiegt und Kleinasien erobert. Der Kaiser in Konstantinopel bat 1095 den Papst um Hilfe.
 
             **Aufruf des Papstes:** Urban II. rief 1095 in Clermont zum Kreuzzug auf. Er versprach: Wer zieht, dem werden Strafen für Sünden erlassen. Das heißt **Ablass**.
 
@@ -108,13 +108,20 @@ blocks:
 
             **Weitere Gründe:** Ritter suchten Ruhm und Land. Italienische Städte wie Venedig und Genua hofften auf Handel. Auch Arme zogen mit, weil sie auf ein besseres Leben hofften.
           en: |
-            **Call for help from Byzantium:** The Seljuks, a Turkish people, had defeated the army of Byzantium in 1071 and conquered Asia Minor. The emperor in Constantinople asked the pope for help in 1095.
+            **Call for help from Byzantium:** The **Seljuks**, a Turkish people, had defeated the army of Byzantium in 1071 and conquered Asia Minor. The emperor in Constantinople asked the pope for help in 1095.
 
             **Call of the pope:** Urban II called for a Crusade at Clermont in 1095. He promised that those who went would have their punishments for sins remitted. This is called **indulgence**.
 
             **Faith:** Jerusalem is the city where Jesus lived and died. Many wanted to “free” it and to make a pilgrimage there.
 
             **Other reasons:** Knights sought fame and land. Italian cities like Venice and Genoa hoped for trade. Poor people joined too because they hoped for a better life.
+      - type: definition
+        term:
+          de: Seldschuken
+          en: Seljuks
+        explanation:
+          de: Ein türkisches Volk, das im 11. Jahrhundert Teile Vorderasiens beherrschte.
+          en: A Turkish people that ruled parts of Western Asia in the 11th century.
       - type: definition
         term:
           de: Ablass
@@ -171,9 +178,9 @@ blocks:
             - de: Er wollte erzählen, wie der Zug begann, und ihn als gottgewollt zeigen.
               en: He wanted to tell how the expedition began and to show it as willed by God.
           - - de: Überrest oder Tradition?
-              en: Unintentional or intentional?
+              en: Remains or tradition?
             - de: "Tradition: eine absichtlich verfasste Chronik."
-              en: "Intentional: a chronicle written on purpose."
+              en: "Tradition: a chronicle written on purpose."
         header:
           - de: Frage
             en: Question
@@ -305,13 +312,6 @@ blocks:
           en: "Several causes worked together: call for help, faith, indulgence and hope for land and trade."
         options:
           - text:
-              de: Der Kaiser von Byzanz bat den Westen um Hilfe.
-              en: The emperor of Byzantium asked the West for help.
-            correct: true
-            info:
-              de: Die Seldschuken hatten Byzanz große Gebiete abgenommen.
-              en: The Seljuks had taken large areas from Byzantium.
-          - text:
               de: Der Papst versprach den Ablass für Sünden.
               en: The pope promised indulgence for sins.
             correct: true
@@ -332,6 +332,13 @@ blocks:
             info:
               de: Das stimmt nicht. Der Kreuzzug war kein Gegenschlag auf einen Überfall auf Frankreich.
               en: That is not true. The Crusade was not a reply to an attack on France.
+          - text:
+              de: Der Kaiser von Byzanz bat den Westen um Hilfe.
+              en: The emperor of Byzantium asked the West for help.
+            correct: true
+            info:
+              de: Die Seldschuken hatten Byzanz große Gebiete abgenommen.
+              en: The Seljuks had taken large areas from Byzantium.
       - type: number
         id: clermont-jerusalem
         text:

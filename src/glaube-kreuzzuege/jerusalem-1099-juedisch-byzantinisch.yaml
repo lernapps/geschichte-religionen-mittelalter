@@ -95,9 +95,9 @@ blocks:
             - de: Sie wollten Geld sammeln und Gefangene retten.
               en: They wanted to raise money and save prisoners.
           - - de: Überrest oder Tradition?
-              en: Unintentional or intentional?
+              en: Remains or tradition?
             - de: "Überrest: Briefe, nicht für die Nachwelt geschrieben, sondern für den Alltag."
-              en: "Unintentional: letters, not written for later times but for daily life."
+              en: "Remains: letters, not written for later times but for daily life."
         header:
           - de: Frage
             en: Question
@@ -162,9 +162,9 @@ blocks:
             - de: Sie wollte ihren Vater loben und erklären, warum die Heere aus dem Westen Probleme machten.
               en: She wanted to praise her father and explain why the armies from the West caused problems.
           - - de: Überrest oder Tradition?
-              en: Unintentional or intentional?
+              en: Remains or tradition?
             - de: "Tradition: ein Werk, das absichtlich geschrieben wurde."
-              en: "Intentional: a work that was written on purpose."
+              en: "Tradition: a work that was written on purpose."
         header:
           - de: Frage
             en: Question

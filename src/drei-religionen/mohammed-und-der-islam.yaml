@@ -143,7 +143,7 @@ blocks:
           de: |
             Muslime glauben: Um 610 empfing Mohammed die ersten Worte Gottes. Sie wurden in einem Buch gesammelt, dem **Koran**. Für Muslime ist der Koran das Wort Gottes. Das Wort „Islam“ bedeutet „Hingabe“ an Gott. Wer sich Gott hingibt, ist ein **Muslim**.
 
-            Hier siehst du eine Quelle: einen kurzen Text aus dem Koran, in eigener Übersetzung.
+            Hier siehst du eine Quelle: einen kurzen Text aus dem Koran, in eigener Übersetzung. Eine **Sure** ist ein Abschnitt des Korans.
           en: |
             Muslims believe: around 610 Mohammed received the first words of God. They were collected in a book, the **Koran**. For Muslims the Koran is the word of God. The word “Islam” means “surrender” to God. Someone who surrenders to God is a **Muslim**.
 
@@ -195,7 +195,7 @@ blocks:
             - de: "Sie sagt kurz, was Muslime über Gott glauben: Er ist einer."
               en: "It says in a few words what Muslims believe about God: He is one."
           - - de: Überrest oder Tradition?
-              en: Unintentional or intentional?
+              en: Remains or tradition?
             - de: "Tradition: ein überlieferter Text. Die ältesten erhaltenen Handschriften stammen aus dem 7. und 8. Jahrhundert."
               en: "Tradition: a handed-down text. The oldest surviving manuscripts date from the 7th and 8th centuries."
         header:
@@ -210,6 +210,34 @@ blocks:
         explanation:
           de: Das heilige Buch des Islam. Für Muslime ist es das Wort Gottes.
           en: The holy book of Islam. For Muslims it is the word of God.
+      - type: definition
+        term:
+          de: Sure
+          en: Sura
+        explanation:
+          de: Ein Abschnitt des Korans.
+          en: A section of the Koran.
+      - type: definition
+        term:
+          de: Ramadan
+          en: Ramadan
+        explanation:
+          de: Der Fastenmonat der Muslime.
+          en: The month of fasting of the Muslims.
+      - type: note
+        title:
+          de: Überrest oder Tradition?
+          en: Remains or tradition?
+        blocks:
+          - type: text
+            text:
+              de:
+                Ein **Überrest** ist etwas, das nicht für spätere Leser gemacht wurde, zum Beispiel ein Brief aus dem Alltag.
+                **Tradition** ist etwas, das man absichtlich weitergegeben hat, zum Beispiel eine Chronik. Bei jeder Quelle fragst
+                du das auch.
+              en:
+                A **remain** is something that was not made for later readers, for example a letter from daily life. **Tradition**
+                is something that was passed on on purpose, for example a chronicle. For every source you ask this question as well.
       - type: definition
         term:
           de: Muslim
@@ -286,6 +314,13 @@ blocks:
           en: For Muslims the Koran is the word of God. That is why it is recited in prayer and treated with respect.
         options:
           - text:
+              de: Ein Gesetzbuch des Kalifen
+              en: A law book of the caliph
+            correct: false
+            info:
+              de: Der Koran ist mehr als ein Gesetzbuch. Er ist vor allem das Buch des Glaubens.
+              en: The Koran is more than a law book. Above all it is the book of faith.
+          - text:
               de: Das heilige Buch, in dem Gottes Wort steht
               en: The holy book that holds the word of God
             correct: true
@@ -299,13 +334,6 @@ blocks:
             info:
               de: Der Koran ist kein Reisebericht. Er sammelt Worte, die Muslime als Gottes Worte ansehen.
               en: The Koran is not a travel report. It collects words that Muslims regard as the words of God.
-          - text:
-              de: Ein Gesetzbuch des Kalifen
-              en: A law book of the caliph
-            correct: false
-            info:
-              de: Der Koran ist mehr als ein Gesetzbuch. Er ist vor allem das Buch des Glaubens.
-              en: The Koran is more than a law book. Above all it is the book of faith.
       - type: matching
         id: saeulen
         text:
