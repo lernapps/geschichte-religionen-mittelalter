@@ -119,9 +119,8 @@ Trotz der gemeinsamen Wurzeln glauben die drei Religionen Verschiedenes über Je
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Mohammed – Mohammed ist ein Prophet nur im Islam.
-  - ✗ Jesus – Für Juden ist Jesus kein Vorbild des Glaubens.
-  - ✗ Paulus – Paulus gehört nur zum Christentum.
   - ✓ Abraham – Von Abraham erzählen alle drei Religionen.
+  - ✗ Jesus – Für Juden ist Jesus kein Vorbild des Glaubens.
 - Lösung: Abraham
 - Erklärung: Weil alle drei von Abraham erzählen, spricht man manchmal von den „abrahamitischen“ Religionen.
 - Link: [../?via=tutor#abraham-gestalt](../?via=tutor#abraham-gestalt)

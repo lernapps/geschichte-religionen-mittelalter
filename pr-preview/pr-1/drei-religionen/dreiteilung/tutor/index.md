@@ -53,7 +53,7 @@ Interaktiv: Karte der Mittelmeerwelt um 600 und um 750. Um 750 gibt es drei Teil
 
 ### Die drei Teile
 
-**Das lateinische Europa:** Nach 476 herrschten im Westen germanische Könige, später vor allem die Franken. So nennt man die Gebiete, in denen die Kirche Latein sprach. Weil es dort kein gemeinsames Reich mehr gab, verband vor allem die Kirche in Rom die Menschen, mit dem Papst an der Spitze.
+**Das lateinische Europa:** So nennt man die Gebiete, in denen die Kirche Latein sprach. Nach 476 herrschten dort germanische Könige, später vor allem die Franken. Weil es dort kein gemeinsames Reich mehr gab, verband vor allem die Kirche in Rom die Menschen, mit dem Papst an der Spitze.
 
 **Byzanz:** So nennt man das Oströmische Reich mit der Hauptstadt Konstantinopel, das nach 476 weiterbestand. Hier regierte ein Kaiser, und man sprach Griechisch. Die Kirche dort nennt man später orthodox.
 

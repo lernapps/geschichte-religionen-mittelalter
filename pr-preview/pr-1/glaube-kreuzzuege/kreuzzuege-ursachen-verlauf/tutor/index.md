@@ -45,7 +45,7 @@ Warum Christen aus dem Westen zu Kreuzzügen aufbrachen und wie der erste Kreuzz
 
 ### Erst die Wege auf der Karte
 
-Ein **Kreuzzug** war ein Kriegszug, zu dem die Kirche aufrief. Das Ziel war meist Jerusalem. Die Kämpfer nähten sich ein Kreuz auf die Kleidung, deshalb der Name. Auf dieser Seite erfährst du, warum Menschen aufbrachen und wie der erste Kreuzzug verlief. Die Karte beantwortet die Frage: Auf welchen Wegen zogen der erste und der vierte Kreuzzug nach Osten?
+Ein **Kreuzzug** war ein Kriegszug, zu dem die Kirche aufrief. Das Ziel war meist Jerusalem. Die Kämpfer nähten sich ein Kreuz auf die Kleidung, deshalb der Name. Auf dieser Seite erfährst du, warum Menschen aufbrachen und wie der erste Kreuzzug verlief. Die Karte darunter beantwortet die Frage: Auf welchen Wegen zogen der erste und der vierte Kreuzzug nach Osten? Diese Karte ist ein festes Bild ohne Knöpfe. Du siehst zwei Linien, eine durchgezogene und eine gestrichelte. Die Buchstaben A bis E markieren Orte, die Liste darunter erklärt sie. Der vierte Kreuzzug kam rund hundert Jahre nach dem ersten: Venedig stellte die Schiffe, und 1204 plünderten die Kreuzfahrer Konstantinopel.
 
 Bild: Karte des östlichen Mittelmeers mit Europa und Kleinasien. Eine durchgezogene Linie führt von Clermont (A) in Frankreich über Konstantinopel (B) und Antiochia (C) nach Jerusalem (D). Eine gestrichelte Linie führt von Venedig (E) über das Meer nach Konstantinopel. Bildunterschrift: Wege des ersten Kreuzzugs (durchgezogen) und des vierten Kreuzzugs (gestrichelt). Stark vereinfacht: Die Heere zogen auf mehreren Wegen. Eigene Zeichnung nach Fachliteratur. Beschriftungen: A Clermont: Aufruf des Papstes 1095, B Konstantinopel, die Hauptstadt von Byzanz, C Antiochia, 1098 erobert, D Jerusalem, 1099 erobert, E Venedig, Ausgangspunkt des vierten Kreuzzugs
 
@@ -80,7 +80,7 @@ Quellenkärtchen zur Rede von Clermont: Wer schrieb sie auf, wann und warum?:
 
 ### Der erste Kreuzzug
 
-Die Heere brachen 1096 auf. Sie zogen über Land nach Konstantinopel und dann durch Kleinasien. Dort eroberten sie Nikaia und 1098 Antiochia. Am 15. Juli 1099 nahmen sie Jerusalem ein. In den eroberten Gebieten gründeten sie **Kreuzfahrerstaaten**, weil sie das Land behalten wollten.
+Die Heere brachen 1096 auf. Sie zogen über Land nach Konstantinopel und dann durch Kleinasien. Dort eroberten sie Nikaia und 1098 Antiochia. Am 15. Juli 1099 nahmen sie Jerusalem ein. Dabei töteten sie viele Muslime und Juden. In den eroberten Gebieten gründeten sie **Kreuzfahrerstaaten**, weil sie das Land behalten wollten.
 
 Die Kreuzfahrer hatten auch deshalb Erfolg, weil die Muslime zerstritten waren. Die Seldschuken und die Fatimiden, die Herrscher in Ägypten, waren beide Muslime, kämpften aber gegeneinander. Deshalb verteidigten sie sich nicht gemeinsam.
 
@@ -128,7 +128,7 @@ Die Kreuzfahrer hatten auch deshalb Erfolg, weil die Muslime zerstritten waren. 
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Der Papst versprach den Ablass für Sünden. – Das machte den Zug für viele Gläubige wichtig.
   - ✓ Jerusalem war für Christen ein heiliger Ort. – Viele wollten dorthin pilgern oder die Stadt gewinnen.
-  - ✗ Die Muslime hatten zuerst Frankreich überfallen. – Das stimmt nicht. Der Kreuzzug war kein Gegenschlag auf einen Überfall auf Frankreich.
+  - ✗ Jerusalem gehörte zu Byzanz und sollte verteidigt werden. – Jerusalem gehörte seit dem 7. Jahrhundert zur islamischen Welt.
   - ✓ Der Kaiser von Byzanz bat den Westen um Hilfe. – Die Seldschuken hatten Byzanz große Gebiete abgenommen.
 - Lösung: Der Papst versprach den Ablass für Sünden.; Jerusalem war für Christen ein heiliger Ort.; Der Kaiser von Byzanz bat den Westen um Hilfe.
 - Erklärung: Mehrere Ursachen wirkten zusammen: Hilferuf, Glaube, Ablass und Hoffnung auf Land und Handel.
@@ -139,9 +139,9 @@ Die Kreuzfahrer hatten auch deshalb Erfolg, weil die Muslime zerstritten waren. 
 - Aufgabe: Was versprach der Papst denen, die an einem Kreuzzug teilnahmen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Den Erlass von Strafen für Sünden, den Ablass. – Das machte den Zug für viele Gläubige wichtig.
   - ✗ Ein Stück Land in Jerusalem für jeden Teilnehmer. – Land wurde nicht an alle verteilt.
-  - ✗ Ein Amt am Hof des Kaisers von Byzanz. – Der Kaiser misstraute den Heeren.
+  - ✗ Ein Amt am Hof des Kaisers von Byzanz. – Von einem Amt war nicht die Rede.
+  - ✓ Den Erlass von Strafen für Sünden, den Ablass. – Das machte den Zug für viele Gläubige wichtig.
   - ✗ Eine Rente für die Familie zu Hause. – Eine Rente gab es nicht.
 - Lösung: Den Erlass von Strafen für Sünden, den Ablass.
 - Erklärung: Der Papst versprach den Ablass. Das Versprechen betraf also den Glauben, nicht Geld oder Land.

@@ -125,7 +125,7 @@ Eine Antwort könnte lauten: **Nein. Sie kämpften oft gegeneinander, aber sie h
 - Aufgabe: Warum sehen manche Historikerinnen und Historiker 1453 als Wendepunkt? Wähle alle richtigen aus.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Oströmische Reich, das aus dem Römischen Reich kam, endete. – Seit der Teilung 395 hatte es mehr als tausend Jahre bestanden.
+  - ✓ Das Oströmische Reich, das aus dem Römischen Reich kam, endete. – Es hatte seit der Antike bestanden, also mehr als tausend Jahre.
   - ✓ Konstantinopel wurde Hauptstadt der Osmanen. – Die Osmanen wurden eine Großmacht am Mittelmeer.
   - ✓ Manche sagen, Europäer suchten danach neue Seewege. – Das ist umstritten, aber ein häufiges Argument.
   - ✗ Die Osmanen beendeten danach den Handel zwischen Europa und Asien. – Der Handel mit Venedig und Genua ging weiter.

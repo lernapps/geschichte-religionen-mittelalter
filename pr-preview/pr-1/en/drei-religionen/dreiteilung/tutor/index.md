@@ -53,7 +53,7 @@ Interactive: Map of the Mediterranean world about 600 and about 750. About 750 t
 
 ### The three parts
 
-**Latin Europe:** After 476 Germanic kings ruled in the West, later mostly the Franks. This is the name for the areas where the church spoke Latin. Because there was no longer a common empire there, it was mainly the church in Rome, with the pope at its head, that joined people together.
+**Latin Europe:** This is the name for the areas where the church spoke Latin. After 476 Germanic kings ruled there, later mostly the Franks. Because there was no longer a common empire there, it was mainly the church in Rome, with the pope at its head, that joined people together.
 
 **Byzantium:** This is the name for the Eastern Roman Empire with its capital Constantinople, which stayed on after 476. An emperor ruled here, and people spoke Greek. The church there is later called Orthodox.
 

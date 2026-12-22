@@ -45,7 +45,7 @@ Why Christians from the West set out on Crusades and how the First Crusade went.
 
 ### The routes on the map first
 
-A **Crusade** was a military expedition called for by the church. The goal was mostly Jerusalem. The fighters sewed a cross onto their clothes, hence the name. On this page you find out why people set out and how the First Crusade went. The map answers the question: which routes did the First and the Fourth Crusade take to the East?
+A **Crusade** was a military expedition called for by the church. The goal was mostly Jerusalem. The fighters sewed a cross onto their clothes, hence the name. On this page you find out why people set out and how the First Crusade went. The map answers the question: which routes did the First and the Fourth Crusade take to the East? This map is a fixed picture without buttons. You see two lines, a solid one and a dashed one. The letters A to E mark places, and the list below explains them. The Fourth Crusade came about a hundred years after the first: Venice provided the ships, and in 1204 the Crusaders sacked Constantinople.
 
 Picture: Map of the eastern Mediterranean with Europe and Asia Minor. A solid line leads from Clermont (A) in France via Constantinople (B) and Antioch (C) to Jerusalem (D). A dashed line leads from Venice (E) across the sea to Constantinople. Caption: Routes of the First Crusade (solid) and the Fourth Crusade (dashed). Much simplified: the armies took several routes. Own drawing after the specialist literature. Labels: A Clermont: call of the pope in 1095, B Constantinople, the capital of Byzantium, C Antioch, captured in 1098, D Jerusalem, captured in 1099, E Venice, starting point of the Fourth Crusade
 
@@ -80,7 +80,7 @@ Source card for the speech at Clermont: who wrote it down, when and why?:
 
 ### The First Crusade
 
-The armies set out in 1096. They went overland to Constantinople and then through Asia Minor. There they captured Nicaea and, in 1098, Antioch. On 15 July 1099 they took Jerusalem. In the conquered areas they founded **Crusader states** because they wanted to keep the land.
+The armies set out in 1096. They went overland to Constantinople and then through Asia Minor. There they captured Nicaea and, in 1098, Antioch. On 15 July 1099 they took Jerusalem. In doing so they killed many Muslims and Jews. In the conquered areas they founded **Crusader states** because they wanted to keep the land.
 
 The Crusaders also succeeded because the Muslims were divided. The Seljuks and the Fatimids, the rulers of Egypt, were both Muslims but fought against each other. So they did not defend themselves together.
 
@@ -128,7 +128,7 @@ The Crusaders also succeeded because the Muslims were divided. The Seljuks and t
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The pope promised indulgence for sins. – This made the expedition important for many believers.
   - ✓ Jerusalem was a holy place for Christians. – Many wanted to make a pilgrimage there or win the city.
-  - ✗ The Muslims had first attacked France. – That is not true. The Crusade was not a reply to an attack on France.
+  - ✗ Jerusalem belonged to Byzantium and was to be defended. – Jerusalem had belonged to the Islamic world since the 7th century.
   - ✓ The emperor of Byzantium asked the West for help. – The Seljuks had taken large areas from Byzantium.
 - Solution: The pope promised indulgence for sins.; Jerusalem was a holy place for Christians.; The emperor of Byzantium asked the West for help.
 - Explanation: Several causes worked together: call for help, faith, indulgence and hope for land and trade.
@@ -139,9 +139,9 @@ The Crusaders also succeeded because the Muslims were divided. The Seljuks and t
 - Task: What did the pope promise those who took part in a Crusade?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The remission of punishments for sins, indulgence. – This made the expedition important for many believers.
   - ✗ A piece of land in Jerusalem for every participant. – Land was not given to everyone.
-  - ✗ An office at the court of the emperor of Byzantium. – The emperor distrusted the armies.
+  - ✗ An office at the court of the emperor of Byzantium. – There was no talk of an office.
+  - ✓ The remission of punishments for sins, indulgence. – This made the expedition important for many believers.
   - ✗ A pension for the family at home. – There was no pension.
 - Solution: The remission of punishments for sins, indulgence.
 - Explanation: The pope promised indulgence. So the promise concerned faith, not money or land.

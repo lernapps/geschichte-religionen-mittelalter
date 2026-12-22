@@ -53,7 +53,7 @@ Stations of the Crusades:
 - 1144 | Edessa falls to the Muslims. The Second Crusade (until 1149) fails.
 - 1187 | The Muslim ruler Saladin wins Jerusalem back.
 - 1189 | The Third Crusade (until 1192) does not win Jerusalem back, but pilgrims get access.
-- 1204 | On the Fourth Crusade Crusaders sack the Christian city of Constantinople. Until 1261 emperors from the West rule there. This is called the Latin Empire.
+- 1204 | On the Fourth Crusade Crusaders sack the Christian city of Constantinople. Until 1261 emperors from the West rule there.
 - 1229 | Emperor Frederick II gets Jerusalem by treaty, without a battle.
 - 1291 | The Muslims capture Acre, the last large city of the Crusaders.
 
@@ -63,7 +63,7 @@ Stations of the Crusades:
 
 **1204, Crusaders against Christians:** The Fourth Crusade was meant to go to Egypt. Venice provided the ships and wanted to be paid for them. But the Crusaders did not have enough money. So they helped Venice to capture the Christian city of Zara on the Adriatic. Then they attacked Constantinople and plundered the rich city, the largest Christian city of the East. This weakened Byzantium badly.
 
-**1229, a treaty:** Frederick II, an emperor in the West, negotiated with al-Kamil, the sultan of Egypt. Frederick had only a small army but wanted to succeed. Al-Kamil was fighting with relatives for power and did not want a second war. So Jerusalem came to the Christians without fighting. The Temple Mount with the Dome of the Rock and the al-Aqsa mosque stayed in Muslim hands. Even so, many on both sides were unhappy.
+**1229, a treaty:** Frederick II, an emperor in the West, negotiated with al-Kamil, the sultan, that is, the ruler, of Egypt. Frederick had only a small army but wanted to succeed. Al-Kamil was fighting with relatives for power and did not want a second war. So Jerusalem came to the Christians without fighting. The Temple Mount with the Dome of the Rock and the al-Aqsa mosque stayed in Muslim hands. Even so, many on both sides were unhappy.
 
 **Remember: Remember**
 
@@ -98,7 +98,7 @@ The consequences affected the groups very differently.
 - Task: Put the stations of the Crusades in the right order, the earliest first.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Crusaders capture Jerusalem, 2. Saladin wins Jerusalem back, 3. Crusaders sack Constantinople, 4. Frederick II gets Jerusalem by treaty, 5. Acre falls
-- Explanation: In 1099 the Crusaders captured Jerusalem and in 1187 they lost it to Saladin. In 1204 they sacked Constantinople. Jerusalem came back by treaty in 1229 and was lost again in 1244. In 1291 the rule of the Crusaders ended.
+- Explanation: In 1099 the Crusaders captured Jerusalem and in 1187 they lost it to Saladin. In 1204 they sacked Constantinople. In 1229 Jerusalem came back by treaty. In 1291 the rule of the Crusaders ended.
 - Link: [../?via=tutor#kreuzzug-stationen](../?via=tutor#kreuzzug-stationen)
 
 ### Exercise saladin-vergleich
@@ -119,7 +119,7 @@ The consequences affected the groups very differently.
 - Task: Match each event to its year.
 - Answer format: match each item on the left with one on the right
 - Solution: Saladin wins Jerusalem back – 1187; Crusaders sack Constantinople – 1204; Treaty between Frederick II and al-Kamil – 1229; Acre falls – 1291
-- Explanation: Jerusalem was lost in 1187, came back by treaty in 1229 and was lost again in 1244. In 1291 the Crusaders lost their last large city.
+- Explanation: Jerusalem was lost in 1187 and came back by treaty in 1229. In 1291 the Crusaders lost their last large city.
 - Link: [../?via=tutor#jahr-ereignis](../?via=tutor#jahr-ereignis)
 
 ### Exercise folgen-kreuzzuege
@@ -129,7 +129,7 @@ The consequences affected the groups very differently.
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Byzantium became weaker after 1204. – The sack of Constantinople hit the empire hard.
   - ✓ Mistrust between groups lasted a long time. – The violence against Jews in 1096 was remembered for a long time, too.
-  - ✗ The church then lost its influence over rulers. – The church remained very powerful.
+  - ✗ There were still Crusader states in the East after 1291. – After 1291 there were no Crusader states any more.
   - ✓ Venice and Genoa gained wealth through trade. – They supplied ships and traded in goods from the East.
 - Solution: Byzantium became weaker after 1204.; Mistrust between groups lasted a long time.; Venice and Genoa gained wealth through trade.
 - Explanation: The consequences differed between the groups: gain for merchants, damage for Byzantium, suffering for Jews.

@@ -49,13 +49,13 @@ What role Christian faith and the church played in the everyday life of people i
 
 The answer needs several steps. First you have to understand the Christians in Latin Europe. This is the name for the countries in western and central Europe where the church used Latin. That is why this page is about the role that faith and church played in their lives.
 
-The timeline answers the question: when does this chapter take place? You know the time before from chapter 1.
+The timeline answers the question: when does this chapter take place? You know the time before from chapter 1. The list also names what is still to come in this chapter, for example the Crusades: military expeditions called for by the church.
 
 Interactive: Timeline with the epochs. The span from 1000 to 1453 is highlighted. Marked: 1095 call for the First Crusade, 1099 capture of Jerusalem, 1204 sack of Constantinople, 1291 fall of Acre, 1453 conquest of Constantinople by the Ottomans. Marked before: Rome until 476, Three religions around the Mediterranean about 750.
 
 ### The church in everyday life
 
-Almost everyone in Latin Europe belonged to the church. That is why there was a church in many villages, often in the middle. There children were baptised, couples married and the dead buried. On Sunday people went to Mass. Mass was in Latin, but the priest mostly preached in the people's own language.
+Almost everyone in Latin Europe belonged to the church. That is why there was a church in many villages, often in the middle. There children were baptised, couples married and the dead buried. On Sunday people went to Mass, the church service. Mass was in Latin, but the priest mostly preached in the people's own language.
 
 Faith mattered to people because they were sure that God steers their lives. They hoped for heaven and feared hell. So they asked the saints for help and honoured relics, that is, remains of saints. Many went on a **pilgrimage**, for example to Rome, to Santiago de Compostela or to Jerusalem. They hoped to be closer to God there and to find forgiveness.
 
@@ -111,7 +111,7 @@ Source card for the Creed: where does the text come from and what was it for?:
 - Task: What role did the church play in everyday life? Choose all that are right.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ It taught all the children in the village to read and write. – Only few could read and write, mostly clergy.
+  - ✗ It celebrated the whole of Mass in the people's own language. – Mass was in Latin. Only the sermon was mostly in the people's own language.
   - ✓ It celebrated baptism, weddings and burials. – This was part of the everyday life of almost everyone.
   - ✓ It collected the tithe from the harvest. – This was a payment that peasants had to make.
   - ✓ It helped the poor and the sick in monasteries and hospitals. – There people found care and food.
@@ -136,7 +136,7 @@ Source card for the Creed: where does the text come from and what was it for?:
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ In the West the pope led the church, in the East the caliph also led the Christians. – The caliphs did not lead a Christian church.
-  - ✗ In the West people celebrated Christmas, in the East they celebrated only Easter instead. – Both churches know Christmas and Easter.
+  - ✗ In the West a patriarch stood at the head of the church, in the East the pope. – It was the other way round: the pope in the West, the patriarch in the East.
   - ✓ In the West the pope led the church, in the East people did not accept him as its head. – The Orthodox church had its own leadership.
   - ✗ In the West people prayed in Greek in church, in the East they prayed in Latin. – It was the other way round: Latin in the West, Greek in the East.
 - Solution: In the West the pope led the church, in the East people did not accept him as its head.

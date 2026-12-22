@@ -49,9 +49,9 @@ How Mohammed founded Islam in Arabia: revelation, the move to Medina, the Koran 
 
 On this page you begin with Islam, the youngest of the three religions. Afterwards you can describe how it began.
 
-When did this happen? The timeline answers this.
+When did this happen? The **timeline** answers this. At the top you see four large periods side by side. The dark bar below shows the time this chapter is about. The “close-up” enlarges this time. You find each number in a circle again in the list below. There is nothing to click: the timeline only shows.
 
-Interactive: Timeline with the epochs prehistory, ancient times, Middle Ages and modern times. The span from 570 to 750 is highlighted. Marked: 622 move to Medina, 632 death of Mohammed, 711 Arab armies in Spain, 732 Battle of Poitiers. Marked before: Rome until 476, Migration Period from 375.
+Interactive: Timeline with the epochs prehistory, ancient times, Middle Ages and modern times. The span from 570 to 750 is highlighted. Marked: 622 move to Medina, 632 death of Mohammed, 711 Arab armies in Spain, 732 Battle of Poitiers. Marked before: Migration Period from 375, Rome until 476.
 
 ### Arabia about 570
 
@@ -61,7 +61,7 @@ Interactive: Timeline with the epochs prehistory, ancient times, Middle Ages and
 
 ### The Koran
 
-**The revelation:** Muslims believe that from about 610 Mohammed received words of God. They were collected in the **Koran**. For Muslims it is the word of God.
+**The revelation:** Muslims believe that from about 610 Mohammed received words of God. They were collected in the **Koran**. For Muslims it is the word of God. For them Mohammed is a human being and a prophet: he passed on the words of God. He is not the son of God.
 
 **The name:** The word “Islam” means “surrender” to God. Someone who surrenders to God is a **Muslim**.
 
@@ -100,7 +100,7 @@ Source card for sura 112:
 
 **The Hijra:** Because they were not safe in Mecca, they moved to Medina in 622. This move is called the **Hijra**. In Medina the Muslims could for the first time build a community of their own with its own rules, and so they count their years from 622. In 630 Mohammed came back to Mecca as a leader. In 632 he died in Medina.
 
-**The five pillars:** To this day five duties shape the life of Muslims, the **five pillars**: the declaration of faith, prayer five times a day, giving alms to the poor, fasting in the month of Ramadan and the pilgrimage to Mecca.
+**The five pillars:** To this day five duties shape the life of Muslims, the **five pillars**: the declaration of faith (there is only one God, and Mohammed is his messenger), prayer five times a day, giving alms to the poor, fasting in the month of Ramadan and the pilgrimage to Mecca.
 
 - **Hijra**: The move of Mohammed and his followers from Mecca to Medina in 622. The Islamic calendar begins with it.
 
@@ -141,7 +141,7 @@ Source card for sura 112:
   - ✗ The words of Mohammed, with which he explained life to his followers – For Muslims the words in the Koran come from God, not from Mohammed.
   - ✗ An account by his followers of Mohammed’s life in Mecca and Medina – The Koran is not a biography.
   - ✓ The word of God that Mohammed received and that was then collected – Because for them it is God’s word, Muslims treat the Koran with great respect.
-  - ✗ A collection of laws that the caliphs wrote for their empire – The Koran is not regarded as the work of a caliph.
+  - ✗ A collection of laws that rulers wrote for their empire – The Koran is not regarded as the work of a ruler.
 - Solution: The word of God that Mohammed received and that was then collected
 - Explanation: For Muslims the Koran is the word of God, not the work of a human being.
 - Link: [../?via=tutor#koran-was](../?via=tutor#koran-was)

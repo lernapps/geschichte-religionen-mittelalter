@@ -66,7 +66,7 @@ Wörter aus dem Arabischen:
 
 **Sizilien:** Auf der Insel herrschten erst Araber, später Normannen, Eroberer aus dem Norden Frankreichs. Deshalb lebten dort Menschen mit verschiedenen Sprachen und Religionen. König Roger II. wollte ihr Wissen nutzen. An seinem Hof in Palermo arbeiteten Christen, Muslime und Juden zusammen. Der arabische Gelehrte al-Idrisi zeichnete für ihn eine Weltkarte.
 
-**Zahlen:** Die Ziffern, mit denen wir rechnen, kamen aus Indien über die arabische Welt nach Europa. Der Italiener Fibonacci lernte sie bei Kaufleuten in Nordafrika kennen. Weil man mit ihnen leichter rechnet, stellte er sie 1202 in einem Buch vor.
+**Zahlen:** Die Ziffern, mit denen wir rechnen, kamen aus Indien über die arabische Welt nach Europa. Der Italiener Fibonacci lernte sie bei Kaufleuten in Nordafrika kennen. Neu war vor allem ein Zeichen für die Null. Die römischen Zahlen, die man vorher benutzte, hatten keine. Weil man mit den neuen Ziffern leichter rechnet, stellte er sie 1202 in einem Buch vor.
 
 ### Übung
 

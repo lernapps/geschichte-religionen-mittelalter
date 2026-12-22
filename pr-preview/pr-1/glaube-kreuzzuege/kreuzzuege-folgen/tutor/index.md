@@ -53,7 +53,7 @@ Stationen der Kreuzzüge:
 - 1144 | Edessa fällt an die Muslime. Der zweite Kreuzzug (bis 1149) scheitert.
 - 1187 | Der muslimische Herrscher Saladin gewinnt Jerusalem zurück.
 - 1189 | Der dritte Kreuzzug (bis 1192) erobert Jerusalem nicht zurück, Pilger bekommen aber Zugang.
-- 1204 | Beim vierten Kreuzzug plündern Kreuzfahrer das christliche Konstantinopel. Bis 1261 herrschen dort Kaiser aus dem Westen. Man nennt das Lateinisches Kaiserreich.
+- 1204 | Beim vierten Kreuzzug plündern Kreuzfahrer das christliche Konstantinopel. Bis 1261 herrschen dort Kaiser aus dem Westen.
 - 1229 | Kaiser Friedrich II. erhält Jerusalem durch einen Vertrag, ohne Schlacht.
 - 1291 | Die Muslime erobern Akkon, die letzte große Stadt der Kreuzfahrer.
 
@@ -63,7 +63,7 @@ Stationen der Kreuzzüge:
 
 **1204, Kreuzfahrer gegen Christen:** Der vierte Kreuzzug sollte nach Ägypten gehen. Venedig stellte die Schiffe und wollte dafür bezahlt werden. Die Kreuzfahrer hatten aber nicht genug Geld. Deshalb halfen sie Venedig, die christliche Stadt Zara an der Adria zu erobern. Danach griffen sie Konstantinopel an und plünderten die reiche Stadt, die größte christliche Stadt des Ostens. Das schwächte Byzanz sehr.
 
-**1229, ein Vertrag:** Friedrich II., ein Kaiser im Westen, verhandelte mit al-Kamil, dem Sultan von Ägypten. Friedrich hatte nur ein kleines Heer, wollte aber Erfolg haben. Al-Kamil stritt mit Verwandten um die Macht und wollte keinen zweiten Krieg. So kam Jerusalem ohne Kampf an die Christen. Der Tempelberg mit dem Felsendom und der al-Aqsa-Moschee blieb in muslimischer Hand. Trotzdem waren viele auf beiden Seiten unzufrieden.
+**1229, ein Vertrag:** Friedrich II., ein Kaiser im Westen, verhandelte mit al-Kamil, dem Sultan, also dem Herrscher, von Ägypten. Friedrich hatte nur ein kleines Heer, wollte aber Erfolg haben. Al-Kamil stritt mit Verwandten um die Macht und wollte keinen zweiten Krieg. So kam Jerusalem ohne Kampf an die Christen. Der Tempelberg mit dem Felsendom und der al-Aqsa-Moschee blieb in muslimischer Hand. Trotzdem waren viele auf beiden Seiten unzufrieden.
 
 **Merke: Merke**
 
@@ -98,7 +98,7 @@ Die Folgen trafen die Gruppen sehr verschieden.
 - Aufgabe: Bringe die Stationen der Kreuzzüge in die richtige Reihenfolge, die früheste zuerst.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Kreuzfahrer erobern Jerusalem, 2. Saladin gewinnt Jerusalem zurück, 3. Kreuzfahrer plündern Konstantinopel, 4. Friedrich II. erhält Jerusalem durch einen Vertrag, 5. Akkon fällt
-- Erklärung: 1099 eroberten die Kreuzfahrer Jerusalem und 1187 verloren sie es an Saladin. 1204 plünderten sie Konstantinopel. Jerusalem kam 1229 durch einen Vertrag zurück und ging 1244 wieder verloren. 1291 endete die Herrschaft der Kreuzfahrer.
+- Erklärung: 1099 eroberten die Kreuzfahrer Jerusalem und 1187 verloren sie es an Saladin. 1204 plünderten sie Konstantinopel. 1229 kam Jerusalem durch einen Vertrag zurück. 1291 endete die Herrschaft der Kreuzfahrer.
 - Link: [../?via=tutor#kreuzzug-stationen](../?via=tutor#kreuzzug-stationen)
 
 ### Aufgabe saladin-vergleich
@@ -119,7 +119,7 @@ Die Folgen trafen die Gruppen sehr verschieden.
 - Aufgabe: Ordne jedem Ereignis sein Jahr zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Saladin gewinnt Jerusalem zurück – 1187; Kreuzfahrer plündern Konstantinopel – 1204; Vertrag zwischen Friedrich II. und al-Kamil – 1229; Akkon fällt – 1291
-- Erklärung: Jerusalem ging 1187 verloren, kam 1229 durch einen Vertrag zurück und ging 1244 wieder verloren. 1291 verloren die Kreuzfahrer ihre letzte große Stadt.
+- Erklärung: Jerusalem ging 1187 verloren und kam 1229 durch einen Vertrag zurück. 1291 verloren die Kreuzfahrer ihre letzte große Stadt.
 - Link: [../?via=tutor#jahr-ereignis](../?via=tutor#jahr-ereignis)
 
 ### Aufgabe folgen-kreuzzuege
@@ -129,7 +129,7 @@ Die Folgen trafen die Gruppen sehr verschieden.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Byzanz wurde nach 1204 schwächer. – Die Plünderung Konstantinopels traf das Reich schwer.
   - ✓ Das Misstrauen zwischen Gruppen blieb lange. – Auch an die Gewalt gegen Juden 1096 erinnerte man sich lange.
-  - ✗ Die Kirche verlor danach ihren Einfluss auf die Herrscher. – Die Kirche blieb sehr mächtig.
+  - ✗ Auch nach 1291 gab es im Osten noch Kreuzfahrerstaaten. – Nach 1291 gab es keine Kreuzfahrerstaaten mehr.
   - ✓ Venedig und Genua gewannen an Reichtum durch den Handel. – Sie lieferten Schiffe und handelten mit Waren aus dem Osten.
 - Lösung: Byzanz wurde nach 1204 schwächer.; Das Misstrauen zwischen Gruppen blieb lange.; Venedig und Genua gewannen an Reichtum durch den Handel.
 - Erklärung: Die Folgen waren für die Gruppen verschieden: Gewinn für Händler, Schaden für Byzanz, Leid für Juden.

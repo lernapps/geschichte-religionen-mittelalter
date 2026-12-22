@@ -45,7 +45,7 @@ The fast spread of Islam from Arabia to Spain: course, reasons and the life of t
 
 ### The map first, then the text
 
-Mohammed died in 632. His followers held on to their faith. They also built a large empire. The map answers the question of how far Muslim rule reached at three points in time. Switch between the stages. A thick border shows what is new. The map also names Byzantium, the Eastern Roman Empire, and Latin Europe: the areas where the church spoke Latin. After this page you can describe how and why Islam spread.
+Mohammed died in 632. His followers held on to their faith. They also built a large empire. The **map** answers the question of how far Muslim rule reached at three points in time. You see areas, each with its own colour and pattern, and places as dots. Below the map a sentence and a list explain what you see. On narrow screens the map shows only letters for the areas. With the buttons at the top you choose the stage, that is, the time. A thick border shows what is new or has changed. The map also shows Byzantium, the Eastern Roman Empire, and Latin Europe: the areas where the church spoke Latin. After this page you can describe how and why Islam spread.
 
 Interactive: Map of the Mediterranean world in three stages: about 632, about 650 and about 750. The Islamic world grows from the Arabian peninsula to Spain and Central Asia. Byzantium and Latin Europe shrink or stay the same.
 
@@ -108,7 +108,7 @@ Interactive: Map of the Mediterranean world in three stages: about 632, about 65
   - ✓ Byzantium and Persia were exhausted by long wars. – The long war between the two powers had weakened them.
   - ✗ The Persians helped the Arabs fight against Byzantium. – The Arabs fought against the Persians, too.
   - ✓ The Arab cavalry armies were very mobile. – Fast riders could cross large areas.
-  - ✗ The armies of the caliphs were far larger than all others. – They were not much larger. Their opponents, however, were exhausted.
+  - ✗ Byzantium and Persia fought together against the Arabs. – The two had fought each other for a long time.
 - Solution: Byzantium and Persia were exhausted by long wars.; The Arab cavalry armies were very mobile.
 - Explanation: Two reasons worked together: the opponents were exhausted, and the Arab armies were mobile.
 - Link: [../?via=tutor#gruende-schnell](../?via=tutor#gruende-schnell)

@@ -49,11 +49,11 @@ Stell dir vor, du gehst nacheinander in eine Synagoge, eine Kirche und eine Mosc
 
 **Zu den Fotos:** Die Fotos sind von heute. Manches wurde später erneuert.
 
-Bild: Innenraum einer Synagoge (A): Gewölbe, in der Mitte ein erhöhtes Lesepult, an der Wand ein verzierter Schrein. Bildunterschrift: A: Die Alte Synagoge in Worms, gegründet 1034, mit Toraschrein und Lesepult (Bima). Foto: Ramessos.
+Bild: Innenraum einer Synagoge: Gewölbe, in der Mitte ein erhöhtes Lesepult, an der Wand ein verzierter Schrein. Bildunterschrift: Die Alte Synagoge in Worms, gegründet 1034, mit Toraschrein und Lesepult. Foto: Ramessos.
 
-Bild: Außenansicht einer großen Kirche (B): ein langes Gebäude mit Rundbögen und vier Türmen, darauf ein Kreuz. Bildunterschrift: B: Der Dom in Speyer, begonnen um 1030, eine Kirche der Kaiser. Foto: Michielverbeek.
+Bild: Außenansicht einer großen Kirche: ein langes Gebäude mit Rundbögen und vier Türmen, darauf ein Kreuz. Bildunterschrift: Der Dom in Speyer, begonnen um 1030, eine Kirche der Kaiser. Foto: Michielverbeek.
 
-Bild: Gebetsnische (C) in einer Moschee: ein hoher Bogen mit goldenen Mustern und Schrift in der Wand. Bildunterschrift: C: Der Mihrab der Moschee von Córdoba, um 965. Foto: Ingo Mehling.
+Bild: Gebetsnische in einer Moschee: ein hoher Bogen mit goldenen Mustern und Schrift in der Wand. Bildunterschrift: Der Mihrab, die Gebetsnische, in der Moschee von Córdoba, um 965. Foto: Ingo Mehling.
 
 ### Was drinnen geschieht
 
@@ -89,7 +89,7 @@ Bild: Gebetsnische (C) in einer Moschee: ein hoher Bogen mit goldenen Mustern un
 
 ### Bei dir in der Stadt
 
-Gibt es bei dir in der Nähe eine Synagoge, eine Kirche oder eine Moschee? Sieh dir das Haus zuerst von außen an und suche nach Zeichen, die verraten, wozu es dient, zum Beispiel ein Kreuz oder ein Minarett. Schrein und Gebetsnische findest du erst drinnen. Wenn du hineingehen willst, frage Erwachsene oder das Gotteshaus nach einem Besuch. Viele Gemeinden laden Gäste ein, zum Beispiel am Tag der offenen Moschee.
+Gibt es bei dir in der Nähe eine Synagoge, eine Kirche oder eine Moschee? Sieh dir das Haus zuerst von außen an und suche nach Zeichen, die verraten, wozu es dient, zum Beispiel ein Kreuz oder ein Minarett. Schrein und Gebetsnische findest du erst drinnen. Wenn du hineingehen willst, frage Erwachsene oder das Gotteshaus nach einem Besuch. Viele Gemeinden laden Gäste ein, zum Beispiel am Tag der offenen Moschee. Störe dort die Betenden nicht, auch nicht durch leises Umhergehen, und fasse heilige Gegenstände nicht ohne Erlaubnis an.
 
 - Aufgabe `heute-gotteshaus` (unten)
 
@@ -111,10 +111,10 @@ Gibt es bei dir in der Nähe eine Synagoge, eine Kirche oder eine Moschee? Sieh 
 - Aufgabe: Welche Besonderheit dieses Gotteshauses zeigt das Foto?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das Taufbecken einer Kirche – Ein Taufbecken ist ein Becken, keine Nische mit Bogen.
+  - ✗ Die Kanzel einer Kirche – Von der Kanzel wird gepredigt. Sie ist keine Nische mit Bogen.
   - ✓ Den Mihrab, die Gebetsnische einer Moschee – Der Mihrab zeigt die Gebetsrichtung nach Mekka.
   - ✗ Den Altar einer Kirche – Ein Altar ist ein Tisch, keine Nische in der Wand.
-  - ✗ Den Toraschrein einer Synagoge – Der Toraschrein bewahrt Schriftrollen und weist nach Jerusalem.
+  - ✗ Den Toraschrein einer Synagoge – Der Toraschrein bewahrt die Torarollen auf.
 - Lösung: Den Mihrab, die Gebetsnische einer Moschee
 - Erklärung: Der Mihrab ist das Zeichen der Moschee, an dem sich alle Betenden ausrichten.
 - Link: [../?via=tutor#foto-2](../?via=tutor#foto-2)

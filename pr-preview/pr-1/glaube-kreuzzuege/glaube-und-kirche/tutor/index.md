@@ -49,13 +49,13 @@ Welche Rolle der christliche Glaube und die Kirche im Alltag der Menschen im Mit
 
 Die Antwort braucht mehrere Schritte. Zuerst musst du die Christen im lateinischen Europa verstehen. So heißen die Länder im Westen und in der Mitte Europas, in denen die Kirche Latein sprach. Deshalb geht es auf dieser Seite darum, welche Rolle Glaube und Kirche in ihrem Leben spielten.
 
-Der Zeitstrahl beantwortet die Frage: Wann spielt dieses Kapitel? Die Zeit davor kennst du aus Kapitel 1.
+Der Zeitstrahl beantwortet die Frage: Wann spielt dieses Kapitel? Die Zeit davor kennst du aus Kapitel 1. In der Liste steht auch, was in diesem Kapitel noch kommt, zum Beispiel die Kreuzzüge: Kriegszüge, zu denen die Kirche aufrief.
 
 Interaktiv: Zeitstrahl mit den Epochen. Hervorgehoben ist der Zeitraum von 1000 bis 1453. Eingetragen: 1095 Aufruf zum ersten Kreuzzug, 1099 Eroberung Jerusalems, 1204 Plünderung Konstantinopels, 1291 Fall von Akkon, 1453 Eroberung Konstantinopels durch die Osmanen. Davor schon eingetragen: Rom bis 476, Drei Religionen am Mittelmeer um 750.
 
 ### Die Kirche im Alltag
 
-Fast alle Menschen im lateinischen Europa gehörten zur Kirche. Deshalb stand in vielen Dörfern eine Kirche, oft in der Mitte. Dort wurden Kinder getauft, Paare getraut und Tote beerdigt. Am Sonntag gingen die Menschen zur Messe. Die Messe war lateinisch, doch die Predigt hielt der Pfarrer meist in der Sprache der Leute.
+Fast alle Menschen im lateinischen Europa gehörten zur Kirche. Deshalb stand in vielen Dörfern eine Kirche, oft in der Mitte. Dort wurden Kinder getauft, Paare getraut und Tote beerdigt. Am Sonntag gingen die Menschen zur Messe, dem Gottesdienst. Die Messe war lateinisch, doch die Predigt hielt der Pfarrer meist in der Sprache der Leute.
 
 Der Glaube war den Menschen wichtig, weil sie überzeugt waren, dass Gott ihr Leben lenkt. Sie hofften auf den Himmel und fürchteten die Hölle. Deshalb baten sie die Heiligen um Hilfe und verehrten Reliquien, also Überreste von Heiligen. Viele gingen auf **Pilgerfahrt**, zum Beispiel nach Rom, nach Santiago de Compostela oder nach Jerusalem. Sie hofften, dort Gott näher zu sein und Vergebung zu finden.
 
@@ -111,7 +111,7 @@ Quellenkärtchen zum Glaubensbekenntnis: Woher kommt der Text und wozu diente er
 - Aufgabe: Welche Rolle spielte die Kirche im Alltag? Wähle alle richtigen aus.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie brachte allen Kindern im Dorf Lesen und Schreiben bei. – Lesen und Schreiben konnten nur wenige, meist Geistliche.
+  - ✗ Sie feierte die ganze Messe in der Sprache der Leute. – Die Messe war lateinisch. Nur die Predigt war meist in der Sprache der Leute.
   - ✓ Sie feierte Taufe, Hochzeit und Beerdigung. – Das gehörte zum Alltag fast aller Menschen.
   - ✓ Sie sammelte den Zehnten von der Ernte. – Das war eine Abgabe, die Bauern leisten mussten.
   - ✓ Sie half Armen und Kranken in Klöstern und Spitälern. – Dort gab es Pflege und Essen.
@@ -136,7 +136,7 @@ Quellenkärtchen zum Glaubensbekenntnis: Woher kommt der Text und wozu diente er
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Im Westen führte der Papst die Kirche, im Osten führte der Kalif auch die Christen. – Die Kalifen führten keine christliche Kirche.
-  - ✗ Im Westen feierte man Weihnachten, im Osten feierte man stattdessen nur Ostern. – Beide Kirchen kennen Weihnachten und Ostern.
+  - ✗ Im Westen stand ein Patriarch an der Spitze der Kirche, im Osten der Papst. – Es war umgekehrt: im Westen der Papst, im Osten der Patriarch.
   - ✓ Im Westen führte der Papst die Kirche, im Osten erkannte man ihn nicht als Oberhaupt an. – Die orthodoxe Kirche hatte eine eigene Leitung.
   - ✗ Im Westen betete man in der Kirche auf Griechisch, im Osten betete man auf Latein. – Es war umgekehrt: im Westen Latein, im Osten Griechisch.
 - Lösung: Im Westen führte der Papst die Kirche, im Osten erkannte man ihn nicht als Oberhaupt an.

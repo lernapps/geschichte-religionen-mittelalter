@@ -49,9 +49,9 @@ Wie Mohammed in Arabien den Islam begründete: Offenbarung, Auszug nach Medina, 
 
 Auf dieser Seite beginnst du mit dem Islam, der jüngsten der drei Religionen. Danach kannst du beschreiben, wie er entstand.
 
-Wann geschah das? Darauf antwortet der Zeitstrahl.
+Wann geschah das? Darauf antwortet der **Zeitstrahl**. Oben siehst du vier große Zeitabschnitte nebeneinander. Der dunkle Balken darunter zeigt die Zeit, um die es in diesem Kapitel geht. Der „Ausschnitt“ vergrößert diese Zeit. Jede Zahl im Kreis findest du in der Liste darunter wieder. Du musst nichts anklicken: Der Zeitstrahl zeigt nur.
 
-Interaktiv: Zeitstrahl mit den Epochen Urgeschichte, Antike, Mittelalter und Neuzeit. Hervorgehoben ist der Zeitraum von 570 bis 750. Eingetragen: 622 Auszug nach Medina, 632 Tod Mohammeds, 711 Araber in Spanien, 732 Schlacht bei Poitiers. Davor schon eingetragen: Rom bis 476, Völkerwanderung ab 375.
+Interaktiv: Zeitstrahl mit den Epochen Urgeschichte, Antike, Mittelalter und Neuzeit. Hervorgehoben ist der Zeitraum von 570 bis 750. Eingetragen: 622 Auszug nach Medina, 632 Tod Mohammeds, 711 Araber in Spanien, 732 Schlacht bei Poitiers. Davor schon eingetragen: Völkerwanderung ab 375, Rom bis 476.
 
 ### Arabien um 570
 
@@ -61,7 +61,7 @@ Interaktiv: Zeitstrahl mit den Epochen Urgeschichte, Antike, Mittelalter und Neu
 
 ### Der Koran
 
-**Die Offenbarung:** Muslime glauben, dass Mohammed ab etwa 610 Worte Gottes empfing. Sie wurden im **Koran** gesammelt. Für Muslime ist er das Wort Gottes.
+**Die Offenbarung:** Muslime glauben, dass Mohammed ab etwa 610 Worte Gottes empfing. Sie wurden im **Koran** gesammelt. Für Muslime ist er das Wort Gottes. Mohammed ist für sie ein Mensch und ein Prophet: Er gab Gottes Worte weiter. Er ist nicht Gottes Sohn.
 
 **Der Name:** Das Wort „Islam“ bedeutet „Hingabe“ an Gott. Wer sich Gott hingibt, ist ein **Muslim**.
 
@@ -100,7 +100,7 @@ Quellenkärtchen zu Sure 112:
 
 **Die Hidschra:** Weil sie in Mekka nicht sicher waren, zogen sie 622 nach Medina. Dieser Auszug heißt **Hidschra**. In Medina konnten die Muslime erstmals eine eigene Gemeinschaft mit eigener Ordnung aufbauen, und darum zählen sie ihre Jahre ab 622. 630 kehrte Mohammed als Anführer nach Mekka zurück. 632 starb er in Medina.
 
-**Die fünf Säulen:** Fünf Pflichten prägen bis heute das Leben der Muslime, die **fünf Säulen**: das Glaubensbekenntnis, das Gebet fünfmal am Tag, das Almosen für Arme, das Fasten im Monat Ramadan und die Pilgerfahrt nach Mekka.
+**Die fünf Säulen:** Fünf Pflichten prägen bis heute das Leben der Muslime, die **fünf Säulen**: das Glaubensbekenntnis (es gibt nur einen Gott, und Mohammed ist sein Gesandter), das Gebet fünfmal am Tag, das Almosen für Arme, das Fasten im Monat Ramadan und die Pilgerfahrt nach Mekka.
 
 - **Hidschra**: Der Auszug Mohammeds und seiner Anhänger von Mekka nach Medina im Jahr 622. Mit ihm beginnt die islamische Zeitrechnung.
 
@@ -141,7 +141,7 @@ Quellenkärtchen zu Sure 112:
   - ✗ Die Worte Mohammeds, mit denen er seinen Anhängern das Leben erklärte – Für Muslime stammen die Worte im Koran von Gott, nicht von Mohammed.
   - ✗ Ein Bericht seiner Anhänger über Mohammeds Leben in Mekka und Medina – Der Koran ist keine Lebensbeschreibung.
   - ✓ Das Wort Gottes, das Mohammed empfing und das dann gesammelt wurde – Weil er für sie Gottes Wort ist, behandeln Muslime den Koran mit großer Achtung.
-  - ✗ Eine Sammlung von Gesetzen, die die Kalifen für ihr Reich verfasst haben – Der Koran gilt nicht als Werk eines Kalifen.
+  - ✗ Eine Sammlung von Gesetzen, die Herrscher für ihr Reich verfasst haben – Der Koran gilt nicht als Werk eines Herrschers.
 - Lösung: Das Wort Gottes, das Mohammed empfing und das dann gesammelt wurde
 - Erklärung: Für Muslime ist der Koran das Wort Gottes, nicht das Werk eines Menschen.
 - Link: [../?via=tutor#koran-was](../?via=tutor#koran-was)

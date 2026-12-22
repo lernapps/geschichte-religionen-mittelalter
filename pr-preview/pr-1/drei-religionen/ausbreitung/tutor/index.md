@@ -45,7 +45,7 @@ Die schnelle Ausbreitung des Islam von Arabien bis nach Spanien: Ablauf, Gründe
 
 ### Erst die Karte, dann der Text
 
-Mohammed starb 632. Seine Anhänger hielten an ihrem Glauben fest. Außerdem gründeten sie ein großes Reich. Die Karte beantwortet die Frage, wie weit die Herrschaft der Muslime zu drei Zeiten reichte. Schalte zwischen den Ständen um. Ein dicker Rand zeigt, was neu ist. Die Karte nennt auch Byzanz, das Oströmische Reich, und das lateinische Europa: die Gebiete, in denen die Kirche Latein sprach. Nach der Seite kannst du beschreiben, wie und warum sich der Islam ausbreitete.
+Mohammed starb 632. Seine Anhänger hielten an ihrem Glauben fest. Außerdem gründeten sie ein großes Reich. Die **Karte** beantwortet die Frage, wie weit die Herrschaft der Muslime zu drei Zeiten reichte. Du siehst Gebiete mit eigener Farbe und eigenem Muster, dazu Orte als Punkte. Unter der Karte erklären ein Satz und eine Liste, was du siehst. Auf schmalen Bildschirmen stehen in der Karte nur Buchstaben für die Gebiete. Mit den Knöpfen oben wählst du den Stand, also die Zeit. Ein dicker Rand zeigt, was neu ist oder sich verändert hat. Die Karte zeigt auch Byzanz, das Oströmische Reich, und das lateinische Europa: die Gebiete, in denen die Kirche Latein sprach. Nach der Seite kannst du beschreiben, wie und warum sich der Islam ausbreitete.
 
 Interaktiv: Karte der Mittelmeerwelt in drei Ständen: um 632, um 650 und um 750. Die islamische Welt wächst von der Arabischen Halbinsel bis nach Spanien und Mittelasien. Byzanz und das lateinische Europa werden kleiner oder bleiben gleich.
 
@@ -108,7 +108,7 @@ Interaktiv: Karte der Mittelmeerwelt in drei Ständen: um 632, um 650 und um 750
   - ✓ Byzanz und Persien waren durch lange Kriege erschöpft. – Der lange Krieg zwischen den beiden Mächten hatte sie geschwächt.
   - ✗ Die Perser halfen den Arabern im Kampf gegen Byzanz. – Die Araber kämpften auch gegen die Perser.
   - ✓ Die arabischen Reiterheere waren sehr beweglich. – Schnelle Reiter konnten große Räume durchqueren.
-  - ✗ Die Heere der Kalifen waren viel größer als alle anderen. – Sie waren nicht viel größer. Ihre Gegner waren aber erschöpft.
+  - ✗ Byzanz und Persien kämpften gemeinsam gegen die Araber. – Die beiden hatten lange gegeneinander Krieg geführt.
 - Lösung: Byzanz und Persien waren durch lange Kriege erschöpft.; Die arabischen Reiterheere waren sehr beweglich.
 - Erklärung: Zwei Gründe wirkten zusammen: Die Gegner waren erschöpft, und die Heere der Araber waren beweglich.
 - Link: [../?via=tutor#gruende-schnell](../?via=tutor#gruende-schnell)

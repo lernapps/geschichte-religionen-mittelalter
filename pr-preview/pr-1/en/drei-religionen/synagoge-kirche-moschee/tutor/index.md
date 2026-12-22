@@ -49,11 +49,11 @@ Imagine you go in turn into a synagogue, a church and a mosque. What do you see 
 
 **About the photos:** The photos are from today. Some parts were renewed later.
 
-Picture: Interior of a synagogue (A): vaults, in the middle a raised reading desk, on the wall a decorated ark. Caption: A: The Old Synagogue in Worms, founded in 1034, with Torah ark and reading desk (bimah). Photo: Ramessos.
+Picture: Interior of a synagogue: vaults, in the middle a raised reading desk, on the wall a decorated ark. Caption: The Old Synagogue in Worms, founded in 1034, with Torah ark and reading desk. Photo: Ramessos.
 
-Picture: Outside view of a large church (B): a long building with round arches and four towers, with a cross on top. Caption: B: The cathedral in Speyer, begun around 1030, a church of the emperors. Photo: Michielverbeek.
+Picture: Outside view of a large church: a long building with round arches and four towers, with a cross on top. Caption: The cathedral in Speyer, begun around 1030, a church of the emperors. Photo: Michielverbeek.
 
-Picture: Prayer niche (C) in a mosque: a tall arch with golden patterns and writing in the wall. Caption: C: The mihrab of the mosque of Córdoba, about 965. Photo: Ingo Mehling.
+Picture: Prayer niche in a mosque: a tall arch with golden patterns and writing in the wall. Caption: The mihrab, the prayer niche, in the mosque of Córdoba, about 965. Photo: Ingo Mehling.
 
 ### What happens inside
 
@@ -89,7 +89,7 @@ Picture: Prayer niche (C) in a mosque: a tall arch with golden patterns and writ
 
 ### In your town
 
-Is there a synagogue, a church or a mosque near you? First look at the building from the outside and look for signs that show what it is for, for example a cross or a minaret. You will only find the ark and the prayer niche inside. If you want to go in, ask adults or ask at the house of worship about a visit. Many communities invite guests, for example on the open day of mosques.
+Is there a synagogue, a church or a mosque near you? First look at the building from the outside and look for signs that show what it is for, for example a cross or a minaret. You will only find the ark and the prayer niche inside. If you want to go in, ask adults or ask at the house of worship about a visit. Many communities invite guests, for example on the open day of mosques. Do not disturb people at prayer there, not even by walking around quietly, and do not touch holy objects without permission.
 
 - Exercise `heute-gotteshaus` (below)
 
@@ -111,10 +111,10 @@ Is there a synagogue, a church or a mosque near you? First look at the building 
 - Task: Which feature of this house of worship does the photo show?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The baptismal font of a church – A font is a basin, not an arched niche.
+  - ✗ The pulpit of a church – The sermon is preached from the pulpit. It is not an arched niche.
   - ✓ The mihrab, the prayer niche of a mosque – The mihrab shows the direction of prayer to Mecca.
   - ✗ The altar of a church – An altar is a table, not a niche in the wall.
-  - ✗ The Torah ark of a synagogue – The Torah ark keeps scrolls and points towards Jerusalem.
+  - ✗ The Torah ark of a synagogue – The Torah ark keeps the Torah scrolls.
 - Solution: The mihrab, the prayer niche of a mosque
 - Explanation: The mihrab is the sign of the mosque on which all who pray align themselves.
 - Link: [../?via=tutor#foto-2](../?via=tutor#foto-2)

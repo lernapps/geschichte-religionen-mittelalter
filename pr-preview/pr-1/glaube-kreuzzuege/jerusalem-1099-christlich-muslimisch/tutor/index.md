@@ -45,7 +45,7 @@ Die Eroberung Jerusalems durch die Kreuzfahrer im Jahr 1099, erzählt aus zwei S
 
 ### Ein Ereignis, viele Berichte
 
-Im Juli 1099 eroberten die Kreuzfahrer Jerusalem. Menschen aus ganz verschiedenen Gruppen haben davon erzählt. Jeder erzählte aus seiner Sicht, weil er zu einer Seite gehörte und für bestimmte Leser schrieb. Deshalb vergleichst du hier zwei Berichte. Auf der nächsten Seite folgen zwei weitere Sichten. Die Karte beantwortet die Frage: Wer herrschte um 750 und um 1100 in Jerusalem und in der Nachbarschaft?
+Im Juli 1099 eroberten die Kreuzfahrer Jerusalem. Menschen aus ganz verschiedenen Gruppen haben davon erzählt. Jeder erzählte aus seiner Sicht, weil er zu einer Seite gehörte und für bestimmte Leser schrieb. Deshalb vergleichst du hier zwei Berichte. Auf der nächsten Seite folgen zwei weitere Sichten. Die Karte beantwortet die Frage: Wer herrschte um 750 und um 1100 in Jerusalem und in der Nachbarschaft? Schalte zwischen „Um 750“ und „Um 1100“ um.
 
 Interaktiv: Karte um 750 und um 1100 mit Ausschnitt des östlichen Mittelmeers. Um 1100 gibt es an der Küste die Kreuzfahrerstaaten mit Jerusalem, Antiochia und Edessa.
 
@@ -115,9 +115,8 @@ Beide Quellen berichten von Gewalt. Sie deuten sie aber verschieden: Raimund sie
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ibn al-Athir – Er schrieb etwa 130 Jahre später.
-  - ✗ Anna Komnena – Sie lebte in Byzanz und war nicht in Jerusalem.
   - ✓ Raimund von Aguilers – Er war Priester im Kreuzfahrerheer und schrieb kurz danach.
-  - ✗ Papst Urban II. – Er starb 1099 in Rom und war nicht in Jerusalem.
+  - ✗ Papst Urban II. – Er rief zum Kreuzzug auf, zog aber nicht selbst mit.
 - Lösung: Raimund von Aguilers
 - Erklärung: Ein Augenzeuge war selbst dabei. Deshalb ist sein Bericht nah am Geschehen, aber trotzdem nicht neutral.
 - Link: [../?via=tutor#augenzeuge](../?via=tutor#augenzeuge)

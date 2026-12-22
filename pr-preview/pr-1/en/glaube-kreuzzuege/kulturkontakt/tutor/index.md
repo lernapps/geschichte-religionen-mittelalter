@@ -66,7 +66,7 @@ Words from Arabic:
 
 **Sicily:** On the island first Arabs ruled, later Normans, conquerors from the north of France. That is why people with different languages and religions lived there. King Roger II wanted to use their knowledge. At his court in Palermo Christians, Muslims and Jews worked together. The Arab scholar al-Idrisi drew a world map for him.
 
-**Numbers:** The numerals we calculate with came from India via the Arab world to Europe. The Italian Fibonacci got to know them from merchants in North Africa. Because calculating with them is easier, he introduced them in a book in 1202.
+**Numbers:** The numerals we calculate with came from India via the Arab world to Europe. The Italian Fibonacci got to know them from merchants in North Africa. What was new above all was a sign for zero. The Roman numerals used before had none. Because calculating with the new numerals is easier, he introduced them in a book in 1202.
 
 ### Practice
 

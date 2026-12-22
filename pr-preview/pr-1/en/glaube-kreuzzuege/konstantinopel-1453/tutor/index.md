@@ -125,7 +125,7 @@ An answer could be: **No. They often fought each other, but they also traded wit
 - Task: Why do some historians see 1453 as a turning point? Choose all that are right.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Eastern Roman Empire, which came from the Roman Empire, ended. – Since the division in 395 it had lasted more than a thousand years.
+  - ✓ The Eastern Roman Empire, which came from the Roman Empire, ended. – It had lasted since ancient times, that is, more than a thousand years.
   - ✓ Constantinople became the capital of the Ottomans. – The Ottomans became a great power on the Mediterranean.
   - ✓ Some say Europeans looked for new sea routes afterwards. – This is disputed, but a common argument.
   - ✗ Afterwards the Ottomans ended all trade between Europe and Asia. – Trade with Venice and Genoa went on.

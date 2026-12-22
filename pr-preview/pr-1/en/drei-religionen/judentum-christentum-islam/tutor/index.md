@@ -119,9 +119,8 @@ Despite their common roots, the three religions believe different things about J
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ Mohammed – Mohammed is a prophet only in Islam.
-  - ✗ Jesus – For Jews Jesus is not a model of faith.
-  - ✗ Paul – Paul belongs only to Christianity.
   - ✓ Abraham – All three religions tell of Abraham.
+  - ✗ Jesus – For Jews Jesus is not a model of faith.
 - Solution: Abraham
 - Explanation: Because all three tell of Abraham, people sometimes speak of the “Abrahamic” religions.
 - Link: [../?via=tutor#abraham-gestalt](../?via=tutor#abraham-gestalt)

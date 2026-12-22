@@ -45,7 +45,7 @@ The capture of Jerusalem by the Crusaders in 1099, told from two views: a Christ
 
 ### One event, many reports
 
-In July 1099 the Crusaders captured Jerusalem. People from very different groups have told about it. Each told it from their own point of view because they belonged to one side and wrote for certain readers. That is why you compare two reports here. Two more views follow on the next page. The map answers the question: who ruled Jerusalem and its neighbourhood about 750 and about 1100?
+In July 1099 the Crusaders captured Jerusalem. People from very different groups have told about it. Each told it from their own point of view because they belonged to one side and wrote for certain readers. That is why you compare two reports here. Two more views follow on the next page. The map answers the question: who ruled Jerusalem and its neighbourhood about 750 and about 1100? Switch between “About 750” and “About 1100”.
 
 Interactive: Map about 750 and about 1100 showing the eastern Mediterranean. About 1100 there are Crusader states on the coast with Jerusalem, Antioch and Edessa.
 
@@ -115,9 +115,8 @@ Both sources report violence. But they explain it differently: Raymond sees God�
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ Ibn al-Athir – He wrote about 130 years later.
-  - ✗ Anna Komnena – She lived in Byzantium and was not in Jerusalem.
   - ✓ Raymond of Aguilers – He was a priest in the Crusader army and wrote soon after.
-  - ✗ Pope Urban II – He died in Rome in 1099 and was not in Jerusalem.
+  - ✗ Pope Urban II – He called for the Crusade but did not go on it himself.
 - Solution: Raymond of Aguilers
 - Explanation: An eyewitness was there in person. So the report is close to the events, but still not neutral.
 - Link: [../?via=tutor#augenzeuge](../?via=tutor#augenzeuge)
