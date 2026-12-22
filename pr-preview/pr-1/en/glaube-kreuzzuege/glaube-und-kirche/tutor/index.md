@@ -47,38 +47,44 @@ What role Christian faith and the church played in the everyday life of people i
 
 **Key question of this chapter: Were Christians and Muslims in the Middle Ages only enemies?**
 
-To answer this, you first need the view of the Latin Christians. On this page you learn what role faith and church played in their lives. The timeline shows where we are. The pages before are in chapter 1.
+The answer needs several steps. First you have to understand the Christians in Latin Europe. This is the name for the countries in western and central Europe where the church used Latin. That is why this page is about the role that faith and church played in their lives.
+
+The timeline answers the question: when does this chapter take place? You know the time before from chapter 1.
 
 Interactive: Timeline with the epochs. The span from 1000 to 1453 is highlighted. Marked: 1095 call for the First Crusade, 1099 capture of Jerusalem, 1204 sack of Constantinople, 1291 fall of Acre, 1453 conquest of Constantinople by the Ottomans. Marked before: Rome until 476, Three religions around the Mediterranean about 750.
 
 ### The church in everyday life
 
-In Latin Europe almost everyone belonged to the church. It stood in every village, often in the middle. There children were baptised, couples married and the dead buried. On Sunday people went to Mass. Mass was in Latin; the priest mostly preached in the local language.
+Almost everyone in Latin Europe belonged to the church. That is why there was a church in many villages, often in the middle. There children were baptised, couples married and the dead buried. On Sunday people went to Mass. Mass was in Latin, but the priest mostly preached in the people's own language.
 
-People believed that God steers their lives. They hoped for heaven and feared hell. Saints and relics, that is, remains of saints, were meant to help. Many went on a **pilgrimage**, for example to Rome, to Santiago de Compostela or to Jerusalem.
+Faith mattered to people because they were sure that God steers their lives. They hoped for heaven and feared hell. So they asked the saints for help and honoured relics, that is, remains of saints. Many went on a **pilgrimage**, for example to Rome, to Santiago de Compostela or to Jerusalem. They hoped to be closer to God there and to find forgiveness.
 
-The church also asked for something: the **tithe**, that is, a tenth of the harvest. But it also helped the poor and the sick in monasteries and hospitals. At its head stood the **pope** in Rome.
+The church also asked something of the people: the **tithe**, that is, a tenth of the harvest. It paid for priests and churches, among other things. But the church also helped the poor and the sick in monasteries and hospitals, because Christians saw this as their duty.
+
+At the head of the church stood the **pope** in Rome.
+
+**West and East:** Not all Christians followed the pope. In Byzantium, the Eastern Roman Empire, there was the Orthodox church. There people mostly prayed in Greek, and the patriarch of Constantinople stood at its head. In 1054 the split between the two churches began.
 
 - **Pilgrimage**: A journey to a holy place, out of faith and in order to pray.
 
 - **Pope**: The head of the church in Latin Europe. He sits in Rome.
 
-### What people recited
+### What Christians prayed
 
-A text that Christians recited at baptism and in prayer is the Apostles’ Creed. It sums up what they believed.
+What exactly did Christians believe? The Apostles’ Creed gives an answer. Christians recited this text at baptism and in prayer. It sums up their faith.
 
 > I believe in God, the Father, the Almighty, creator of heaven and earth, and in Jesus Christ, his only Son, our Lord.
 >
 > – Apostles’ Creed, Beginning of the text, early Christian, today’s form about the 8th century
 
-Source card for the Creed:
+Source card for the Creed: where does the text come from and what was it for?:
 - Question | Answer
 - What? | A text of faith, here its beginning.
 - Who? | Arose in the early church, not to be ascribed to a single author.
 - When? | Arose in the first centuries, recited at baptism and in prayer in the Middle Ages.
 - For whom? | For all believers of the community.
 - Why? | It was meant to hold the faith in a few words so that everyone knew it.
-- Remains or tradition? | Tradition: a text that was handed down on purpose.
+- Remnant or tradition? | Tradition: a text that was handed down on purpose.
 
 ### Practice
 
@@ -96,7 +102,7 @@ Source card for the Creed:
 
 - Task: Match each term from the life of the church to its meaning.
 - Answer format: match each item on the left with one on the right
-- Solution: Tithe – Payment of a tenth of the harvest; Pilgrimage – Journey to a holy place out of faith; Indulgence – Remission of punishments for sins; Relic – Remains of a saint
+- Solution: Tithe – Payment of a tenth of the harvest; Pilgrimage – Journey to a holy place out of faith; Mass – Church service that people went to on Sunday; Relic – Remains of a saint
 - Explanation: These terms shaped the life of people with the church.
 - Link: [../?via=tutor#kirche-begriffe](../?via=tutor#kirche-begriffe)
 
@@ -105,12 +111,12 @@ Source card for the Creed:
 - Task: What role did the church play in everyday life? Choose all that are right.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ It had all children in the village learn to read and write. – Only few could read and write, mostly clergy.
+  - ✗ It taught all the children in the village to read and write. – Only few could read and write, mostly clergy.
   - ✓ It celebrated baptism, weddings and burials. – This was part of the everyday life of almost everyone.
   - ✓ It collected the tithe from the harvest. – This was a payment that peasants had to make.
   - ✓ It helped the poor and the sick in monasteries and hospitals. – There people found care and food.
 - Solution: It celebrated baptism, weddings and burials.; It collected the tithe from the harvest.; It helped the poor and the sick in monasteries and hospitals.
-- Explanation: The church was more than a building: it shaped festivals, payments and help.
+- Explanation: The church was more than a building: it shaped festivals and payments and helped people in need.
 - Link: [../?via=tutor#kirche-rollen](../?via=tutor#kirche-rollen)
 
 ### Exercise zehnt
@@ -126,15 +132,15 @@ Source card for the Creed:
 
 ### Exercise west-ost
 
-- Task: What difference existed around the year 1000 between Christians in the West and in the East?
+- Task: What difference existed around the year 1100 between Christians in the West and in the East?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ In the East the Christians belonged to the church of the caliphs. – The caliphs did not lead a Christian church.
-  - ✗ In the West people celebrated Christmas, in the East it did not exist. – Both churches know Christmas and Easter.
-  - ✓ In the West the pope led the church, in the East there was a church of its own. – The Orthodox church did not recognise the pope as its head.
-  - ✗ In the West church language was Greek, in the East Latin. – It was the other way round: Latin in the West, Greek in the East.
-- Solution: In the West the pope led the church, in the East there was a church of its own.
-- Explanation: The churches in the West and East had different leadership and language.
+  - ✗ In the West the pope led the church, in the East the caliph also led the Christians. – The caliphs did not lead a Christian church.
+  - ✗ In the West people celebrated Christmas, in the East they celebrated only Easter instead. – Both churches know Christmas and Easter.
+  - ✓ In the West the pope led the church, in the East people did not accept him as its head. – The Orthodox church had its own leadership.
+  - ✗ In the West people prayed in Greek in church, in the East they prayed in Latin. – It was the other way round: Latin in the West, Greek in the East.
+- Solution: In the West the pope led the church, in the East people did not accept him as its head.
+- Explanation: The churches in the West and in the East had different leaders and different languages.
 - Link: [../?via=tutor#west-ost](../?via=tutor#west-ost)
 
 ### Exercise orthodox-papst
@@ -142,5 +148,5 @@ Source card for the Creed:
 - Task: The Orthodox church in Constantinople recognised the pope in Rome as its head.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: False. The churches went separate ways. In 1054 the split began.
+- Explanation: False. The Orthodox church had its own leadership. In 1054 the split between the two churches began.
 - Link: [../?via=tutor#orthodox-papst](../?via=tutor#orthodox-papst)

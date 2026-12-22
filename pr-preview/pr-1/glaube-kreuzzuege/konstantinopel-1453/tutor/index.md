@@ -45,31 +45,35 @@ Warum die Eroberung Konstantinopels durch die Osmanen 1453 als Wendepunkt gilt, 
 
 ### Die Karte von 1453
 
-Schalte die Karte zwischen „Um 1100“ und „1453“ um. Was ist aus Byzanz geworden? Danach kannst du erklären, warum das Jahr 1453 oft als Wendepunkt gilt. Du siehst auch, dass das nicht alle gleich beurteilen.
+Byzanz hatte einst den Papst um Hilfe gebeten. Die Karte beantwortet die Frage: Wie groß war das Reich um 1100 und wie groß 1453? Schalte zwischen „Um 1100“ und „1453“ um.
 
 Interaktiv: Karte der Mittelmeerwelt um 1100 und 1453. 1453 besteht Byzanz fast nur noch aus der Stadt Konstantinopel. Rundherum liegt das Gebiet der Osmanen, das zur islamischen Welt zählt.
 
 ### Was geschah 1453?
 
-Die **Osmanen** waren ein türkisches Herrscherhaus, das in Kleinasien groß geworden war. Ihr Sultan Mehmed II. wollte Konstantinopel erobern. Die Stadt hatte hohe Mauern, aber nur wenige Verteidiger. Vom 6. April an belagerten die Osmanen sie, mit großen Kanonen. Am 29. Mai 1453 drangen sie in die Stadt ein. Der letzte Kaiser, Konstantin XI., fiel im Kampf. Die Soldaten plünderten die Stadt drei Tage lang, und viele Menschen wurden versklavt.
+**Die Angreifer:** Die **Osmanen** waren muslimische Türken, die in Kleinasien mächtig geworden waren. Benannt sind sie nach ihrem Herrscherhaus, also der Familie, in der die Herrschaft vererbt wurde. Ihr Herrscher hieß Sultan. Sultan Mehmed II. wollte Konstantinopel erobern. Die berühmte Stadt lag mitten zwischen seinen Ländern in Asien und Europa, und er wollte sie zu seiner Hauptstadt machen.
 
-Danach wurde Konstantinopel die Hauptstadt der Osmanen, das heutige Istanbul. Die Hagia Sophia, die große Kirche, wurde zur Moschee. Die orthodoxe Kirche blieb aber bestehen. Viele Griechen blieben in der Stadt, einige zogen nach Italien.
+**Die Verteidiger:** Die Menschen in der Stadt wollten ihre Heimat und ihren Glauben schützen. Die Mauern waren hoch, aber es gab nur wenige Verteidiger, weil von Byzanz kaum mehr als die Stadt übrig war.
+
+**Die Eroberung:** Am 6. April begann die Belagerung mit großen Kanonen. Am 29. Mai 1453 drangen die Osmanen in die Stadt ein. Der letzte Kaiser, Konstantin XI., fiel im Kampf. Die Soldaten plünderten die Stadt drei Tage lang und versklavten viele Menschen.
+
+**Danach:** Konstantinopel wurde die Hauptstadt der Osmanen, das heutige Istanbul. Die Hagia Sophia, die große Kirche, wurde zur Moschee. Die orthodoxe Kirche blieb trotzdem bestehen. Viele Griechen blieben in der Stadt, einige zogen nach Italien.
 
 Bild: Ein riesiges Gebäude mit einer flachen Kuppel und vier hohen, schlanken Türmen an den Ecken. Bildunterschrift: Die Hagia Sophia in Istanbul. Gebaut 532 bis 537 als Kirche, seit 1453 eine Moschee. Die vier Minarette kamen unter den Osmanen dazu. Foto: Arild Vågen.
 
-- **Osmanen**: Ein türkisches Herrscherhaus. Es gründete das Osmanische Reich, das 1453 Konstantinopel eroberte.
+- **Osmanen**: Ein muslimisches türkisches Herrscherhaus. Es gründete das Osmanische Reich, das 1453 Konstantinopel eroberte.
 
 ### Ein Wendepunkt?
 
-Viele Bücher sehen 1453 als Wendepunkt. Mit dem Ende von Byzanz endete das alte Römische Reich im Osten. Manche sagen, hier ende das Mittelalter. Andere sagen: Der Weg nach Asien wurde schwerer, darum suchten Europäer später neue Seewege. Das ist aber umstritten. Die Osmanen handelten weiter mit Venedig und Genua. Historiker streiten darüber, wie groß die Folgen waren.
+Viele Bücher nennen 1453 einen Wendepunkt, weil damals mit Byzanz das alte Römische Reich im Osten endete. Manche sagen sogar, hier ende das Mittelalter. Ein weiteres Argument: Weil der Weg nach Asien nun schwerer war, suchten Europäer später neue Seewege. Das ist aber umstritten, denn die Osmanen handelten weiter mit Venedig und Genua.
 
-**Stimmen aus der Stadt (alle erfunden, gestützt auf Quellen)**
+**Wie erlebten Menschen die Eroberung? Drei Stimmen (alle erfunden, gestützt auf Quellen)**
 
-**Anna** (Bäckerin in Konstantinopel, erfunden): Unsere Mauern waren hoch. Wir haben gebetet und gehofft, dass der Westen hilft. Er kam nicht rechtzeitig.
+**Anna** (Bäckerin in Konstantinopel, erfunden): Unsere Mauern waren hoch. Wir haben gebetet und gehofft, dass der Westen uns hilft. Die Hilfe kam nicht rechtzeitig.
 
 **Hasan** (Soldat im Heer des Sultans, erfunden): Wir haben die Stadt erobert, die so lange als uneinnehmbar galt. Der Sultan versprach, die Christen dürften ihren Glauben behalten.
 
-**Giovanni** (Kaufmann aus Genua, erfunden): Für mein Geschäft ist es nicht nur schlecht. Ich handle weiter, aber ich muss mich mit den neuen Herren verständigen.
+**Giovanni** (Kaufmann aus Genua, erfunden): Für mein Geschäft ist es nicht nur schlecht. Ich will weiter handeln, also muss ich mich mit den neuen Herren verständigen.
 
 ### Übung
 
@@ -83,11 +87,13 @@ Viele Bücher sehen 1453 als Wendepunkt. Mit dem Ende von Byzanz endete das alte
 
 - Aufgabe `belagerung-ablauf` (unten)
 
+- Aufgabe `lage-1453-beschreiben` (unten)
+
 ### Zurück zur Leitfrage
 
 **Leitfrage: Waren Christen und Muslime im Mittelalter nur Gegner?**
 
-Eine Antwort könnte lauten: **Nein. Sie kämpften oft gegeneinander, aber sie handelten, schlossen Verträge und lernten voneinander.** Prüfe die Belege.
+Eine Antwort könnte lauten: **Nein. Sie kämpften oft gegeneinander, aber sie handelten auch miteinander, schlossen Verträge und lernten voneinander.** Ob das stimmt, prüfst du jetzt an Belegen.
 
 - Aufgabe `urteil2-belege` (unten)
 
@@ -97,8 +103,8 @@ Eine Antwort könnte lauten: **Nein. Sie kämpften oft gegeneinander, aber sie h
 
 - Aufgabe: Welche Person sagt was? Ordne jede Aussage der erfundenen Person zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Wir haben gehofft, dass der Westen hilft. – Anna, die Bäckerin; Die Christen dürfen ihren Glauben behalten. – Hasan, der Soldat; Ich handle weiter, aber mit neuen Herren. – Giovanni, der Kaufmann
-- Erklärung: Jede Person spricht aus ihrer Lage: Verteidigerin, Eroberer, Händler.
+- Lösung: Die Mauern sollten uns schützen, doch wir warteten vergeblich auf Hilfe. – Anna, die Bäckerin; Lange konnte niemand die Stadt nehmen. Nun gehört sie unserem Herrn. – Hasan, der Soldat; Die Herren haben gewechselt. Wenn ich klug verhandle, kann ich bleiben. – Giovanni, der Kaufmann
+- Erklärung: Jede Person spricht aus ihrer Lage: Anna hoffte auf Hilfe, Hasan gehört zu den Eroberern, Giovanni will Handel treiben.
 - Link: [../?via=tutor#stimmen](../?via=tutor#stimmen)
 
 ### Aufgabe nach-1453
@@ -106,12 +112,12 @@ Eine Antwort könnte lauten: **Nein. Sie kämpften oft gegeneinander, aber sie h
 - Aufgabe: Was blieb in Konstantinopel nach der Eroberung 1453 bestehen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die orthodoxe Kirche mit ihrem Patriarchen. – Sie durfte unter osmanischer Herrschaft weiterbestehen.
-  - ✗ Das Kaisertum unter einem byzantinischen Statthalter. – Der letzte Kaiser fiel, das Kaisertum endete.
-  - ✗ Die lateinische Kirche des Papstes. – Die Stadt gehörte nicht zum Westen.
-  - ✗ Die Herrschaft Venedigs über die Stadt. – Venedig hatte dort Händler, herrschte aber nicht.
-- Lösung: Die orthodoxe Kirche mit ihrem Patriarchen.
-- Erklärung: Die Stadt kam an die Osmanen, die orthodoxe Kirche blieb.
+  - ✓ Die orthodoxe Kirche mit dem Patriarchen an der Spitze. – Sie durfte unter osmanischer Herrschaft weiterbestehen.
+  - ✗ Das Kaisertum, nun unter einem Statthalter des Sultans. – Der letzte Kaiser fiel, das Kaisertum endete.
+  - ✗ Die Hagia Sophia als wichtigste Kirche der Christen. – Sie wurde zur Moschee.
+  - ✗ Die Herrschaft der Kaufleute aus Venedig über die Stadt. – Venedig hatte dort Händler, herrschte aber nicht.
+- Lösung: Die orthodoxe Kirche mit dem Patriarchen an der Spitze.
+- Erklärung: Die Stadt gehörte nun den Osmanen, doch die orthodoxe Kirche durfte bleiben.
 - Link: [../?via=tutor#nach-1453](../?via=tutor#nach-1453)
 
 ### Aufgabe wendepunkt-gruende
@@ -122,17 +128,17 @@ Eine Antwort könnte lauten: **Nein. Sie kämpften oft gegeneinander, aber sie h
   - ✓ Das Oströmische Reich, das aus dem Römischen Reich kam, endete. – Seit der Teilung 395 hatte es mehr als tausend Jahre bestanden.
   - ✓ Konstantinopel wurde Hauptstadt der Osmanen. – Die Osmanen wurden eine Großmacht am Mittelmeer.
   - ✓ Manche sagen, Europäer suchten danach neue Seewege. – Das ist umstritten, aber ein häufiges Argument.
-  - ✗ Die Osmanen sperrten danach alle Handelswege nach Asien für immer. – Der Handel mit Venedig und Genua ging weiter.
+  - ✗ Die Osmanen beendeten danach den Handel zwischen Europa und Asien. – Der Handel mit Venedig und Genua ging weiter.
 - Lösung: Das Oströmische Reich, das aus dem Römischen Reich kam, endete.; Konstantinopel wurde Hauptstadt der Osmanen.; Manche sagen, Europäer suchten danach neue Seewege.
 - Erklärung: 1453 gilt als Wendepunkt, weil Byzanz endete und die Osmanen aufstiegen. Wie groß die Folgen waren, ist umstritten.
 - Link: [../?via=tutor#wendepunkt-gruende](../?via=tutor#wendepunkt-gruende)
 
 ### Aufgabe hagia-sophia
 
-- Aufgabe: Nach 1453 wurde die Hagia Sophia eine Moschee, und die orthodoxe Kirche in der Stadt blieb bestehen.
+- Aufgabe: Nach 1453 verließen die Griechen Konstantinopel, und die Stadt verlor ihre Bedeutung.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: Richtig. Beides stimmt: Die große Kirche wurde Moschee, und die orthodoxe Kirche durfte weiterbestehen.
+- Lösung: Die Aussage stimmt nicht.
+- Erklärung: Falsch. Viele Griechen blieben, und die Stadt wurde die Hauptstadt der Osmanen.
 - Link: [../?via=tutor#hagia-sophia](../?via=tutor#hagia-sophia)
 
 ### Aufgabe belagerung-ablauf
@@ -143,17 +149,31 @@ Eine Antwort könnte lauten: **Nein. Sie kämpften oft gegeneinander, aber sie h
 - Erklärung: Am 6. April begann die Belagerung, am 29. Mai fiel die Stadt. Danach wurde die große Kirche Moschee.
 - Link: [../?via=tutor#belagerung-ablauf](../?via=tutor#belagerung-ablauf)
 
+### Aufgabe lage-1453-beschreiben
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage in Konstantinopel 1453 war und was die Menschen dazu brachte, die Stadt anzugreifen oder zu verteidigen.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Ich habe beschrieben, dass von Byzanz kaum mehr als die Stadt übrig war. Quelle: [/glaube-kreuzzuege/konstantinopel-1453/#ereignis](../../../glaube-kreuzzuege/konstantinopel-1453/#ereignis)
+  - P2 (Inhalt) Ich habe gesagt, warum Mehmed II. die Stadt erobern wollte. Quelle: [/glaube-kreuzzuege/konstantinopel-1453/#ereignis](../../../glaube-kreuzzuege/konstantinopel-1453/#ereignis)
+  - P3 (Inhalt) Ich habe gesagt, was die Menschen in der Stadt schützen wollten. Quelle: [/glaube-kreuzzuege/konstantinopel-1453/#ereignis](../../../glaube-kreuzzuege/konstantinopel-1453/#ereignis)
+  - P4 (Form) Ich habe die Gründe mit Wörtern wie „weil“ oder „deshalb“ verbunden.
+- Musterantwort: 1453 war von Byzanz fast nur noch die Stadt Konstantinopel übrig. Deshalb gab es nur wenige Verteidiger, obwohl die Mauern hoch waren. Sultan Mehmed II. griff an, weil die berühmte Stadt mitten zwischen seinen Ländern lag und er sie zu seiner Hauptstadt machen wollte. Die Menschen in der Stadt verteidigten sie, weil sie ihre Heimat und ihren Glauben schützen wollten.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#lage-1453-beschreiben](../?via=tutor#lage-1453-beschreiben)
+
 ### Aufgabe urteil2-belege
 
 - Aufgabe: Welche Belege stützen die Antwort „Nein, nicht nur Gegner“? Wähle alle richtigen aus.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ 1229 erhielt Friedrich II. Jerusalem durch einen Vertrag. – Das zeigt Verhandlungen statt Krieg.
-  - ✓ In Toledo wurden arabische Bücher übersetzt. – Das zeigt Lernen voneinander.
-  - ✓ Am Hof in Palermo arbeiteten Christen, Muslime und Juden. – Das zeigt Zusammenarbeit.
-  - ✗ 1099 töteten Kreuzfahrer viele Menschen in Jerusalem. – Das zeigt Gewalt. Es belegt die Antwort nicht, sondern den ersten Teil „oft gegeneinander“.
-- Lösung: 1229 erhielt Friedrich II. Jerusalem durch einen Vertrag.; In Toledo wurden arabische Bücher übersetzt.; Am Hof in Palermo arbeiteten Christen, Muslime und Juden.
-- Erklärung: Belege für „nicht nur Gegner“ sind Vertrag, Übersetzung und Zusammenarbeit.
+  - ✗ 1291 eroberten die Muslime Akkon und beendeten die Kreuzfahrerherrschaft. – Das zeigt Krieg, also die Gegnerschaft.
+  - ✓ 1229 einigten sich Friedrich II. und al-Kamil über Jerusalem. – Das zeigt Verhandlungen statt Krieg.
+  - ✗ 1099 töteten Kreuzfahrer bei der Eroberung Jerusalems viele Menschen. – Das zeigt Gewalt. Es belegt nur den Teil „oft gegeneinander“.
+  - ✓ In Toledo übersetzte man arabische Bücher ins Lateinische. – Das zeigt Lernen voneinander.
+  - ✓ Am Hof in Palermo arbeiteten Christen, Muslime und Juden zusammen. – Das zeigt Zusammenarbeit.
+- Lösung: 1229 einigten sich Friedrich II. und al-Kamil über Jerusalem.; In Toledo übersetzte man arabische Bücher ins Lateinische.; Am Hof in Palermo arbeiteten Christen, Muslime und Juden zusammen.
+- Erklärung: Ein Vertrag, Übersetzungen und Zusammenarbeit zeigen, dass Christen und Muslime nicht nur Gegner waren.
 - Link: [../?via=tutor#urteil2-belege](../?via=tutor#urteil2-belege)
 
 ### Aufgabe urteil2-widerspruch
@@ -161,10 +181,10 @@ Eine Antwort könnte lauten: **Nein. Sie kämpften oft gegeneinander, aber sie h
 - Aufgabe: Jemand schreibt: „Die Kreuzzüge zeigen: Christen und Muslime konnten nur Krieg führen.“ Welcher Beleg widerspricht dem am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Vertrag von 1229 zwischen Friedrich II. und al-Kamil – Hier einigten sich beide Seiten ohne Schlacht.
-  - ✗ Der Bericht Raimunds von Aguilers über 1099 – Er berichtet von Gewalt und stützt eher den Satz.
-  - ✗ Der Bericht Ibn al-Athirs über 1099 – Er berichtet von Gewalt und stützt eher den Satz.
-  - ✗ Der Aufruf des Papstes in Clermont 1095 – Der Aufruf rief zum Kampf auf.
-- Lösung: Der Vertrag von 1229 zwischen Friedrich II. und al-Kamil
+  - ✗ 1095 rief der Papst die Ritter auf, nicht mehr untereinander zu kämpfen. – Er rief zugleich zum Kampf im Osten auf.
+  - ✗ 1099 schilderten Christen und Muslime die Eroberung Jerusalems. – Beide Berichte erzählen von Gewalt.
+  - ✓ 1229 einigten sich Friedrich II. und al-Kamil über Jerusalem. – Hier einigten sich beide Seiten ohne Schlacht.
+  - ✗ 1204 griffen Kreuzfahrer das christliche Konstantinopel an. – Das war Gewalt unter Christen.
+- Lösung: 1229 einigten sich Friedrich II. und al-Kamil über Jerusalem.
 - Erklärung: Verträge und Austausch zeigen: Es gab nicht nur Krieg.
 - Link: [../?via=tutor#urteil2-widerspruch](../?via=tutor#urteil2-widerspruch)

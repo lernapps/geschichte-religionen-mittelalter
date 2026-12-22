@@ -45,7 +45,9 @@ Die Gotteshäuser der drei Religionen: wie sie aussehen, was darin geschieht und
 
 ### Ein Besuch in Gedanken
 
-Stell dir vor, du gehst nacheinander in eine Synagoge, eine Kirche und eine Moschee. Was siehst du? Diese Seite zeigt dir drei echte Gotteshäuser. Danach kannst du solche Häuser unterscheiden und sagen, wofür sie dienen. Die Fotos sind von heute. Die Synagoge in Worms wurde im 20. Jahrhundert originalgetreu wieder aufgebaut. Das Westwerk des Doms in Speyer stammt aus dem 19. Jahrhundert. Zu einem Foto einer Moschee mit Minarett kommst du auf der Seite zu 1453.
+Stell dir vor, du gehst nacheinander in eine Synagoge, eine Kirche und eine Moschee. Was siehst du dort, und woran erkennst du, wozu jedes Haus dient? Die drei Fotos helfen dir dabei. Danach kannst du die Häuser unterscheiden.
+
+**Zu den Fotos:** Die Fotos sind von heute. Manches wurde später erneuert.
 
 Bild: Innenraum einer Synagoge (A): Gewölbe, in der Mitte ein erhöhtes Lesepult, an der Wand ein verzierter Schrein. Bildunterschrift: A: Die Alte Synagoge in Worms, gegründet 1034, mit Toraschrein und Lesepult (Bima). Foto: Ramessos.
 
@@ -55,11 +57,13 @@ Bild: Gebetsnische (C) in einer Moschee: ein hoher Bogen mit goldenen Mustern un
 
 ### Was drinnen geschieht
 
-**Synagoge:** Hier versammeln sich Jüdinnen und Juden zum Gebet und zum Lernen. Im Toraschrein liegen die Torarollen, Rollen mit dem Text der fünf Bücher Mose. Am Sabbat wird daraus gelesen. Der Sabbat dauert von Freitagabend bis Samstagabend.
+**Synagoge:** Hier versammeln sich Jüdinnen und Juden zum Gebet und zum Lernen. Im Toraschrein liegen die Torarollen mit dem Text der fünf Bücher Mose. Weil die Tora den Juden heilig ist, werden die Rollen dort besonders aufbewahrt. Am Sabbat wird daraus gelesen. Der Sabbat dauert von Freitagabend bis Samstagabend.
 
 **Kirche:** Hier feiern Christen den Gottesdienst, vor allem am Sonntag. Im Mittelpunkt steht der Altar. Dort wird das Abendmahl gefeiert, zur Erinnerung an das letzte Mahl Jesu. Es gibt eine Kanzel für die Predigt und oft Bilder und Kreuze.
 
-**Moschee:** Hier beten Muslime, besonders beim gemeinsamen Gebet am Freitag. Vor dem Gebet ziehen sie die Schuhe aus und waschen sich. Eine Nische in der Wand, der Mihrab, zeigt die Richtung nach Mekka. Vom Minarett ruft der Muezzin zum Gebet. Bilder von Gott gibt es nicht. Das arabische Wort für Gott ist „Allah“. Auch arabisch sprechende Christen und Juden verwenden es. Die Wände schmücken Schrift und Muster.
+**Moschee:** Hier beten Muslime, besonders beim gemeinsamen Gebet am Freitag. Weil sie rein vor Gott treten wollen, ziehen sie vorher die Schuhe aus und waschen sich. Eine Nische in der Wand, der Mihrab, zeigt die Richtung nach Mekka. Vom Minarett ruft der Muezzin zum Gebet. Bilder von Gott gibt es nicht, weil Muslime Gott nicht darstellen. Stattdessen schmücken Schrift und Muster die Wände.
+
+**Das Wort „Allah“:** Es ist das arabische Wort für Gott. Auch arabisch sprechende Christen und Juden verwenden es.
 
 - **Synagoge**: Das Haus, in dem Jüdinnen und Juden beten und lernen.
 
@@ -85,13 +89,13 @@ Bild: Gebetsnische (C) in einer Moschee: ein hoher Bogen mit goldenen Mustern un
 
 ### Bei dir in der Stadt
 
-Gibt es bei dir in der Nähe eine Synagoge, eine Kirche oder eine Moschee? Sieh dir zuerst ihre Häuser von außen an und suche nach den Zeichen aus den Fotos: Schrein, Kreuz oder Gebetsnische. Frage Erwachsene oder ein Gotteshaus nach einem Besuch, wenn du etwas wissen willst. Viele Gemeinden laden Gäste ein, zum Beispiel am Tag der offenen Moschee.
+Gibt es bei dir in der Nähe eine Synagoge, eine Kirche oder eine Moschee? Sieh dir das Haus zuerst von außen an und suche nach Zeichen, die verraten, wozu es dient, zum Beispiel ein Kreuz oder ein Minarett. Schrein und Gebetsnische findest du erst drinnen. Wenn du hineingehen willst, frage Erwachsene oder das Gotteshaus nach einem Besuch. Viele Gemeinden laden Gäste ein, zum Beispiel am Tag der offenen Moschee.
 
 - Aufgabe `heute-gotteshaus` (unten)
 
 ### Aufgabe foto-1
 
-- Aufgabe: Welches Gotteshaus zeigt dieses Foto? Es zeigt einen Raum, in dem Rollen der Tora in einem Schrein aufbewahrt werden.
+- Aufgabe: Welches Gotteshaus zeigt dieses Foto?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Eine Moschee – In einer Moschee gibt es eine Gebetsnische, aber keine Torarollen.
@@ -104,7 +108,7 @@ Gibt es bei dir in der Nähe eine Synagoge, eine Kirche oder eine Moschee? Sieh 
 
 ### Aufgabe foto-2
 
-- Aufgabe: Welche Besonderheit dieses Gotteshauses zeigt das Foto? Es zeigt eine Nische in der Wand, die nach Mekka zeigt.
+- Aufgabe: Welche Besonderheit dieses Gotteshauses zeigt das Foto?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Das Taufbecken einer Kirche – Ein Taufbecken ist ein Becken, keine Nische mit Bogen.
@@ -117,10 +121,10 @@ Gibt es bei dir in der Nähe eine Synagoge, eine Kirche oder eine Moschee? Sieh 
 
 ### Aufgabe gegenstaende
 
-- Aufgabe: Welcher Gegenstand gehört in welches Gotteshaus?
+- Aufgabe: Wozu dient was in einem Gotteshaus? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Toraschrein – Synagoge; Altar – Kirche; Mihrab, die Gebetsnische – Moschee
-- Erklärung: Der Toraschrein bewahrt die Torarollen, der Altar steht im Mittelpunkt des Gottesdienstes, der Mihrab zeigt nach Mekka.
+- Lösung: Toraschrein – Hier werden die Rollen mit den fünf Büchern Mose aufbewahrt; Altar – Hier wird das Abendmahl gefeiert; Kanzel – Von hier aus wird gepredigt; Minarett – Von hier ruft der Muezzin zum Gebet
+- Erklärung: Jeder Ort und Gegenstand hat eine Aufgabe: beim Lesen, beim Abendmahl, bei der Predigt oder beim Ruf zum Gebet.
 - Link: [../?via=tutor#gegenstaende](../?via=tutor#gegenstaende)
 
 ### Aufgabe ruhetage
@@ -128,7 +132,7 @@ Gibt es bei dir in der Nähe eine Synagoge, eine Kirche oder eine Moschee? Sieh 
 - Aufgabe: Welcher Tag ist der besondere Tag der Gemeinschaft in welcher Religion?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Judentum – Samstag, der Sabbat; Christentum – Sonntag; Islam – Freitag, das gemeinsame Gebet
-- Erklärung: Jede Religion hat einen eigenen Tag. Er erinnert an wichtige Ereignisse ihres Glaubens.
+- Erklärung: Jede Religion hat ihren eigenen besonderen Tag, an dem sich die Gemeinde versammelt.
 - Link: [../?via=tutor#ruhetage](../?via=tutor#ruhetage)
 
 ### Aufgabe mihrab-richtung
@@ -157,10 +161,11 @@ Gibt es bei dir in der Nähe eine Synagoge, eine Kirche oder eine Moschee? Sieh 
 - Aufgabe: Du willst ein Gotteshaus in deiner Stadt besuchen. Was gehört zu einem respektvollen Besuch? Wähle alle richtigen aus.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ In jedem Gotteshaus laut mitsprechen, um dazuzugehören – Gäste sprechen nicht mit, wenn sie den Glauben nicht teilen.
-  - ✓ Vorher fragen, wann Besucher willkommen sind – So stört man kein Gebet und weiß, was erlaubt ist.
-  - ✓ In einer Moschee die Schuhe ausziehen – Das gehört in der Moschee zur Achtung vor dem Gebetsraum.
-  - ✓ Während einer Feier leise bleiben und zuhören – Das zeigt Respekt vor den Betenden.
-- Lösung: Vorher fragen, wann Besucher willkommen sind; In einer Moschee die Schuhe ausziehen; Während einer Feier leise bleiben und zuhören
-- Erklärung: Respekt heißt: nachfragen, zuhören und sich an die Regeln des Hauses halten.
+  - ✗ Während des Gebets leise umhergehen, um alles genau anzusehen – Auch leises Umhergehen kann die Betenden stören.
+  - ✓ Vorher nachfragen, an welchen Tagen Besucher willkommen sind – So stört man kein Gebet und weiß, was erlaubt ist.
+  - ✓ In einer Moschee vor dem Gebetsraum die Schuhe ausziehen – Das zeigt Achtung vor dem Gebetsraum.
+  - ✗ Heilige Gegenstände vorsichtig anfassen, um sie kennenzulernen – Heilige Gegenstände fasst man nicht ohne Erlaubnis an.
+  - ✓ Während eines Gottesdienstes auf dem Platz bleiben und zuhören – Das zeigt Respekt vor den Betenden.
+- Lösung: Vorher nachfragen, an welchen Tagen Besucher willkommen sind; In einer Moschee vor dem Gebetsraum die Schuhe ausziehen; Während eines Gottesdienstes auf dem Platz bleiben und zuhören
+- Erklärung: Respekt heißt: nachfragen, die Betenden nicht stören und sich an die Regeln des Hauses halten.
 - Link: [../?via=tutor#heute-gotteshaus](../?via=tutor#heute-gotteshaus)

@@ -45,7 +45,7 @@ Wie es nach 1099 weiterging: Saladin, der vierte Kreuzzug, der Vertrag von 1229,
 
 ### Was kam nach 1099?
 
-Der erste Kreuzzug blieb nicht der einzige. Insgesamt gab es bis 1291 mehrere. Danach verschwanden die Kreuzfahrerstaaten. Auf dieser Seite lernst du die wichtigsten Stationen und Folgen. Danach kannst du sagen, was die Kreuzzüge verändert haben.
+Mit der Eroberung Jerusalems war der Streit nicht beendet. Die Muslime wollten die Stadt und das Land zurück, und die Christen wollten beides behalten. Deshalb folgten bis 1291 mehrere Kreuzzüge. Danach gab es keine Kreuzfahrerstaaten mehr. Die Tabelle beantwortet die Frage: Was geschah wann zwischen 1099 und 1291?
 
 Stationen der Kreuzzüge:
 - Jahr | Was geschah?
@@ -53,31 +53,33 @@ Stationen der Kreuzzüge:
 - 1144 | Edessa fällt an die Muslime. Der zweite Kreuzzug (bis 1149) scheitert.
 - 1187 | Der muslimische Herrscher Saladin gewinnt Jerusalem zurück.
 - 1189 | Der dritte Kreuzzug (bis 1192) erobert Jerusalem nicht zurück, Pilger bekommen aber Zugang.
-- 1204 | Beim vierten Kreuzzug plündern Kreuzfahrer das christliche Konstantinopel. Es entsteht bis 1261 ein Lateinisches Kaiserreich.
+- 1204 | Beim vierten Kreuzzug plündern Kreuzfahrer das christliche Konstantinopel. Bis 1261 herrschen dort Kaiser aus dem Westen. Man nennt das Lateinisches Kaiserreich.
 - 1229 | Kaiser Friedrich II. erhält Jerusalem durch einen Vertrag, ohne Schlacht.
 - 1291 | Die Muslime erobern Akkon, die letzte große Stadt der Kreuzfahrer.
 
 ### Drei Wendepunkte
 
-**1187, Saladin:** Saladin einte große Teile der Muslime. Er besiegte die Kreuzfahrer bei Hattin und gewann Jerusalem zurück. Nach muslimischen Berichten und christlichen Chroniken ging er mit den Besiegten milder um als die Kreuzfahrer 1099. Er ließ Juden wieder in die Stadt.
+**1187, Saladin gewinnt Jerusalem:** Jerusalem ist auch den Muslimen heilig. Deshalb wollte der muslimische Herrscher Saladin die Stadt zurück. Dafür einte er große Teile der Muslime. Er besiegte die Kreuzfahrer bei Hattin und nahm danach Jerusalem ein. Nach muslimischen Berichten und christlichen Chroniken ging er mit den Besiegten milder um als die Kreuzfahrer 1099. Er ließ Juden wieder in die Stadt.
 
-**1204, der vierte Kreuzzug:** Die Heere wollten nach Ägypten. Venedig stellte die Schiffe, aber die Kreuzfahrer konnten nicht zahlen. Sie halfen Venedig, die christliche Stadt Zara an der Adria zu erobern, und griffen dann Konstantinopel an. Sie plünderten die größte christliche Stadt des Ostens. Byzanz wurde sehr geschwächt.
+**1204, Kreuzfahrer gegen Christen:** Der vierte Kreuzzug sollte nach Ägypten gehen. Venedig stellte die Schiffe und wollte dafür bezahlt werden. Die Kreuzfahrer hatten aber nicht genug Geld. Deshalb halfen sie Venedig, die christliche Stadt Zara an der Adria zu erobern. Danach griffen sie Konstantinopel an und plünderten die reiche Stadt, die größte christliche Stadt des Ostens. Das schwächte Byzanz sehr.
 
-**1229, ein Vertrag:** Friedrich II. verhandelte mit dem ägyptischen Sultan al-Kamil. Jerusalem kam durch einen Vertrag an die Christen, ohne Kampf. Der Tempelberg mit dem Felsendom und der al-Aqsa-Moschee blieb in muslimischer Hand. Beide Seiten hatten Gründe zu verhandeln. Viele auf beiden Seiten waren damit unzufrieden.
+**1229, ein Vertrag:** Friedrich II., ein Kaiser im Westen, verhandelte mit al-Kamil, dem Sultan von Ägypten. Friedrich hatte nur ein kleines Heer, wollte aber Erfolg haben. Al-Kamil stritt mit Verwandten um die Macht und wollte keinen zweiten Krieg. So kam Jerusalem ohne Kampf an die Christen. Der Tempelberg mit dem Felsendom und der al-Aqsa-Moschee blieb in muslimischer Hand. Trotzdem waren viele auf beiden Seiten unzufrieden.
 
 **Merke: Merke**
 
-Die Kreuzzüge waren nicht nur Krieg zwischen Christen und Muslimen. Es gab Verträge. Es gab Streit unter Christen, wie 1204, und Streit unter Muslimen.
+Die Kreuzzüge waren nicht nur Krieg zwischen Christen und Muslimen. Beide Seiten schlossen auch Verträge. Außerdem gab es Streit unter Christen, wie 1204, und Streit unter Muslimen.
 
 ### Folgen
 
-**Für Europa:** Italienische Handelsstädte wie Venedig und Genua wurden reich. Waren aus dem Osten wie Gewürze, Zucker und Seide kamen häufiger nach Westen. Ritterorden, also Gemeinschaften von Mönchen und Rittern, wie die Templer und die Johanniter entstanden.
+Die Folgen trafen die Gruppen sehr verschieden.
 
-**Für Byzanz:** Seit 1204 war das Reich schwächer.
+**Für Europa:** Die Heere und Pilger brauchten Schiffe. Deshalb wurden Handelsstädte in Italien wie Venedig und Genua reich. Waren aus dem Osten wie Gewürze, Zucker und Seide kamen nun häufiger nach Westen. Außerdem entstanden Ritterorden, also Gemeinschaften, die wie Mönche lebten und als Ritter kämpften, zum Beispiel die Templer und die Johanniter.
 
-**Für Juden:** Schon 1096 trafen Angriffe die Gemeinden im Rheinland. Die Erinnerung daran und das Misstrauen blieben.
+**Für Byzanz:** Seit 1204 war das Reich viel schwächer.
 
-**Für Muslime und Christen im Osten:** Es gab Kriege, aber auch Handel und Verträge. Das Misstrauen blieb lange.
+**Für Juden:** Schon 1096 waren die Gemeinden im Rheinland überfallen worden. Die Erinnerung daran und das Misstrauen blieben.
+
+**Für Muslime und Christen im Osten:** Sie erlebten Kriege, trieben aber auch Handel und schlossen Verträge. Das Misstrauen blieb trotzdem lange.
 
 ### Übung
 
@@ -96,20 +98,20 @@ Die Kreuzzüge waren nicht nur Krieg zwischen Christen und Muslimen. Es gab Vert
 - Aufgabe: Bringe die Stationen der Kreuzzüge in die richtige Reihenfolge, die früheste zuerst.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Kreuzfahrer erobern Jerusalem, 2. Saladin gewinnt Jerusalem zurück, 3. Kreuzfahrer plündern Konstantinopel, 4. Friedrich II. erhält Jerusalem durch einen Vertrag, 5. Akkon fällt
-- Erklärung: 1099, 1187, 1204, 1229 und 1291: Die Kreuzfahrer gewannen und verloren Jerusalem, und 1291 endete ihre Herrschaft.
+- Erklärung: 1099 eroberten die Kreuzfahrer Jerusalem und 1187 verloren sie es an Saladin. 1204 plünderten sie Konstantinopel. Jerusalem kam 1229 durch einen Vertrag zurück und ging 1244 wieder verloren. 1291 endete die Herrschaft der Kreuzfahrer.
 - Link: [../?via=tutor#kreuzzug-stationen](../?via=tutor#kreuzzug-stationen)
 
 ### Aufgabe saladin-vergleich
 
-- Aufgabe: Wie ging Saladin 1187 nach den Berichten mit Jerusalem um, im Vergleich zu den Kreuzfahrern 1099?
+- Aufgabe: Die Berichte vergleichen Saladin 1187 mit den Kreuzfahrern 1099. Was sagen sie über Saladin?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Er verbot allen Christen den Zugang zur Stadt. – Pilger kamen weiter, später ausdrücklich erlaubt.
-  - ✗ Er schenkte die Stadt dem Papst. – Davon berichtet keine Quelle.
-  - ✓ Er ging milder mit den Besiegten um und ließ Juden zurückkehren. – So berichten muslimische und christliche Chroniken.
-  - ✗ Er ließ die Stadt zerstören und die Mauern abtragen. – Jerusalem blieb bestehen.
-- Lösung: Er ging milder mit den Besiegten um und ließ Juden zurückkehren.
-- Erklärung: Die Quellen sprechen von einem milderen Umgang, auch wenn Jerusalem wieder muslimisch wurde.
+  - ✗ Er verbot den Christen und den Juden, die Stadt zu betreten. – Er ließ Juden wieder in die Stadt, und Pilger kamen weiter.
+  - ✗ Er ließ die Besiegten so töten, wie es 1099 geschehen war. – Die Berichte sagen, dass er milder war.
+  - ✓ Er behandelte die Besiegten milder und ließ Juden zurückkehren. – So berichten muslimische und christliche Chroniken.
+  - ✗ Er ließ die Stadt zerstören, damit niemand sie zurückerobert. – Jerusalem blieb bestehen.
+- Lösung: Er behandelte die Besiegten milder und ließ Juden zurückkehren.
+- Erklärung: Jerusalem wurde wieder muslimisch. Die Quellen berichten aber, dass Saladin die Besiegten milder behandelte.
 - Link: [../?via=tutor#saladin-vergleich](../?via=tutor#saladin-vergleich)
 
 ### Aufgabe jahr-ereignis
@@ -117,7 +119,7 @@ Die Kreuzzüge waren nicht nur Krieg zwischen Christen und Muslimen. Es gab Vert
 - Aufgabe: Ordne jedem Ereignis sein Jahr zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Saladin gewinnt Jerusalem zurück – 1187; Kreuzfahrer plündern Konstantinopel – 1204; Vertrag zwischen Friedrich II. und al-Kamil – 1229; Akkon fällt – 1291
-- Erklärung: Von 1187 bis 1291 verlor und gewann man Jerusalem, bis die Kreuzfahrer ihre letzte Stadt verloren.
+- Erklärung: Jerusalem ging 1187 verloren, kam 1229 durch einen Vertrag zurück und ging 1244 wieder verloren. 1291 verloren die Kreuzfahrer ihre letzte große Stadt.
 - Link: [../?via=tutor#jahr-ereignis](../?via=tutor#jahr-ereignis)
 
 ### Aufgabe folgen-kreuzzuege
@@ -127,10 +129,10 @@ Die Kreuzzüge waren nicht nur Krieg zwischen Christen und Muslimen. Es gab Vert
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Byzanz wurde nach 1204 schwächer. – Die Plünderung Konstantinopels traf das Reich schwer.
   - ✓ Das Misstrauen zwischen Gruppen blieb lange. – Auch an die Gewalt gegen Juden 1096 erinnerte man sich lange.
-  - ✗ Die Kirche verlor danach jeden Einfluss auf die Herrscher. – Die Kirche blieb sehr mächtig.
+  - ✗ Die Kirche verlor danach ihren Einfluss auf die Herrscher. – Die Kirche blieb sehr mächtig.
   - ✓ Venedig und Genua gewannen an Reichtum durch den Handel. – Sie lieferten Schiffe und handelten mit Waren aus dem Osten.
 - Lösung: Byzanz wurde nach 1204 schwächer.; Das Misstrauen zwischen Gruppen blieb lange.; Venedig und Genua gewannen an Reichtum durch den Handel.
-- Erklärung: Die Folgen waren verschieden für verschiedene Gruppen: Gewinn für Händler, Schaden für Byzanz, Leid für Juden.
+- Erklärung: Die Folgen waren für die Gruppen verschieden: Gewinn für Händler, Schaden für Byzanz, Leid für Juden.
 - Link: [../?via=tutor#folgen-kreuzzuege](../?via=tutor#folgen-kreuzzuege)
 
 ### Aufgabe tempelberg-1229
@@ -138,5 +140,5 @@ Die Kreuzzüge waren nicht nur Krieg zwischen Christen und Muslimen. Es gab Vert
 - Aufgabe: Durch den Vertrag von 1229 kam auch der Tempelberg mit dem Felsendom an die Christen.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Falsch. Der Tempelberg blieb in muslimischer Hand. Darum waren viele unzufrieden.
+- Erklärung: Falsch. Der Tempelberg blieb in muslimischer Hand. Auch deshalb waren viele Christen unzufrieden.
 - Link: [../?via=tutor#tempelberg-1229](../?via=tutor#tempelberg-1229)

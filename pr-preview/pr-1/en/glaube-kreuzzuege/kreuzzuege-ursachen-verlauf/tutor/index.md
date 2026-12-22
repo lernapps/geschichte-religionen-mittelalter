@@ -45,7 +45,7 @@ Why Christians from the West set out on Crusades and how the First Crusade went.
 
 ### The routes on the map first
 
-A **Crusade** was a military expedition called for by the church. The goal was Jerusalem. The fighters wore a cross on their clothes. On the map you see two routes. Afterwards you can explain causes and course of the First Crusade.
+A **Crusade** was a military expedition called for by the church. The goal was mostly Jerusalem. The fighters sewed a cross onto their clothes, hence the name. On this page you find out why people set out and how the First Crusade went. The map answers the question: which routes did the First and the Fourth Crusade take to the East?
 
 Picture: Map of the eastern Mediterranean with Europe and Asia Minor. A solid line leads from Clermont (A) in France via Constantinople (B) and Antioch (C) to Jerusalem (D). A dashed line leads from Venice (E) across the sea to Constantinople. Caption: Routes of the First Crusade (solid) and the Fourth Crusade (dashed). Much simplified: the armies took several routes. Own drawing after the specialist literature. Labels: A Clermont: call of the pope in 1095, B Constantinople, the capital of Byzantium, C Antioch, captured in 1098, D Jerusalem, captured in 1099, E Venice, starting point of the Fourth Crusade
 
@@ -53,38 +53,38 @@ Picture: Map of the eastern Mediterranean with Europe and Asia Minor. A solid li
 
 ### Why did they set out?
 
-**Call for help from Byzantium:** The **Seljuks**, a Turkish people, had defeated the army of Byzantium in 1071 and conquered Asia Minor. The emperor in Constantinople asked the pope for help in 1095.
+**The emperor of Byzantium needs help:** The **Seljuks**, a Muslim Turkish people, had defeated the army of Byzantium in 1071. They then conquered large parts of Asia Minor, which today belongs to Turkey. The emperor wanted these lands back. Because he did not have enough soldiers for this, he asked the pope for help in 1095.
 
-**Call of the pope:** Urban II called for a Crusade at Clermont in 1095. He promised that those who went would have their punishments for sins remitted. This is called **indulgence**.
+**The pope calls:** Urban II called for a Crusade at Clermont in 1095. He wanted to help the Christians in the East. He also wanted the knights in the West to stop fighting each other. To those who went he promised to remit the punishments for their sins. This is called **indulgence**.
 
-**Faith:** Jerusalem is the city where Jesus lived and died. Many wanted to “free” it and to make a pilgrimage there.
+**Faith drives people:** Jerusalem is holy to Christians because Jesus lived and died there. The city is also holy to Jews and Muslims. It had belonged to the Islamic world since the 7th century. Many Christians wanted to “free” it, as they called it, and to make a pilgrimage there.
 
-**Other reasons:** Knights sought fame and land. Italian cities like Venice and Genoa hoped for trade. Poor people joined too because they hoped for a better life.
+**Hopes of their own:** Knights sought fame and land. Cities like Venice and Genoa hoped for trade. Many poor people went too because they hoped for a better life.
 
 - **Seljuks**: A Turkish people that ruled parts of Western Asia in the 11th century.
 
 - **Indulgence**: The promise of the church that punishments for sins are remitted.
 
-> The pope called on the knights: instead of fighting each other, they should help the Christians in the East. Other versions of the speech name Jerusalem as the goal. Whoever died in doing so would have his sins forgiven.
+> The pope called on the knights: instead of fighting each other, they should help the Christians in the East. Whoever died in doing so would have his sins forgiven.
 >
 > – Fulcher of Chartres, priest, History of the Expedition to Jerusalem (retelling, not word for word), about 1100 to 1127
 
-Source card for the speech at Clermont:
+Source card for the speech at Clermont: who wrote it down, when and why?:
 - Question | Answer
 - What? | A record of the pope’s speech at Clermont.
-- Who? | Fulcher of Chartres, a priest who was probably at the council.
+- Who? | Fulcher of Chartres, a priest. He was probably at the council, the assembly of bishops at Clermont.
 - When? | Written between about 1100 and 1127. Several versions of the speech survive and they differ.
 - For whom? | For Christian readers in the West.
 - Why? | He wanted to tell how the expedition began and to show it as willed by God.
-- Remains or tradition? | Tradition: a chronicle written on purpose.
+- Remnant or tradition? | Tradition: a chronicle written on purpose.
 
 ### The First Crusade
 
-In 1096 several armies set out. They went overland to Constantinople and then through Asia Minor. They captured Nicaea and, in 1098, Antioch. On 15 July 1099 they took Jerusalem. There and on the coast they founded **Crusader states**.
+The armies set out in 1096. They went overland to Constantinople and then through Asia Minor. There they captured Nicaea and, in 1098, Antioch. On 15 July 1099 they took Jerusalem. In the conquered areas they founded **Crusader states** because they wanted to keep the land.
 
-They also succeeded because the Muslims were divided. The Seljuks and the Fatimids in Egypt were against each other.
+The Crusaders also succeeded because the Muslims were divided. The Seljuks and the Fatimids, the rulers of Egypt, were both Muslims but fought against each other. So they did not defend themselves together.
 
-- **Crusader states**: The Christian territories that Crusaders founded after 1099 on the eastern shore of the Mediterranean, for example the Kingdom of Jerusalem.
+- **Crusader states**: The Christian territories that Crusaders founded in the East during and after the First Crusade, for example the Kingdom of Jerusalem.
 
 ### Practice
 
@@ -98,6 +98,8 @@ They also succeeded because the Muslims were divided. The Seljuks and the Fatimi
 
 - Exercise `orte-rolle` (below)
 
+- Exercise `aufbruch-beschreiben` (below)
+
 ### Exercise wege-unterschied
 
 - Task: How did the route of the First Crusade differ from that of the Fourth?
@@ -108,7 +110,7 @@ They also succeeded because the Muslims were divided. The Seljuks and the Fatimi
   - ✗ Both sailed from Venice. – The First Crusade went overland to Constantinople.
   - ✗ The first sailed from Venice, the fourth went overland. – It was the other way round.
 - Solution: The first went overland, the fourth sailed from Venice.
-- Explanation: The sea route was linked to Venice. The armies of the First Crusade marched on foot.
+- Explanation: The First Crusade went overland. Venice provided the ships for the Fourth, so it went by sea.
 - Link: [../?via=tutor#wege-unterschied](../?via=tutor#wege-unterschied)
 
 ### Exercise kreuzzug-ablauf
@@ -116,7 +118,7 @@ They also succeeded because the Muslims were divided. The Seljuks and the Fatimi
 - Task: Put the course of the First Crusade in the right order, the earliest first.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. The pope calls for a Crusade at Clermont, 2. The armies reach Constantinople, 3. The Crusaders capture Antioch, 4. The Crusaders capture Jerusalem
-- Explanation: 1095 the call, 1096 the departure, 1098 Antioch, 1099 Jerusalem.
+- Explanation: First the pope called (1095), then the armies set out (1096). In 1098 they captured Antioch and in 1099 Jerusalem.
 - Link: [../?via=tutor#kreuzzug-ablauf](../?via=tutor#kreuzzug-ablauf)
 
 ### Exercise kreuzzug-ursachen
@@ -137,12 +139,12 @@ They also succeeded because the Muslims were divided. The Seljuks and the Fatimi
 - Task: What did the pope promise those who took part in a Crusade?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ The remission of punishments for sins, indulgence. – This made the expedition important for many believers.
   - ✗ A piece of land in Jerusalem for every participant. – Land was not given to everyone.
   - ✗ An office at the court of the emperor of Byzantium. – The emperor distrusted the armies.
   - ✗ A pension for the family at home. – There was no pension.
-  - ✓ The remission of punishments for sins, indulgence. – This made the expedition important for many believers.
 - Solution: The remission of punishments for sins, indulgence.
-- Explanation: Indulgence was the spiritual promise of the pope.
+- Explanation: The pope promised indulgence. So the promise concerned faith, not money or land.
 - Link: [../?via=tutor#versprechen](../?via=tutor#versprechen)
 
 ### Exercise orte-rolle
@@ -150,5 +152,19 @@ They also succeeded because the Muslims were divided. The Seljuks and the Fatimi
 - Task: What role did the place play in the Crusades?
 - Answer format: match each item on the left with one on the right
 - Solution: Clermont – Here the pope called for the Crusade in 1095; Constantinople – Capital of Byzantium, goal of the armies and sacked in 1204; Venice – Provided the ships for the Fourth Crusade
-- Explanation: Places tell the story of the Crusades.
+- Explanation: The pope called in Clermont, Constantinople lay on the armies' way, and Venice supplied ships.
 - Link: [../?via=tutor#orte-rolle](../?via=tutor#orte-rolle)
+
+### Exercise aufbruch-beschreiben
+
+- Task: Describe in your own words what the situation was like around 1095 and what made people set out on the Crusade.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) I have explained why the emperor of Byzantium asked the pope for help. Source: [/glaube-kreuzzuege/kreuzzuege-ursachen-verlauf/#ursachen](../../../glaube-kreuzzuege/kreuzzuege-ursachen-verlauf/#ursachen)
+  - P2 (content) I have said what the pope wanted and what he promised. Source: [/glaube-kreuzzuege/kreuzzuege-ursachen-verlauf/#ursachen](../../../glaube-kreuzzuege/kreuzzuege-ursachen-verlauf/#ursachen)
+  - P3 (content) I have explained why Jerusalem mattered to many Christians. Source: [/glaube-kreuzzuege/kreuzzuege-ursachen-verlauf/#ursachen](../../../glaube-kreuzzuege/kreuzzuege-ursachen-verlauf/#ursachen)
+  - P4 (content) I have named hopes of knights, cities or the poor. Source: [/glaube-kreuzzuege/kreuzzuege-ursachen-verlauf/#ursachen](../../../glaube-kreuzzuege/kreuzzuege-ursachen-verlauf/#ursachen)
+  - P5 (form) I have linked the reasons with words such as “because” or “so”.
+- Model answer: The Seljuks had taken large areas from Byzantium. Because the emperor did not have enough soldiers, he asked the pope for help. Urban II wanted to help the Christians in the East and to stop the knights fighting each other. So he called for a Crusade and promised indulgence. Many Christians set out because Jerusalem was holy to them. Knights also sought fame and land, cities hoped for trade and the poor for a better life. On the Crusade the Crusaders killed many Jews and Muslims. None of these reasons justifies that.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#aufbruch-beschreiben](../?via=tutor#aufbruch-beschreiben)

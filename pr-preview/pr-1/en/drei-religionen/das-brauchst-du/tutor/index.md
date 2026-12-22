@@ -47,8 +47,10 @@ Recap: the Migration Period and Christians in the Roman Empire, before the pages
 
 Can you do this already? **I can explain how the Migration Period helped bring about the end of the Western Roman Empire in 476, and why the change to the Middle Ages cannot be pinned to a single year.** And: **I can describe how Christians in the Roman Empire were first persecuted and how Christianity then became the state religion.**
 
-In short: Germanic groups moved into the Roman Empire and founded kingdoms of their own. In 476 the Western Roman Empire ended. The Eastern Roman Empire with its capital Constantinople stayed on. Christians were persecuted in the Roman Empire for a long time. Later Christianity became the state religion. So the empire was shaped by Christianity at the end of ancient times.
+**The Migration Period:** Germanic groups moved into the Roman Empire because they were looking for safety and land. Some of them were fleeing from the Huns. In the West they founded kingdoms of their own, and in 476 the Western Roman Empire ended. The Eastern Roman Empire with its capital Constantinople stayed on all the same.
+
+**The Christians:** They were persecuted in the Roman Empire for a long time, partly because they would not sacrifice to the emperor as to a god. Later Christianity became the state religion. That is why the empire was shaped by Christianity at the end of ancient times.
 
 Short test: What is the Eastern Roman Empire?
 - The part of the Roman Empire with its capital Constantinople that stayed on after 476. ✓: This empire is later also called Byzantium.
-- A Germanic kingdom in Italy.: Germanic kingdoms arose in the West. The Eastern Roman Empire had stayed Roman.
+- A Germanic kingdom in Italy.: Germanic kingdoms arose in the West. The Eastern Roman Empire, however, remained a Roman empire.

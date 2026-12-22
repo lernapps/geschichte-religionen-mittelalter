@@ -45,17 +45,19 @@ Wie sich die Mittelmeerwelt nach der Antike in das lateinische Europa, Byzanz un
 
 ### Die Karte in drei Farben
 
-Zur Zeit der Römer war das Mittelmeer „unser Meer“, denn alle Länder ringsum gehörten zum Römischen Reich. Das änderte sich. Schalte die Karte zwischen „Um 600“ und „Um 750“ um. Achte auf die drei Muster. Danach kannst du erklären, wie die Mittelmeerwelt in drei Teile zerfiel. Diese Karte siehst du in diesem Explainer immer wieder.
+Zur Zeit der Römer hieß das Mittelmeer „unser Meer“, denn alle Länder ringsum gehörten zum Römischen Reich. Das änderte sich: Germanische Reiche entstanden im Westen, und später eroberten arabische Heere den Süden.
+
+Die Karte beantwortet die Frage: Wer herrschte um 600 und um 750 rund um das Mittelmeer? Schalte zwischen „Um 600“ und „Um 750“ um und achte auf die Muster. Danach kannst du erklären, warum die Mittelmeerwelt in drei Teile zerfiel.
 
 Interaktiv: Karte der Mittelmeerwelt um 600 und um 750. Um 750 gibt es drei Teile: das lateinische Europa im Norden und Westen, Byzanz mit Konstantinopel in Anatolien, Griechenland und Süditalien, und die islamische Welt vom Atlantik bis nach Mittelasien.
 
 ### Die drei Teile
 
-**Das lateinische Europa:** Nach 476 herrschten im Westen germanische Könige, später vor allem die Franken. Die Kirche in Rom, mit dem Papst an der Spitze, hielt die Menschen zusammen. Die Sprache der Kirche war Latein.
+**Das lateinische Europa:** Nach 476 herrschten im Westen germanische Könige, später vor allem die Franken. So nennt man die Gebiete, in denen die Kirche Latein sprach. Weil es dort kein gemeinsames Reich mehr gab, verband vor allem die Kirche in Rom die Menschen, mit dem Papst an der Spitze.
 
-**Byzanz:** Das Oströmische Reich mit der Hauptstadt Konstantinopel. Hier sprach man Griechisch. Der Kaiser regierte. Die Kirche dort nennt man später orthodox.
+**Byzanz:** So nennt man das Oströmische Reich mit der Hauptstadt Konstantinopel, das nach 476 weiterbestand. Hier regierte ein Kaiser, und man sprach Griechisch. Die Kirche dort nennt man später orthodox.
 
-**Die islamische Welt:** Seit dem 7. Jahrhundert herrschten die Kalifen, zuerst von Medina und Damaskus aus, später von Bagdad. Die Sprache des Korans ist Arabisch. Das Reich verband viele Völker.
+**Die islamische Welt:** Seit dem 7. Jahrhundert herrschten hier die Kalifen, zuerst von Medina und Damaskus aus, später von Bagdad. In ihrem Reich lebten viele Völker. Arabisch, die Sprache des Korans und der Herrscher, verbreitete sich allmählich.
 
 - **Orthodoxe Kirche**: Die christliche Kirche im Osten, mit dem Zentrum in Konstantinopel. Sie ist von der Kirche des Papstes getrennt.
 
@@ -63,7 +65,7 @@ Interaktiv: Karte der Mittelmeerwelt um 600 und um 750. Um 750 gibt es drei Teil
 
 **Merke: Merke**
 
-Die Karte ist eine **Darstellung** von heute, stark vereinfacht. Grenzen waren damals nicht so klar. Menschen verschiedener Religionen lebten oft im selben Land.
+Die Karte wurde heute gezeichnet und ist stark vereinfacht. Damals waren Grenzen nicht so klar wie auf der Karte. Außerdem lebten Menschen verschiedener Religionen oft im selben Land.
 
 ### Übung
 
@@ -79,7 +81,7 @@ Die Karte ist eine **Darstellung** von heute, stark vereinfacht. Grenzen waren d
 
 **Leitfrage: Was verband und was trennte Juden, Christen und Muslime am Mittelmeer?**
 
-Ein Urteil beginnt mit einer Antwort und nennt dann Gründe. Hier ist eine Antwort: **Sie waren durch viele gemeinsame Wurzeln verbunden, aber Glaube und Reiche trennten sie. Dabei verliefen die Grenzen der Reiche nicht entlang der Religionen.** Prüfe, welche Belege diese Antwort stützen.
+Ein Urteil beginnt mit einer Antwort und begründet sie dann mit Belegen. Eine mögliche Antwort lautet: **Gemeinsame Wurzeln verbanden sie, ihr verschiedener Glaube trennte sie. Ihre Reiche trennten sie. Aber in jedem Reich lebten auch Menschen anderer Religionen.** Prüfe, welche Belege diese Antwort stützen.
 
 - Aufgabe `urteil-belege` (unten)
 
@@ -87,10 +89,10 @@ Ein Urteil beginnt mit einer Antwort und nennt dann Gründe. Hier ist eine Antwo
 
 ### Aufgabe drei-teile
 
-- Aufgabe: Welche Stadt und welche Sprache gehören zu welchem Teil der Mittelmeerwelt?
+- Aufgabe: Welches Merkmal gehört zu welchem Teil der Mittelmeerwelt?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Lateinisches Europa – Rom und Latein; Byzanz – Konstantinopel und Griechisch; Islamische Welt – Damaskus oder Bagdad und Arabisch
-- Erklärung: Stadt und Sprache gehören zu einem Teil. So kannst du die Teile unterscheiden.
+- Lösung: Lateinisches Europa – Germanische Könige herrschten, und die Kirche des Papstes verband die Menschen; Byzanz – Das Römische Reich bestand hier mit einem Kaiser weiter; Islamische Welt – Nachfolger Mohammeds herrschten über viele Völker
+- Erklärung: Die Teile unterscheiden sich darin, wer herrschte und was die Menschen verband.
 - Link: [../?via=tutor#drei-teile](../?via=tutor#drei-teile)
 
 ### Aufgabe zerfall-reihenfolge
@@ -103,28 +105,28 @@ Ein Urteil beginnt mit einer Antwort und nennt dann Gründe. Hier ist eine Antwo
 
 ### Aufgabe religionen-gemischt
 
-- Aufgabe: Welche Aussage über die drei Teile der Mittelmeerwelt um 750 stimmt?
+- Aufgabe: Was kannst du an der Karte „Um 750“ ablesen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ In jedem Teil gehörten alle Menschen derselben Religion an. – Das war nirgends so.
-  - ✗ Die Grenzen der Teile folgten genau den Grenzen der Religionen. – Die Reiche und die Religionen deckten sich nicht.
-  - ✗ Muslime lebten nur im Süden und Christen nur im Norden. – Christen lebten auch im Osten und unter muslimischer Herrschaft.
-  - ✓ In jedem Teil lebten auch Menschen anderer Religionen. – Zum Beispiel Juden in allen Teilen und Christen unter muslimischer Herrschaft.
-- Lösung: In jedem Teil lebten auch Menschen anderer Religionen.
-- Erklärung: Die Karte zeigt Herrschaft, nicht die Religion jedes Menschen.
+  - ✗ Was die Menschen glaubten, aber nicht, welche Herrscher sie regierten – Die Karte zeigt Herrschaft, nicht den Glauben.
+  - ✗ Wo die Grenzen ganz genau verliefen, weil die Karte von damals stammt – Die Karte wurde heute gezeichnet und ist stark vereinfacht.
+  - ✗ Wo nur Christen und wo nur Muslime lebten, mit festen Grenzen dazwischen – Menschen verschiedener Religionen lebten oft im selben Land.
+  - ✓ Wer ungefähr wo herrschte, aber nicht, was jeder Mensch dort glaubte – Herrschaft und Glaube sind zweierlei.
+- Lösung: Wer ungefähr wo herrschte, aber nicht, was jeder Mensch dort glaubte
+- Erklärung: Die Karte zeigt, wer herrschte, aber nicht, was jeder Mensch glaubte.
 - Link: [../?via=tutor#religionen-gemischt](../?via=tutor#religionen-gemischt)
 
 ### Aufgabe mittelmeer-verband
 
-- Aufgabe: Warum verband das Mittelmeer die drei Teile und trennte sie auch?
+- Aufgabe: Zur Zeit der Römer hieß das Mittelmeer „unser Meer“. Was änderte sich danach?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das Meer lag so weit weg, dass niemand es überquerte. – Das Mittelmeer war ein wichtiger Verkehrsweg.
-  - ✓ Schiffe brachten Waren und Ideen, aber auch Heere von Küste zu Küste. – So gab es Handel und Austausch und zugleich Kriege.
-  - ✗ Es gab nur Handel, weil kein Herrscher Kriegsschiffe besaß. – Es gab Flotten und Seekriege.
-  - ✗ Es gab nur Krieg, weil die Religionen jeden Handel verboten. – Handel zwischen den Teilen gab es immer.
-- Lösung: Schiffe brachten Waren und Ideen, aber auch Heere von Küste zu Küste.
-- Erklärung: Das Meer war Weg für Handel, Ideen und Heere zugleich.
+  - ✗ Die Küsten gehörten weiter zu einem Reich, aber alle Menschen wurden Christen. – Das eine Reich rund um das Meer gab es nicht mehr.
+  - ✓ Statt eines Reiches herrschten nun an den Küsten drei verschiedene Mächte. – Lateinisches Europa, Byzanz und die islamische Welt.
+  - ✗ Germanische Könige vereinten nach und nach alle Küsten zu einem neuen Reich. – Germanische Reiche gab es im Westen, nicht an allen Küsten.
+  - ✗ Arabische Heere eroberten alle Küsten, deshalb gehörte das Meer den Kalifen. – Byzanz und das lateinische Europa bestanden weiter.
+- Lösung: Statt eines Reiches herrschten nun an den Küsten drei verschiedene Mächte.
+- Erklärung: Zuerst gehörten alle Küsten zu einem Reich, später herrschten dort verschiedene Mächte.
 - Link: [../?via=tutor#mittelmeer-verband](../?via=tutor#mittelmeer-verband)
 
 ### Aufgabe urteil-belege
@@ -133,11 +135,13 @@ Ein Urteil beginnt mit einer Antwort und nennt dann Gründe. Hier ist eine Antwo
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Jede Religion hat ein eigenes heiliges Buch und glaubt Verschiedenes über Jesus. – Das ist ein Beleg für das Trennende im Glauben.
-  - ✗ Das Mittelmeer gehörte immer zu einem einzigen Reich. – Das stimmt nicht: Nach der Antike gab es drei Teile.
-  - ✓ Alle drei Religionen glauben an einen einzigen Gott und kennen Abraham. – Das ist ein Beleg für das Verbindende.
-  - ✓ Die Mittelmeerwelt zerfiel in drei Teile mit verschiedenen Herrschern. – Das ist ein Beleg für das Trennende in der Herrschaft. Zugleich lebten in jedem Reich Menschen mehrerer Religionen.
-- Lösung: Jede Religion hat ein eigenes heiliges Buch und glaubt Verschiedenes über Jesus.; Alle drei Religionen glauben an einen einzigen Gott und kennen Abraham.; Die Mittelmeerwelt zerfiel in drei Teile mit verschiedenen Herrschern.
-- Erklärung: Die drei ersten Belege stützen die Antwort. Der vierte widerspricht der Karte.
+  - ✓ Alle drei Religionen glauben an einen einzigen Gott und erzählen von Abraham. – Das ist ein Beleg für das Verbindende.
+  - ✗ Die Grenzen der drei Reiche folgten genau den Grenzen der drei Religionen. – Menschen verschiedener Religionen lebten oft im selben Land.
+  - ✓ Die Mittelmeerwelt zerfiel in drei Teile mit verschiedenen Herrschern. – Das ist ein Beleg für das Trennende der Reiche.
+  - ✓ Unter muslimischer Herrschaft lebten auch Christen und Juden. – Das zeigt: In einem Reich lebten Menschen verschiedener Religionen.
+  - ✗ Jede Religion hatte ihr Reich, in dem Andersgläubige nicht leben durften. – Das stimmt nicht: Juden und Christen lebten zum Beispiel unter den Kalifen.
+- Lösung: Jede Religion hat ein eigenes heiliges Buch und glaubt Verschiedenes über Jesus.; Alle drei Religionen glauben an einen einzigen Gott und erzählen von Abraham.; Die Mittelmeerwelt zerfiel in drei Teile mit verschiedenen Herrschern.; Unter muslimischer Herrschaft lebten auch Christen und Juden.
+- Erklärung: Die Antwort braucht Belege für Verbindendes, für Trennendes und für das Zusammenleben in den Reichen. Aussagen, die nicht stimmen, stützen nichts.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
 
 ### Aufgabe urteil-fehlt
@@ -145,10 +149,10 @@ Ein Urteil beginnt mit einer Antwort und nennt dann Gründe. Hier ist eine Antwo
 - Aufgabe: Jemand schreibt: „Juden, Christen und Muslime waren Feinde, weil sie verschiedene Religionen hatten.“ Was fehlt diesem Urteil?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die genauen Jahreszahlen aller Religionen. – Jahreszahlen allein machen ein Urteil nicht ausgewogen.
-  - ✗ Ein Urteil darüber, welche Religion die beste ist. – Die Geschichte bewertet Religionen nicht.
-  - ✗ Eine Zahl über die Größe der Heere. – Das sagt nichts über das Verhältnis der Religionen.
-  - ✓ Belege für Verbindendes, etwa gemeinsame Wurzeln und Zusammenleben. – Ein Urteil braucht Belege für beide Seiten, sonst sieht es nur eine.
-- Lösung: Belege für Verbindendes, etwa gemeinsame Wurzeln und Zusammenleben.
+  - ✗ Jahreszahlen, mit denen man seine Begründung genau prüfen könnte – Jahreszahlen allein machen ein Urteil nicht ausgewogen.
+  - ✗ Eine Angabe, welche der Religionen den Streit zuerst begonnen hat – Das setzt schon voraus, dass alles nur Streit war.
+  - ✓ Der Blick auf das Verbindende, etwa Wurzeln und Zusammenleben – Ein Urteil braucht beide Seiten, sonst sieht es nur eine.
+  - ✗ Der Hinweis, dass alle drei dasselbe über Jesus geglaubt haben – Das stimmt nicht: Über Jesus glauben sie Verschiedenes.
+- Lösung: Der Blick auf das Verbindende, etwa Wurzeln und Zusammenleben
 - Erklärung: Gute Urteile nennen Belege für mehrere Seiten, nicht nur für eine.
 - Link: [../?via=tutor#urteil-fehlt](../?via=tutor#urteil-fehlt)

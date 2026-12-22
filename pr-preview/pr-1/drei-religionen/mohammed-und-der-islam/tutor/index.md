@@ -47,23 +47,31 @@ Wie Mohammed in Arabien den Islam begründete: Offenbarung, Auszug nach Medina, 
 
 **Leitfrage dieses Kapitels: Was verband und was trennte Juden, Christen und Muslime am Mittelmeer?**
 
-Auf dieser Seite beginnst du mit dem Islam. Danach kannst du beschreiben, wie der Islam entstand. Die Seite davor wiederholt nur, was du schon kennst. Der Zeitstrahl zeigt, wo wir sind.
+Auf dieser Seite beginnst du mit dem Islam, der jüngsten der drei Religionen. Danach kannst du beschreiben, wie er entstand.
+
+Wann geschah das? Darauf antwortet der Zeitstrahl.
 
 Interaktiv: Zeitstrahl mit den Epochen Urgeschichte, Antike, Mittelalter und Neuzeit. Hervorgehoben ist der Zeitraum von 570 bis 750. Eingetragen: 622 Auszug nach Medina, 632 Tod Mohammeds, 711 Araber in Spanien, 732 Schlacht bei Poitiers. Davor schon eingetragen: Rom bis 476, Völkerwanderung ab 375.
 
 ### Arabien um 570
 
-In Arabien lebten viele Gruppen, die Stämme. Karawanen brachten Waren durch die Wüste. Mekka war ein wichtiger Handelsort. Dort stand ein Heiligtum, die Kaaba, zu dem viele Menschen pilgerten.
+**Arabien:** Hier lebten die Menschen in vielen Gruppen, den Stämmen. Karawanen brachten Waren durch die Wüste, und deshalb wurde Mekka zu einem wichtigen Handelsort. Außerdem stand dort ein Heiligtum, die Kaaba. Viele Menschen pilgerten dorthin und verehrten dort verschiedene Götter.
 
-Mohammed wurde um 570 in Mekka geboren. Er wurde ein Kaufmann.
+**Mohammed:** Er wurde um 570 in Mekka geboren und arbeitete später als Kaufmann.
 
 ### Der Koran
 
-Muslime glauben: Um 610 empfing Mohammed die ersten Worte Gottes. Sie wurden in einem Buch gesammelt, dem **Koran**. Für Muslime ist der Koran das Wort Gottes. Das Wort „Islam“ bedeutet „Hingabe“ an Gott. Wer sich Gott hingibt, ist ein **Muslim**.
+**Die Offenbarung:** Muslime glauben, dass Mohammed ab etwa 610 Worte Gottes empfing. Sie wurden im **Koran** gesammelt. Für Muslime ist er das Wort Gottes.
 
-Hier siehst du eine Quelle: einen kurzen Text aus dem Koran, in eigener Übersetzung. Eine **Sure** ist ein Abschnitt des Korans.
+**Der Name:** Das Wort „Islam“ bedeutet „Hingabe“ an Gott. Wer sich Gott hingibt, ist ein **Muslim**.
+
+**Ein Blick in den Koran:** Was glauben Muslime über Gott? Darauf antwortet die folgende **Sure**, ein Abschnitt des Korans. Die Tabelle darunter klärt, wer den Text wann und warum weitergab.
 
 Bild: Ein Blatt aus Pergament, blau gefärbt, mit goldener arabischer Schrift in breiten Zeilen. Bildunterschrift: Ein Blatt aus einer Koranhandschrift in kufischer Schrift, Nordafrika, spätes 9. bis frühes 10. Jahrhundert. So wurde der Koran überliefert. Der Text von Sure 112 steht nicht auf diesem Blatt. Denver Art Museum.
+
+**Merke: Überrest oder Tradition?**
+
+Ein **Überrest** ist etwas, das nicht für spätere Leser gemacht wurde, zum Beispiel ein Brief aus dem Alltag. **Tradition** ist etwas, das man absichtlich weitergegeben hat, zum Beispiel eine Chronik. Diese Frage stellst du bei jeder Quelle.
 
 > Sprich: Er ist Gott, der Eine, Gott, der Ewige. Er hat nicht gezeugt und ist nicht gezeugt worden. Und keiner ist ihm gleich.
 >
@@ -71,7 +79,7 @@ Bild: Ein Blatt aus Pergament, blau gefärbt, mit goldener arabischer Schrift in
 
 Quellenkärtchen zu Sure 112:
 - Frage | Antwort
-- Was? | Eine kurze Sure, also ein Abschnitt des Korans.
+- Was? | Eine kurze Sure, also ein Abschnitt des Korans. Gemeint ist: Gott hat kein Kind und keine Eltern.
 - Wer? | Nach dem Glauben der Muslime Gottes Worte, die Mohammed empfing.
 - Wann? | Im 7. Jahrhundert, aufgeschrieben und gesammelt in den Jahrzehnten nach Mohammeds Tod.
 - Für wen? | Für die Gemeinde der Muslime, zum Hören, Beten und Lernen.
@@ -84,17 +92,15 @@ Quellenkärtchen zu Sure 112:
 
 - **Ramadan**: Der Fastenmonat der Muslime.
 
-**Merke: Überrest oder Tradition?**
-
-Ein **Überrest** ist etwas, das nicht für spätere Leser gemacht wurde, zum Beispiel ein Brief aus dem Alltag. **Tradition** ist etwas, das man absichtlich weitergegeben hat, zum Beispiel eine Chronik. Bei jeder Quelle fragst du das auch.
-
 - **Muslim**: Ein Mensch, der dem Islam angehört.
 
 ### Auszug nach Medina
 
-Mohammed predigte, dass es nur einen Gott gibt. Viele mächtige Männer in Mekka waren dagegen. 622 zog Mohammed mit seinen Anhängern nach Medina. Dieser Auszug heißt **Hidschra**. Die Muslime zählen ihre Jahre ab 622. 630 kam Mohammed als Anführer nach Mekka zurück. 632 starb er in Medina.
+**Streit in Mekka:** Mohammed predigte, dass es nur einen Gott gibt. Manche Menschen überzeugte seine Botschaft: von dem einen Gott und von Gerechtigkeit für Arme und Waisen. Viele mächtige Männer in Mekka waren dagegen. Sie fürchteten um ihr Ansehen und ihren Einfluss, denn die Götter an der Kaaba zogen Pilger und Händler an. Deshalb wurden Mohammed und seine Anhänger bedrängt.
 
-Fünf Pflichten prägen das Leben der Muslime, die **fünf Säulen**: das Glaubensbekenntnis, das Gebet fünfmal am Tag, das Almosen für Arme, das Fasten im Monat Ramadan und die Pilgerfahrt nach Mekka.
+**Die Hidschra:** Weil sie in Mekka nicht sicher waren, zogen sie 622 nach Medina. Dieser Auszug heißt **Hidschra**. In Medina konnten die Muslime erstmals eine eigene Gemeinschaft mit eigener Ordnung aufbauen, und darum zählen sie ihre Jahre ab 622. 630 kehrte Mohammed als Anführer nach Mekka zurück. 632 starb er in Medina.
+
+**Die fünf Säulen:** Fünf Pflichten prägen bis heute das Leben der Muslime, die **fünf Säulen**: das Glaubensbekenntnis, das Gebet fünfmal am Tag, das Almosen für Arme, das Fasten im Monat Ramadan und die Pilgerfahrt nach Mekka.
 
 - **Hidschra**: Der Auszug Mohammeds und seiner Anhänger von Mekka nach Medina im Jahr 622. Mit ihm beginnt die islamische Zeitrechnung.
 
@@ -111,6 +117,8 @@ Fünf Pflichten prägen das Leben der Muslime, die **fünf Säulen**: das Glaube
 - Aufgabe `hidschra-grund` (unten)
 
 - Aufgabe `mohammed-gottes-sohn` (unten)
+
+- Aufgabe `mekka-streit` (unten)
 
 ### Aufgabe sure112-deutung
 
@@ -130,11 +138,11 @@ Fünf Pflichten prägen das Leben der Muslime, die **fünf Säulen**: das Glaube
 - Aufgabe: Was ist der Koran nach dem Glauben der Muslime?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Eine Sammlung von Gebeten der Gelehrten von Medina. – Er gilt nicht als Werk von Gelehrten.
-  - ✓ Das Wort Gottes, das Mohammed empfing. – Darum behandeln Muslime den Koran mit großer Achtung.
-  - ✗ Eine Lebensbeschreibung Mohammeds von seinen Schülern. – Der Koran ist keine Lebensbeschreibung.
-  - ✗ Ein Gesetzbuch, das der erste Kalif verfasste. – Der Koran gilt nicht als Werk eines Kalifen.
-- Lösung: Das Wort Gottes, das Mohammed empfing.
+  - ✗ Die Worte Mohammeds, mit denen er seinen Anhängern das Leben erklärte – Für Muslime stammen die Worte im Koran von Gott, nicht von Mohammed.
+  - ✗ Ein Bericht seiner Anhänger über Mohammeds Leben in Mekka und Medina – Der Koran ist keine Lebensbeschreibung.
+  - ✓ Das Wort Gottes, das Mohammed empfing und das dann gesammelt wurde – Weil er für sie Gottes Wort ist, behandeln Muslime den Koran mit großer Achtung.
+  - ✗ Eine Sammlung von Gesetzen, die die Kalifen für ihr Reich verfasst haben – Der Koran gilt nicht als Werk eines Kalifen.
+- Lösung: Das Wort Gottes, das Mohammed empfing und das dann gesammelt wurde
 - Erklärung: Für Muslime ist der Koran das Wort Gottes, nicht das Werk eines Menschen.
 - Link: [../?via=tutor#koran-was](../?via=tutor#koran-was)
 
@@ -142,8 +150,8 @@ Fünf Pflichten prägen das Leben der Muslime, die **fünf Säulen**: das Glaube
 
 - Aufgabe: Ordne jede der fünf Säulen ihrer Bedeutung zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Glaubensbekenntnis – Bekennen: Es gibt nur einen Gott, und Mohammed ist sein Gesandter; Gebet – Fünfmal am Tag zu Gott beten; Fasten – Im Monat Ramadan tagsüber nichts essen und trinken; Almosen – Einen Teil des Besitzes an Arme geben; Pilgerfahrt – Einmal im Leben nach Mekka reisen, wenn man kann
-- Erklärung: Die fünf Säulen verbinden alle Muslime. Die erste Säule, das Glaubensbekenntnis, sagt: Es gibt nur einen Gott, und Mohammed ist sein Gesandter.
+- Lösung: Glaubensbekenntnis – Aussprechen, dass Gott einer und Mohammed sein Gesandter ist; Gebet – Sich fünfmal am Tag an Gott wenden; Fasten – Im Ramadan tagsüber auf Essen und Trinken verzichten; Almosen – Einen Teil des Besitzes an Bedürftige abgeben; Pilgerfahrt – Einmal im Leben zur Kaaba reisen, wenn man kann
+- Erklärung: Die fünf Säulen verbinden Muslime. Die erste, das Glaubensbekenntnis, sagt: Es gibt nur einen Gott, und Mohammed ist sein Gesandter.
 - Link: [../?via=tutor#saeulen](../?via=tutor#saeulen)
 
 ### Aufgabe hidschra-grund
@@ -151,12 +159,12 @@ Fünf Pflichten prägen das Leben der Muslime, die **fünf Säulen**: das Glaube
 - Aufgabe: Die islamische Zeitrechnung beginnt mit dem Jahr 622. Warum gerade mit diesem Jahr?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ In diesem Jahr eroberten die Muslime Mekka. – Mekka kam erst 630 dazu.
-  - ✓ Mit dem Auszug nach Medina begann die erste Gemeinde der Muslime. – Dort konnten die Muslime als Gemeinde leben.
-  - ✗ In diesem Jahr wurde Mohammed geboren. – Mohammed wurde um 570 geboren.
-  - ✗ In diesem Jahr war der Koran fertig aufgeschrieben. – Das geschah erst nach Mohammeds Tod.
-- Lösung: Mit dem Auszug nach Medina begann die erste Gemeinde der Muslime.
-- Erklärung: Die Hidschra gilt als Anfang der muslimischen Gemeinde und der Zeitrechnung.
+  - ✗ In diesem Jahr kehrte Mohammed als Anführer in seine Stadt Mekka zurück. – Das geschah erst 630.
+  - ✓ In Medina konnten die Muslime erstmals eine eigene Gemeinschaft aufbauen. – Dort lebten sie als Gemeinschaft mit eigener Ordnung.
+  - ✗ In diesem Jahr empfing Mohammed nach dem Glauben erstmals Worte Gottes. – Das war nach dem Glauben der Muslime schon um 610.
+  - ✗ In diesem Jahr starb Mohammed, und die ersten Kalifen übernahmen die Führung. – Mohammed starb erst 632.
+- Lösung: In Medina konnten die Muslime erstmals eine eigene Gemeinschaft aufbauen.
+- Erklärung: Mit der Hidschra begann diese Gemeinschaft in Medina, deshalb beginnt mit ihr auch die Zeitrechnung.
 - Link: [../?via=tutor#hidschra-grund](../?via=tutor#hidschra-grund)
 
 ### Aufgabe mohammed-gottes-sohn
@@ -166,3 +174,16 @@ Fünf Pflichten prägen das Leben der Muslime, die **fünf Säulen**: das Glaube
 - Lösung: Die Aussage stimmt nicht.
 - Erklärung: Falsch. Muslime glauben an einen einzigen Gott. Mohammed ist für sie ein Mensch und ein Prophet, der letzte in einer Reihe von Propheten.
 - Link: [../?via=tutor#mohammed-gottes-sohn](../?via=tutor#mohammed-gottes-sohn)
+
+### Aufgabe mekka-streit
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage in Mekka war, als Mohammed predigte, und was die Menschen dazu brachte, für oder gegen ihn zu sein.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Ich habe beschrieben, dass Mekka ein Handelsort mit der Kaaba war, zu der viele Menschen pilgerten. Quelle: [/drei-religionen/mohammed-und-der-islam/#arabien](../../../drei-religionen/mohammed-und-der-islam/#arabien)
+  - P2 (Inhalt) Ich habe erklärt, dass Mohammeds Botschaft vom einen Gott und von Gerechtigkeit für Arme und Waisen Anhänger überzeugte. Quelle: [/drei-religionen/mohammed-und-der-islam/#medina](../../../drei-religionen/mohammed-und-der-islam/#medina)
+  - P3 (Inhalt) Ich habe erklärt, dass mächtige Männer gegen ihn waren, weil sie um Ansehen und Einfluss fürchteten. Quelle: [/drei-religionen/mohammed-und-der-islam/#medina](../../../drei-religionen/mohammed-und-der-islam/#medina)
+  - P4 (Inhalt) Ich habe genannt, dass Mohammed und seine Anhänger deshalb nach Medina zogen. Quelle: [/drei-religionen/mohammed-und-der-islam/#medina](../../../drei-religionen/mohammed-und-der-islam/#medina)
+- Musterantwort: Mekka war ein wichtiger Handelsort. Viele Menschen pilgerten zur Kaaba und verehrten dort verschiedene Götter. Mohammed predigte, dass es nur einen Gott gibt und dass man zu Armen und Waisen gerecht sein soll. Diese Botschaft überzeugte manche, und sie wurden seine Anhänger. Viele mächtige Männer waren dagegen, weil sie um ihr Ansehen und ihren Einfluss fürchteten. Sie bedrängten die Muslime. Deshalb zogen Mohammed und seine Anhänger 622 nach Medina.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#mekka-streit](../?via=tutor#mekka-streit)

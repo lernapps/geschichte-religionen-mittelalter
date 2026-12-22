@@ -47,31 +47,37 @@ Welche Rolle der christliche Glaube und die Kirche im Alltag der Menschen im Mit
 
 **Leitfrage dieses Kapitels: Waren Christen und Muslime im Mittelalter nur Gegner?**
 
-Um das zu beantworten, brauchst du zuerst die Sicht der lateinischen Christen. Auf dieser Seite lernst du, welche Rolle Glaube und Kirche in ihrem Leben spielten. Der Zeitstrahl zeigt, wo wir sind. Die Seiten davor sind in Kapitel 1.
+Die Antwort braucht mehrere Schritte. Zuerst musst du die Christen im lateinischen Europa verstehen. So heißen die Länder im Westen und in der Mitte Europas, in denen die Kirche Latein sprach. Deshalb geht es auf dieser Seite darum, welche Rolle Glaube und Kirche in ihrem Leben spielten.
+
+Der Zeitstrahl beantwortet die Frage: Wann spielt dieses Kapitel? Die Zeit davor kennst du aus Kapitel 1.
 
 Interaktiv: Zeitstrahl mit den Epochen. Hervorgehoben ist der Zeitraum von 1000 bis 1453. Eingetragen: 1095 Aufruf zum ersten Kreuzzug, 1099 Eroberung Jerusalems, 1204 Plünderung Konstantinopels, 1291 Fall von Akkon, 1453 Eroberung Konstantinopels durch die Osmanen. Davor schon eingetragen: Rom bis 476, Drei Religionen am Mittelmeer um 750.
 
 ### Die Kirche im Alltag
 
-Im lateinischen Europa gehörten fast alle Menschen zur Kirche. Sie stand in jedem Dorf, oft in der Mitte. Dort wurden Kinder getauft, Paare getraut und Tote beerdigt. Am Sonntag gingen die Menschen zur Messe. Die Messe war lateinisch, die Predigt hielt der Pfarrer meist in der eigenen Sprache.
+Fast alle Menschen im lateinischen Europa gehörten zur Kirche. Deshalb stand in vielen Dörfern eine Kirche, oft in der Mitte. Dort wurden Kinder getauft, Paare getraut und Tote beerdigt. Am Sonntag gingen die Menschen zur Messe. Die Messe war lateinisch, doch die Predigt hielt der Pfarrer meist in der Sprache der Leute.
 
-Die Menschen glaubten, dass Gott ihr Leben lenkt. Sie hofften auf den Himmel und fürchteten die Hölle. Heilige und Reliquien, also Überreste von Heiligen, sollten helfen. Viele gingen auf **Pilgerfahrt**, zum Beispiel nach Rom, nach Santiago de Compostela oder nach Jerusalem.
+Der Glaube war den Menschen wichtig, weil sie überzeugt waren, dass Gott ihr Leben lenkt. Sie hofften auf den Himmel und fürchteten die Hölle. Deshalb baten sie die Heiligen um Hilfe und verehrten Reliquien, also Überreste von Heiligen. Viele gingen auf **Pilgerfahrt**, zum Beispiel nach Rom, nach Santiago de Compostela oder nach Jerusalem. Sie hofften, dort Gott näher zu sein und Vergebung zu finden.
 
-Die Kirche forderte auch etwas: den **Zehnten**, also den zehnten Teil der Ernte. Sie half aber auch Armen und Kranken in Klöstern und Spitälern. An der Spitze stand der **Papst** in Rom.
+Die Kirche forderte auch etwas von den Menschen: den **Zehnten**, also den zehnten Teil der Ernte. Damit wurden unter anderem Priester und Kirchen bezahlt. Die Kirche half aber auch Armen und Kranken in Klöstern und Spitälern, weil Christen das als ihre Pflicht ansahen.
+
+An der Spitze der Kirche stand der **Papst** in Rom.
+
+**Westen und Osten:** Nicht alle Christen folgten dem Papst. In Byzanz, dem Oströmischen Reich, gab es die orthodoxe Kirche. Dort betete man meist auf Griechisch, und an der Spitze stand der Patriarch von Konstantinopel. 1054 begann die Spaltung zwischen den beiden Kirchen.
 
 - **Pilgerfahrt**: Eine Reise zu einem heiligen Ort, aus Glauben und um zu beten.
 
 - **Papst**: Das Oberhaupt der Kirche im lateinischen Europa. Er sitzt in Rom.
 
-### Was die Menschen sprachen
+### Was die Christen beteten
 
-Ein Text, den Christen bei der Taufe und im Gebet sprachen, ist das Apostolische Glaubensbekenntnis. Es fasst zusammen, was sie glaubten.
+Was genau glaubten die Christen? Eine Antwort gibt das Apostolische Glaubensbekenntnis. Christen sprachen diesen Text bei der Taufe und im Gebet. Er fasst ihren Glauben zusammen.
 
 > Ich glaube an Gott, den Vater, den Allmächtigen, den Schöpfer des Himmels und der Erde, und an Jesus Christus, seinen einzigen Sohn, unseren Herrn.
 >
 > – Apostolisches Glaubensbekenntnis, Anfang des Textes, Frühchristlich, die heutige Form etwa 8. Jahrhundert
 
-Quellenkärtchen zum Glaubensbekenntnis:
+Quellenkärtchen zum Glaubensbekenntnis: Woher kommt der Text und wozu diente er?:
 - Frage | Antwort
 - Was? | Ein Glaubenstext, hier der Anfang.
 - Wer? | Entstanden in der frühen Kirche, keinem einzelnen Autor zuzuschreiben.
@@ -96,7 +102,7 @@ Quellenkärtchen zum Glaubensbekenntnis:
 
 - Aufgabe: Ordne jeden Begriff aus dem Leben der Kirche seiner Bedeutung zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Zehnter – Abgabe von einem Zehntel der Ernte; Pilgerfahrt – Reise zu einem heiligen Ort aus Glauben; Ablass – Erlass von Strafen für Sünden; Reliquie – Überrest eines Heiligen
+- Lösung: Zehnter – Abgabe von einem Zehntel der Ernte; Pilgerfahrt – Reise zu einem heiligen Ort aus Glauben; Messe – Gottesdienst, zu dem man am Sonntag ging; Reliquie – Überrest eines Heiligen
 - Erklärung: Diese Begriffe prägten das Leben der Menschen mit der Kirche.
 - Link: [../?via=tutor#kirche-begriffe](../?via=tutor#kirche-begriffe)
 
@@ -105,12 +111,12 @@ Quellenkärtchen zum Glaubensbekenntnis:
 - Aufgabe: Welche Rolle spielte die Kirche im Alltag? Wähle alle richtigen aus.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie ließ alle Kinder im Dorf lesen und schreiben lernen. – Lesen und Schreiben konnten nur wenige, meist Geistliche.
+  - ✗ Sie brachte allen Kindern im Dorf Lesen und Schreiben bei. – Lesen und Schreiben konnten nur wenige, meist Geistliche.
   - ✓ Sie feierte Taufe, Hochzeit und Beerdigung. – Das gehörte zum Alltag fast aller Menschen.
   - ✓ Sie sammelte den Zehnten von der Ernte. – Das war eine Abgabe, die Bauern leisten mussten.
   - ✓ Sie half Armen und Kranken in Klöstern und Spitälern. – Dort gab es Pflege und Essen.
 - Lösung: Sie feierte Taufe, Hochzeit und Beerdigung.; Sie sammelte den Zehnten von der Ernte.; Sie half Armen und Kranken in Klöstern und Spitälern.
-- Erklärung: Die Kirche war mehr als ein Gebäude: Sie prägte Feste, Abgaben und Hilfe.
+- Erklärung: Die Kirche war mehr als ein Gebäude: Sie prägte Feste und Abgaben und half Menschen in Not.
 - Link: [../?via=tutor#kirche-rollen](../?via=tutor#kirche-rollen)
 
 ### Aufgabe zehnt
@@ -126,15 +132,15 @@ Quellenkärtchen zum Glaubensbekenntnis:
 
 ### Aufgabe west-ost
 
-- Aufgabe: Welcher Unterschied bestand um das Jahr 1000 zwischen den Christen im Westen und im Osten?
+- Aufgabe: Welcher Unterschied bestand um das Jahr 1100 zwischen den Christen im Westen und im Osten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Im Osten gehörten die Christen zur Kirche der Kalifen. – Die Kalifen führten keine christliche Kirche.
-  - ✗ Im Westen feierte man Weihnachten, im Osten gab es es nicht. – Beide Kirchen kennen Weihnachten und Ostern.
-  - ✓ Im Westen führte der Papst die Kirche, im Osten gab es eine eigene Kirche. – Die orthodoxe Kirche erkannte den Papst nicht als Oberhaupt an.
-  - ✗ Im Westen sprach man in der Kirche Griechisch, im Osten Latein. – Es war umgekehrt: Im Westen Latein, im Osten Griechisch.
-- Lösung: Im Westen führte der Papst die Kirche, im Osten gab es eine eigene Kirche.
-- Erklärung: Die Kirchen im Westen und Osten hatten verschiedene Leitung und Sprache.
+  - ✗ Im Westen führte der Papst die Kirche, im Osten führte der Kalif auch die Christen. – Die Kalifen führten keine christliche Kirche.
+  - ✗ Im Westen feierte man Weihnachten, im Osten feierte man stattdessen nur Ostern. – Beide Kirchen kennen Weihnachten und Ostern.
+  - ✓ Im Westen führte der Papst die Kirche, im Osten erkannte man ihn nicht als Oberhaupt an. – Die orthodoxe Kirche hatte eine eigene Leitung.
+  - ✗ Im Westen betete man in der Kirche auf Griechisch, im Osten betete man auf Latein. – Es war umgekehrt: im Westen Latein, im Osten Griechisch.
+- Lösung: Im Westen führte der Papst die Kirche, im Osten erkannte man ihn nicht als Oberhaupt an.
+- Erklärung: Die Kirchen im Westen und im Osten hatten verschiedene Oberhäupter und verschiedene Sprachen.
 - Link: [../?via=tutor#west-ost](../?via=tutor#west-ost)
 
 ### Aufgabe orthodox-papst
@@ -142,5 +148,5 @@ Quellenkärtchen zum Glaubensbekenntnis:
 - Aufgabe: Die orthodoxe Kirche in Konstantinopel erkannte den Papst in Rom als ihr Oberhaupt an.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Falsch. Die Kirchen gingen getrennte Wege. 1054 begann die Spaltung.
+- Erklärung: Falsch. Die orthodoxe Kirche hatte eine eigene Leitung. 1054 begann die Spaltung zwischen den beiden Kirchen.
 - Link: [../?via=tutor#orthodox-papst](../?via=tutor#orthodox-papst)

@@ -47,23 +47,31 @@ How Mohammed founded Islam in Arabia: revelation, the move to Medina, the Koran 
 
 **Key question of this chapter: What connected and what separated Jews, Christians and Muslims around the Mediterranean?**
 
-On this page you begin with Islam. Afterwards you can describe how Islam began. The page before only repeated what you already know. The timeline shows where we are.
+On this page you begin with Islam, the youngest of the three religions. Afterwards you can describe how it began.
+
+When did this happen? The timeline answers this.
 
 Interactive: Timeline with the epochs prehistory, ancient times, Middle Ages and modern times. The span from 570 to 750 is highlighted. Marked: 622 move to Medina, 632 death of Mohammed, 711 Arab armies in Spain, 732 Battle of Poitiers. Marked before: Rome until 476, Migration Period from 375.
 
 ### Arabia about 570
 
-Many groups lived in Arabia, the tribes. Caravans brought goods through the desert. Mecca was an important trading town. A shrine stood there, the Kaaba, and many people made pilgrimages to it.
+**Arabia:** People here lived in many groups, the tribes. Caravans brought goods through the desert, and so Mecca became an important trading town. There was also a shrine there, the Kaaba. Many people made pilgrimages to it and worshipped various gods there.
 
-Mohammed was born in Mecca around 570. He became a merchant.
+**Mohammed:** He was born in Mecca around 570 and later worked as a merchant.
 
 ### The Koran
 
-Muslims believe: around 610 Mohammed received the first words of God. They were collected in a book, the **Koran**. For Muslims the Koran is the word of God. The word “Islam” means “surrender” to God. Someone who surrenders to God is a **Muslim**.
+**The revelation:** Muslims believe that from about 610 Mohammed received words of God. They were collected in the **Koran**. For Muslims it is the word of God.
 
-Here is a source: a short text from the Koran, in our own translation.
+**The name:** The word “Islam” means “surrender” to God. Someone who surrenders to God is a **Muslim**.
+
+**A look into the Koran:** What do Muslims believe about God? The following **sura**, a section of the Koran, answers this. The table below it explains who passed the text on, when and why.
 
 Picture: A leaf of parchment, dyed blue, with golden Arabic writing in wide lines. Caption: A leaf from a Koran manuscript in Kufic script, North Africa, late 9th to early 10th century. This is how the Koran was handed down. The text of sura 112 is not on this leaf. Denver Art Museum.
+
+**Remember: Remnant or tradition?**
+
+A **remnant** is something that was not made for later readers, for example a letter from daily life. **Tradition** is something that was passed on on purpose, for example a chronicle. You ask this question about every source.
 
 > Say: He is God, the One, God, the Eternal. He has not begotten and has not been begotten. And none is like Him.
 >
@@ -71,12 +79,12 @@ Picture: A leaf of parchment, dyed blue, with golden Arabic writing in wide line
 
 Source card for sura 112:
 - Question | Answer
-- What? | A short sura, that is, a section of the Koran.
+- What? | A short sura, that is, a section of the Koran. The meaning is: God has no child and no parents.
 - Who? | According to Muslim belief, the words of God that Mohammed received.
 - When? | In the 7th century, written down and collected in the decades after Mohammed’s death.
 - For whom? | For the community of Muslims, to listen to, pray and learn.
 - Why? | It says in a few words what Muslims believe about God: He is one.
-- Remains or tradition? | Tradition: a handed-down text. The oldest surviving manuscripts date from the 7th and 8th centuries.
+- Remnant or tradition? | Tradition: a handed-down text. The oldest surviving manuscripts date from the 7th and 8th centuries.
 
 - **Koran**: The holy book of Islam. For Muslims it is the word of God.
 
@@ -84,17 +92,15 @@ Source card for sura 112:
 
 - **Ramadan**: The month of fasting of the Muslims.
 
-**Remember: Remains or tradition?**
-
-A **remain** is something that was not made for later readers, for example a letter from daily life. **Tradition** is something that was passed on on purpose, for example a chronicle. For every source you ask this question as well.
-
 - **Muslim**: A person who belongs to Islam.
 
 ### The move to Medina
 
-Mohammed preached that there is only one God. Many powerful men in Mecca were against this. In 622 Mohammed moved to Medina with his followers. This move is called the **Hijra**. Muslims count their years from 622. In 630 Mohammed came back to Mecca as a leader. In 632 he died in Medina.
+**Conflict in Mecca:** Mohammed preached that there is only one God. Some people were convinced by his message of the one God and of justice for the poor and for orphans. Many powerful men in Mecca were against it. They feared for their reputation and influence, because the gods at the Kaaba drew pilgrims and traders. That is why Mohammed and his followers were put under pressure.
 
-Five duties shape the life of Muslims, the **five pillars**: the declaration of faith, prayer five times a day, giving alms to the poor, fasting in the month of Ramadan and the pilgrimage to Mecca.
+**The Hijra:** Because they were not safe in Mecca, they moved to Medina in 622. This move is called the **Hijra**. In Medina the Muslims could for the first time build a community of their own with its own rules, and so they count their years from 622. In 630 Mohammed came back to Mecca as a leader. In 632 he died in Medina.
+
+**The five pillars:** To this day five duties shape the life of Muslims, the **five pillars**: the declaration of faith, prayer five times a day, giving alms to the poor, fasting in the month of Ramadan and the pilgrimage to Mecca.
 
 - **Hijra**: The move of Mohammed and his followers from Mecca to Medina in 622. The Islamic calendar begins with it.
 
@@ -111,6 +117,8 @@ Five duties shape the life of Muslims, the **five pillars**: the declaration of 
 - Exercise `hidschra-grund` (below)
 
 - Exercise `mohammed-gottes-sohn` (below)
+
+- Exercise `mekka-streit` (below)
 
 ### Exercise sure112-deutung
 
@@ -130,11 +138,11 @@ Five duties shape the life of Muslims, the **five pillars**: the declaration of 
 - Task: What is the Koran according to Muslim belief?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ A collection of prayers by the scholars of Medina. – It is not regarded as the work of scholars.
-  - ✓ The word of God that Mohammed received. – That is why Muslims treat the Koran with great respect.
-  - ✗ A biography of Mohammed by his pupils. – The Koran is not a biography.
-  - ✗ A law book written by the first caliph. – The Koran is not regarded as the work of a caliph.
-- Solution: The word of God that Mohammed received.
+  - ✗ The words of Mohammed, with which he explained life to his followers – For Muslims the words in the Koran come from God, not from Mohammed.
+  - ✗ An account by his followers of Mohammed’s life in Mecca and Medina – The Koran is not a biography.
+  - ✓ The word of God that Mohammed received and that was then collected – Because for them it is God’s word, Muslims treat the Koran with great respect.
+  - ✗ A collection of laws that the caliphs wrote for their empire – The Koran is not regarded as the work of a caliph.
+- Solution: The word of God that Mohammed received and that was then collected
 - Explanation: For Muslims the Koran is the word of God, not the work of a human being.
 - Link: [../?via=tutor#koran-was](../?via=tutor#koran-was)
 
@@ -142,8 +150,8 @@ Five duties shape the life of Muslims, the **five pillars**: the declaration of 
 
 - Task: Match each of the five pillars to its meaning.
 - Answer format: match each item on the left with one on the right
-- Solution: Declaration of faith – Declaring: there is only one God, and Mohammed is his messenger; Prayer – Praying to God five times a day; Fasting – Not eating or drinking during the day in the month of Ramadan; Alms – Giving part of one’s wealth to the poor; Pilgrimage – Travelling to Mecca once in a lifetime, if one can
-- Explanation: The five pillars connect all Muslims. The first pillar, the declaration of faith, says: there is only one God, and Mohammed is his messenger.
+- Solution: Declaration of faith – Saying that God is one and Mohammed is his messenger; Prayer – Turning to God five times a day; Fasting – Going without food and drink during the day in Ramadan; Alms – Giving part of one’s wealth to people in need; Pilgrimage – Travelling to the Kaaba once in a lifetime, if one can
+- Explanation: The five pillars connect Muslims. The first, the declaration of faith, says: there is only one God, and Mohammed is his messenger.
 - Link: [../?via=tutor#saeulen](../?via=tutor#saeulen)
 
 ### Exercise hidschra-grund
@@ -151,12 +159,12 @@ Five duties shape the life of Muslims, the **five pillars**: the declaration of 
 - Task: The Islamic calendar begins with the year 622. Why with this year?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ In this year the Muslims conquered Mecca. – Mecca came only in 630.
-  - ✓ With the move to Medina the first community of Muslims began. – There the Muslims could live as a community.
-  - ✗ Mohammed was born in this year. – Mohammed was born around 570.
-  - ✗ In this year the Koran was completely written down. – That happened only after Mohammed’s death.
-- Solution: With the move to Medina the first community of Muslims began.
-- Explanation: The Hijra counts as the beginning of the Muslim community and of the calendar.
+  - ✗ In this year Mohammed returned as a leader to his city of Mecca. – That happened only in 630.
+  - ✓ In Medina the Muslims could for the first time build their own community. – There they lived as a community with its own rules.
+  - ✗ In this year, as Muslims believe, Mohammed first received words of God. – According to Muslim belief that was already around 610.
+  - ✗ In this year Mohammed died and the first caliphs took over the leadership. – Mohammed died only in 632.
+- Solution: In Medina the Muslims could for the first time build their own community.
+- Explanation: This community began in Medina with the Hijra, so the calendar begins with it, too.
 - Link: [../?via=tutor#hidschra-grund](../?via=tutor#hidschra-grund)
 
 ### Exercise mohammed-gottes-sohn
@@ -166,3 +174,16 @@ Five duties shape the life of Muslims, the **five pillars**: the declaration of 
 - Solution: The statement is false.
 - Explanation: False. Muslims believe in one single God. For them Mohammed is a human being and a prophet, the last in a line of prophets.
 - Link: [../?via=tutor#mohammed-gottes-sohn](../?via=tutor#mohammed-gottes-sohn)
+
+### Exercise mekka-streit
+
+- Task: Describe in your own words what the situation in Mecca was like when Mohammed preached, and what made people support him or oppose him.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) I have described that Mecca was a trading town with the Kaaba, to which many people made pilgrimages. Source: [/drei-religionen/mohammed-und-der-islam/#arabien](../../../drei-religionen/mohammed-und-der-islam/#arabien)
+  - P2 (content) I have explained that Mohammed’s message of the one God and of justice for the poor and orphans convinced followers. Source: [/drei-religionen/mohammed-und-der-islam/#medina](../../../drei-religionen/mohammed-und-der-islam/#medina)
+  - P3 (content) I have explained that powerful men opposed him because they feared for their reputation and influence. Source: [/drei-religionen/mohammed-und-der-islam/#medina](../../../drei-religionen/mohammed-und-der-islam/#medina)
+  - P4 (content) I have said that this is why Mohammed and his followers moved to Medina. Source: [/drei-religionen/mohammed-und-der-islam/#medina](../../../drei-religionen/mohammed-und-der-islam/#medina)
+- Model answer: Mecca was an important trading town. Many people made pilgrimages to the Kaaba and worshipped various gods there. Mohammed preached that there is only one God and that people should be just to the poor and to orphans. This message convinced some, and they became his followers. Many powerful men were against him because they feared for their reputation and influence. They put the Muslims under pressure. That is why Mohammed and his followers moved to Medina in 622.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#mekka-streit](../?via=tutor#mekka-streit)

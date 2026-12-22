@@ -45,17 +45,19 @@ How the Mediterranean world after ancient times split into Latin Europe, Byzanti
 
 ### The map in three colours
 
-In Roman times the Mediterranean was “our sea”, because all the lands around it belonged to the Roman Empire. That changed. Switch the map between “About 600” and “About 750”. Look at the three patterns. Afterwards you can explain how the Mediterranean world split into three parts. You will see this map again and again in this explainer.
+In Roman times the Mediterranean was called “our sea”, because all the lands around it belonged to the Roman Empire. That changed: Germanic kingdoms arose in the West, and later Arab armies conquered the South.
+
+The map answers this question: Who ruled around the Mediterranean about 600 and about 750? Switch between “About 600” and “About 750” and look at the patterns. Afterwards you can explain why the Mediterranean world split into three parts.
 
 Interactive: Map of the Mediterranean world about 600 and about 750. About 750 there are three parts: Latin Europe in the north and west, Byzantium with Constantinople in Anatolia, Greece and southern Italy, and the Islamic world from the Atlantic to Central Asia.
 
 ### The three parts
 
-**Latin Europe:** After 476 Germanic kings ruled in the West, later mostly the Franks. The church in Rome, with the pope at its head, held people together. The language of the church was Latin.
+**Latin Europe:** After 476 Germanic kings ruled in the West, later mostly the Franks. This is the name for the areas where the church spoke Latin. Because there was no longer a common empire there, it was mainly the church in Rome, with the pope at its head, that joined people together.
 
-**Byzantium:** The Eastern Roman Empire with its capital Constantinople. People spoke Greek here. The emperor ruled. The church there is later called Orthodox.
+**Byzantium:** This is the name for the Eastern Roman Empire with its capital Constantinople, which stayed on after 476. An emperor ruled here, and people spoke Greek. The church there is later called Orthodox.
 
-**The Islamic world:** From the 7th century the caliphs ruled, first from Medina and Damascus and later from Baghdad. The language of the Koran is Arabic. The empire joined many peoples.
+**The Islamic world:** From the 7th century the caliphs ruled here, first from Medina and Damascus and later from Baghdad. Many peoples lived in their empire. Arabic, the language of the Koran and of the rulers, gradually spread.
 
 - **Orthodox church**: The Christian church in the East, centred on Constantinople. It is separate from the church of the pope.
 
@@ -63,7 +65,7 @@ Interactive: Map of the Mediterranean world about 600 and about 750. About 750 t
 
 **Remember: Remember**
 
-The map is a **representation** made today, much simplified. Borders were not so clear back then. People of different religions often lived in the same country.
+The map was drawn today and is much simplified. Back then borders were not as clear as on the map. Also, people of different religions often lived in the same country.
 
 ### Practice
 
@@ -79,7 +81,7 @@ The map is a **representation** made today, much simplified. Borders were not so
 
 **Key question: What connected and what separated Jews, Christians and Muslims around the Mediterranean?**
 
-A judgement begins with an answer and then gives reasons. Here is an answer: **They were connected by many shared roots, but faith and empires separated them. The borders of the empires did not follow the religions.** Check which pieces of evidence support this answer.
+A judgement begins with an answer and then backs it up with evidence. One possible answer is: **Shared roots connected them, their different beliefs separated them. Their empires separated them. But in every empire people of other religions lived, too.** Check which pieces of evidence support this answer.
 
 - Exercise `urteil-belege` (below)
 
@@ -87,10 +89,10 @@ A judgement begins with an answer and then gives reasons. Here is an answer: **T
 
 ### Exercise drei-teile
 
-- Task: Which city and which language belong to which part of the Mediterranean world?
+- Task: Which feature belongs to which part of the Mediterranean world?
 - Answer format: match each item on the left with one on the right
-- Solution: Latin Europe – Rome and Latin; Byzantium – Constantinople and Greek; Islamic world – Damascus or Baghdad and Arabic
-- Explanation: City and language belong to a part. This is how you can tell the parts apart.
+- Solution: Latin Europe – Germanic kings ruled, and the church of the pope joined the people; Byzantium – The Roman Empire lived on here with an emperor; Islamic world – Successors of Mohammed ruled over many peoples
+- Explanation: The parts differ in who ruled and what joined the people.
 - Link: [../?via=tutor#drei-teile](../?via=tutor#drei-teile)
 
 ### Exercise zerfall-reihenfolge
@@ -103,28 +105,28 @@ A judgement begins with an answer and then gives reasons. Here is an answer: **T
 
 ### Exercise religionen-gemischt
 
-- Task: Which statement about the three parts of the Mediterranean world about 750 is right?
+- Task: What can you read from the map “About 750”?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ In each part all people belonged to the same religion. – That was nowhere so.
-  - ✗ The borders of the parts followed exactly the borders of the religions. – The empires and the religions did not coincide.
-  - ✗ Muslims lived only in the south and Christians only in the north. – Christians also lived in the East and under Muslim rule.
-  - ✓ In each part there also lived people of other religions. – For example Jews in all parts and Christians under Muslim rule.
-- Solution: In each part there also lived people of other religions.
-- Explanation: The map shows rule, not the religion of each person.
+  - ✗ What people believed, but not which rulers governed them – The map shows rule, not belief.
+  - ✗ Where the borders ran exactly, because the map dates from that time – The map was drawn today and is much simplified.
+  - ✗ Where only Christians and only Muslims lived, with fixed borders between – People of different religions often lived in the same country.
+  - ✓ Who ruled roughly where, but not what each person there believed – Rule and belief are two different things.
+- Solution: Who ruled roughly where, but not what each person there believed
+- Explanation: The map shows who ruled, but not what each person believed.
 - Link: [../?via=tutor#religionen-gemischt](../?via=tutor#religionen-gemischt)
 
 ### Exercise mittelmeer-verband
 
-- Task: Why did the Mediterranean connect the three parts and also separate them?
+- Task: In Roman times the Mediterranean was called “our sea”. What changed afterwards?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The sea lay so far away that nobody crossed it. – The Mediterranean was an important route.
-  - ✓ Ships carried goods and ideas, but also armies from coast to coast. – So there was trade and exchange, and also wars.
-  - ✗ There was only trade because no ruler owned warships. – There were fleets and sea wars.
-  - ✗ There was only war because the religions forbade all trade. – There was always trade between the parts.
-- Solution: Ships carried goods and ideas, but also armies from coast to coast.
-- Explanation: The sea was a route for trade, ideas and armies at once.
+  - ✗ The coasts still belonged to one empire, but all people became Christians. – The one empire around the sea no longer existed.
+  - ✓ Instead of one empire, three different powers now ruled on the coasts. – Latin Europe, Byzantium and the Islamic world.
+  - ✗ Germanic kings gradually united all the coasts in a new empire. – There were Germanic kingdoms in the West, not on all coasts.
+  - ✗ Arab armies conquered all the coasts, so the sea belonged to the caliphs. – Byzantium and Latin Europe continued to exist.
+- Solution: Instead of one empire, three different powers now ruled on the coasts.
+- Explanation: At first all the coasts belonged to one empire; later different powers ruled there.
 - Link: [../?via=tutor#mittelmeer-verband](../?via=tutor#mittelmeer-verband)
 
 ### Exercise urteil-belege
@@ -133,11 +135,13 @@ A judgement begins with an answer and then gives reasons. Here is an answer: **T
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Each religion has its own holy book and believes different things about Jesus. – This is evidence for what separated them in faith.
-  - ✗ The Mediterranean always belonged to a single empire. – That is not true: after ancient times there were three parts.
-  - ✓ All three religions believe in one single God and know Abraham. – This is evidence for what connected them.
-  - ✓ The Mediterranean world split into three parts with different rulers. – This is evidence for what separated them in rule. At the same time people of several religions lived in each empire.
-- Solution: Each religion has its own holy book and believes different things about Jesus.; All three religions believe in one single God and know Abraham.; The Mediterranean world split into three parts with different rulers.
-- Explanation: The first three pieces of evidence support the answer. The fourth contradicts the map.
+  - ✓ All three religions believe in one single God and tell of Abraham. – This is evidence for what connected them.
+  - ✗ The borders of the three empires followed the borders of the three religions exactly. – People of different religions often lived in the same country.
+  - ✓ The Mediterranean world split into three parts with different rulers. – This is evidence for what separated them as empires.
+  - ✓ Christians and Jews also lived under Muslim rule. – This shows that people of different religions lived in one empire.
+  - ✗ Each religion had its own empire in which people of other faiths were not allowed to live. – That is not true: Jews and Christians lived under the caliphs, for example.
+- Solution: Each religion has its own holy book and believes different things about Jesus.; All three religions believe in one single God and tell of Abraham.; The Mediterranean world split into three parts with different rulers.; Christians and Jews also lived under Muslim rule.
+- Explanation: The answer needs evidence of what connected, what separated and of living together in the empires. Statements that are not true support nothing.
 - Link: [../?via=tutor#urteil-belege](../?via=tutor#urteil-belege)
 
 ### Exercise urteil-fehlt
@@ -145,10 +149,10 @@ A judgement begins with an answer and then gives reasons. Here is an answer: **T
 - Task: Someone writes: “Jews, Christians and Muslims were enemies because they had different religions.” What is missing in this judgement?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The exact years of all the religions. – Years alone do not make a judgement balanced.
-  - ✗ A judgement about which religion is the best. – History does not rate religions.
-  - ✗ A number for the size of the armies. – That says nothing about the relationship of the religions.
-  - ✓ Evidence of what connected them, such as shared roots and living together. – A judgement needs evidence for both sides, otherwise it sees only one.
-- Solution: Evidence of what connected them, such as shared roots and living together.
+  - ✗ Dates with which one could check its reasoning exactly – Dates alone do not make a judgement balanced.
+  - ✗ A statement of which of the religions started the quarrel – That already assumes it was all quarrel.
+  - ✓ A look at what connected them, such as roots and living together – A judgement needs both sides, otherwise it sees only one.
+  - ✗ The remark that all three believed the same about Jesus – That is not true: they believe different things about Jesus.
+- Solution: A look at what connected them, such as roots and living together
 - Explanation: Good judgements give evidence for several sides, not only for one.
 - Link: [../?via=tutor#urteil-fehlt](../?via=tutor#urteil-fehlt)

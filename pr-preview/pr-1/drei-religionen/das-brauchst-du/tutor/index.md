@@ -47,8 +47,10 @@ Wiederholung: Völkerwanderung und Christen im Römischen Reich, bevor es um Isl
 
 Kannst du das schon? **Ich kann erklären, wie die Völkerwanderung zum Ende des Weströmischen Reiches 476 beitrug und warum sich der Übergang zum Mittelalter nicht an einem Jahr festmachen lässt.** Und: **Ich kann beschreiben, wie die Christen im Römischen Reich erst verfolgt wurden und das Christentum dann Staatsreligion wurde.**
 
-Kurz gesagt: Germanische Gruppen zogen in das Römische Reich und gründeten eigene Reiche. 476 endete das Weströmische Reich. Das Oströmische Reich mit der Hauptstadt Konstantinopel blieb bestehen. Die Christen wurden im Römischen Reich lange verfolgt. Später wurde das Christentum zur Staatsreligion. So war das Reich am Ende der Antike christlich geprägt.
+**Die Völkerwanderung:** Germanische Gruppen zogen in das Römische Reich, weil sie Sicherheit und Land suchten. Manche flohen dabei vor den Hunnen. Im Westen gründeten sie eigene Reiche, und 476 endete das Weströmische Reich. Das Oströmische Reich mit der Hauptstadt Konstantinopel blieb trotzdem bestehen.
+
+**Die Christen:** Sie wurden im Römischen Reich lange verfolgt, unter anderem weil sie dem Kaiser nicht wie einem Gott opfern wollten. Später wurde das Christentum zur Staatsreligion. Deshalb war das Reich am Ende der Antike christlich geprägt.
 
 Kurztest: Was ist das Oströmische Reich?
 - Der Teil des Römischen Reiches mit der Hauptstadt Konstantinopel, der nach 476 bestehen blieb. ✓: Dieses Reich nennt man später auch Byzanz.
-- Ein Reich der Germanen in Italien.: Germanische Reiche entstanden im Westen. Das Oströmische Reich war römisch geblieben.
+- Ein Reich der Germanen in Italien.: Germanische Reiche entstanden im Westen. Das Oströmische Reich dagegen blieb ein römisches Reich.

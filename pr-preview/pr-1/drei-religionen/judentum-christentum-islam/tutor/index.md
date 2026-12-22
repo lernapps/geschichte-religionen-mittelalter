@@ -45,17 +45,19 @@ Gemeinsame Wurzeln und Unterschiede der drei Religionen, mit einer Vergleichstab
 
 ### Worum es geht
 
-Judentum, Christentum und Islam sind drei Religionen mit einer gemeinsamen Geschichte. Auf dieser Seite vergleichst du sie. Jede Religion beschreibt sich dabei mit ihren eigenen Worten und Büchern. Nach der Seite kannst du Gemeinsames und Unterschiede nennen.
+Judentum, Christentum und Islam sind drei Religionen mit einer gemeinsamen Geschichte: Das Christentum entstand im Judentum, und der Islam kennt viele Gestalten aus beiden. Deshalb ähneln sie sich in manchem und unterscheiden sich trotzdem deutlich. Nach der Seite kannst du Gemeinsames und Unterschiede nennen. Die Tabelle beantwortet die Frage: Woran glauben Juden, Christen und Muslime, welches Buch ist ihnen heilig und wann feiern sie?
 
 Die drei Religionen im Überblick:
 - Religion | Überblick
-- Judentum | Anfang: Juden glauben an den einen Gott, der sich dem Volk Israel zeigte. Sie erzählen von Abraham und Mose. Heilige Schrift: die Tora (die fünf Bücher Mose) und der Tanach, dazu der Talmud. Gotteshaus: Synagoge. Ruhetag: der Sabbat. Feste: Pessach, Rosch ha-Schana, Jom Kippur.
-- Christentum | Anfang: Christen glauben an den einen Gott und an Jesus von Nazaret als Christus und Sohn Gottes. Heilige Schrift: die Bibel mit Altem und Neuem Testament. Gotteshaus: Kirche. Besonderer Tag: Sonntag. Feste: Weihnachten, Ostern, Pfingsten.
-- Islam | Anfang: Muslime glauben an den einen Gott und an Mohammed als seinen Propheten. Heilige Schrift: der Koran. Gotteshaus: Moschee. Besonderer Tag: Freitag, das gemeinsame Gebet. Feste: Fest des Fastenbrechens, Opferfest.
+- Judentum | Glaube: Juden glauben an den einen Gott, der sich dem Volk Israel zeigte. Sie erzählen von Abraham und Mose. Heilige Schrift: der Tanach, die Hebräische Bibel. Christen haben diese Bücher als Altes Testament übernommen. Sein wichtigster Teil ist die Tora, die fünf Bücher Mose. Dazu kommt der Talmud, in dem Gelehrte die Gebote auslegen. Gotteshaus: Synagoge. Ruhetag: der Sabbat. Feste: Pessach, Rosch ha-Schana, Jom Kippur.
+- Christentum | Glaube: Christen glauben an den einen Gott und an Jesus von Nazaret als Christus und Sohn Gottes. „Christus“ heißt „der Gesalbte“, der von Gott gesandte Retter. Heilige Schrift: die Bibel mit Altem und Neuem Testament. Gotteshaus: Kirche. Besonderer Tag: Sonntag. Feste: Weihnachten, Ostern, Pfingsten.
+- Islam | Glaube: Muslime glauben an den einen Gott und an Mohammed als seinen Propheten. Heilige Schrift: der Koran. Gotteshaus: Moschee. Besonderer Tag: Freitag, das gemeinsame Gebet. Feste: Fest des Fastenbrechens, Opferfest.
 
 ### Gemeinsame Wurzeln
 
-Alle drei Religionen glauben an einen einzigen Gott. Alle drei erzählen von **Abraham** (arabisch Ibrahim) als Vorbild des Glaubens. Mose und viele Propheten kommen in allen drei heiligen Büchern vor. Auch Jerusalem ist allen heilig. Hier siehst du zwei Quellen in eigener Übersetzung.
+**Was alle drei verbindet:** Juden, Christen und Muslime glauben an einen einzigen Gott. Alle erzählen von **Abraham** (arabisch Ibrahim) als Vorbild des Glaubens. Mose und viele Propheten kommen in allen drei heiligen Büchern vor. Auch Jerusalem ist allen heilig.
+
+**Zwei Quellen:** Was verlangt Gott von den Menschen? Darauf antworten zwei Texte in eigener Übersetzung, einer aus der Tora und einer aus dem Neuen Testament. Die Tabelle unter jedem Text klärt, wer ihn wann für wen und warum weitergegeben hat.
 
 > Höre, Israel: Der Herr ist unser Gott, der Herr allein. Du sollst den Herrn, deinen Gott, lieben mit deinem ganzen Herzen.
 >
@@ -76,8 +78,8 @@ Quellenkärtchen zum „Schma Israel“:
 
 Quellenkärtchen zum Doppelgebot der Liebe:
 - Frage | Antwort
-- Was? | Ein Wort Jesu, das im Matthäusevangelium überliefert ist.
-- Wer? | Jesus von Nazaret, aufgeschrieben von einem Evangelisten.
+- Was? | Das Doppelgebot der Liebe, zwei Gebote in einem: Gott lieben und den Nächsten lieben. Es ist ein Wort Jesu aus dem Matthäusevangelium.
+- Wer? | Jesus von Nazaret, aufgeschrieben von einem Evangelisten, dem Verfasser eines Evangeliums, also eines Berichts über Jesus.
 - Wann? | Im 1. Jahrhundert aufgeschrieben.
 - Für wen? | Für die frühen christlichen Gemeinden.
 - Warum? | Es fasst zusammen, was für Christen am wichtigsten ist.
@@ -85,11 +87,11 @@ Quellenkärtchen zum Doppelgebot der Liebe:
 
 **Merke: Merke**
 
-Beide Texte sind Quellen. Sie sagen, was Juden und Christen glauben. Sie sagen nicht, wer „recht hat“. Das Gebot der Liebe zu Gott steht schon in der Tora. Jesus greift es auf.
+Beide Texte sind Quellen: Sie sagen, was Juden und Christen glauben, aber nicht, wer „recht hat“. Sie ähneln sich, weil Jesus Jude war. Deshalb greift er das Gebot, Gott zu lieben, aus der Tora auf.
 
 ### Wo sie sich unterscheiden
 
-Die Religionen glauben Verschiedenes über Jesus. Für Christen ist er der Sohn Gottes, der Christus. Für Juden ist er ein Mensch, aber nicht der erwartete Retter. Für Muslime ist er ein großer Prophet, aber nicht Gottes Sohn. Auch die heiligen Bücher und die Wege des Glaubens sind verschieden.
+Trotz der gemeinsamen Wurzeln glauben die drei Religionen Verschiedenes über Jesus. Für Christen ist er der Sohn Gottes, der Christus. Für Juden ist er ein Mensch, aber nicht der erwartete Retter. Für Muslime ist er ein großer Prophet, aber nicht Gottes Sohn. Verschieden sind auch die heiligen Bücher, die Feste und die Wege, den Glauben zu leben.
 
 ### Übung
 
@@ -121,7 +123,7 @@ Die Religionen glauben Verschiedenes über Jesus. Für Christen ist er der Sohn 
   - ✗ Paulus – Paulus gehört nur zum Christentum.
   - ✓ Abraham – Von Abraham erzählen alle drei Religionen.
 - Lösung: Abraham
-- Erklärung: Darum spricht man manchmal von den „abrahamitischen“ Religionen.
+- Erklärung: Weil alle drei von Abraham erzählen, spricht man manchmal von den „abrahamitischen“ Religionen.
 - Link: [../?via=tutor#abraham-gestalt](../?via=tutor#abraham-gestalt)
 
 ### Aufgabe gemeinsam

@@ -45,17 +45,19 @@ Common roots and differences of the three religions, with a comparison table.
 
 ### What this is about
 
-Judaism, Christianity and Islam are three religions with a shared history. On this page you compare them. Each religion describes itself in its own words and books. After the page you can name what they share and how they differ.
+Judaism, Christianity and Islam are three religions with a shared history: Christianity arose within Judaism, and Islam knows many figures from both. That is why they are alike in some ways and still clearly differ. After the page you can name what they share and how they differ. The table answers this question: What do Jews, Christians and Muslims believe, which book is holy to them and when do they celebrate?
 
 The three religions at a glance:
 - Religion | Overview
-- Judaism | Beginning: Jews believe in the one God who revealed himself to the people of Israel. They tell of Abraham and Moses. Holy scripture: the Torah (the five books of Moses) and the Tanakh, plus the Talmud. House of worship: synagogue. Day of rest: the Sabbath. Festivals: Passover, Rosh Hashanah, Yom Kippur.
-- Christianity | Beginning: Christians believe in the one God and in Jesus of Nazareth as Christ and Son of God. Holy scripture: the Bible with Old and New Testament. House of worship: church. Special day: Sunday. Festivals: Christmas, Easter, Pentecost.
-- Islam | Beginning: Muslims believe in the one God and in Mohammed as his prophet. Holy scripture: the Koran. House of worship: mosque. Special day: Friday, the shared prayer. Festivals: Festival of Breaking the Fast, Festival of Sacrifice.
+- Judaism | Belief: Jews believe in the one God who revealed himself to the people of Israel. They tell of Abraham and Moses. Holy scripture: the Tanakh, the Hebrew Bible. Christians took over these books as the Old Testament. Its most important part is the Torah, the five books of Moses. There is also the Talmud, in which scholars interpret the commandments. House of worship: synagogue. Day of rest: the Sabbath. Festivals: Passover, Rosh Hashanah, Yom Kippur.
+- Christianity | Belief: Christians believe in the one God and in Jesus of Nazareth as Christ and Son of God. “Christ” means “the anointed one”, the saviour sent by God. Holy scripture: the Bible with Old and New Testament. House of worship: church. Special day: Sunday. Festivals: Christmas, Easter, Pentecost.
+- Islam | Belief: Muslims believe in the one God and in Mohammed as his prophet. Holy scripture: the Koran. House of worship: mosque. Special day: Friday, the shared prayer. Festivals: Festival of Breaking the Fast, Festival of Sacrifice.
 
 ### Common roots
 
-All three religions believe in one God only. All three tell of **Abraham** (Arabic Ibrahim) as a model of faith. Moses and many prophets appear in all three holy books. Jerusalem is holy to all of them, too. Here are two sources in our own translation.
+**What all three share:** Jews, Christians and Muslims believe in one God only. All of them tell of **Abraham** (Arabic Ibrahim) as a model of faith. Moses and many prophets appear in all three holy books. Jerusalem is holy to all of them, too.
+
+**Two sources:** What does God ask of people? Two texts in our own translation answer this, one from the Torah and one from the New Testament. The table below each text explains who passed it on, when, for whom and why.
 
 > Hear, Israel: The Lord is our God, the Lord alone. You shall love the Lord your God with all your heart.
 >
@@ -68,7 +70,7 @@ Source card for the “Shema Israel”:
 - When? | Old, collected in the Hebrew Bible.
 - For whom? | For the people of Israel.
 - Why? | It says that God is one and shall be loved.
-- Remains or tradition? | Tradition: a text handed down on purpose.
+- Remnant or tradition? | Tradition: a text handed down on purpose.
 
 > You shall love the Lord your God with all your heart. This is the most important commandment. The second is like it: You shall love your neighbour as yourself.
 >
@@ -76,20 +78,20 @@ Source card for the “Shema Israel”:
 
 Source card for the double commandment of love:
 - Question | Answer
-- What? | A saying of Jesus handed down in the Gospel of Matthew.
-- Who? | Jesus of Nazareth, written down by an evangelist.
+- What? | The double commandment of love, two commandments in one: love God and love your neighbour. It is a saying of Jesus from the Gospel of Matthew.
+- Who? | Jesus of Nazareth, written down by an evangelist, the author of a gospel, that is, an account of Jesus.
 - When? | Written down in the 1st century.
 - For whom? | For the early Christian communities.
 - Why? | It sums up what matters most to Christians.
-- Remains or tradition? | Tradition: a text written down on purpose.
+- Remnant or tradition? | Tradition: a text written down on purpose.
 
 **Remember: Remember**
 
-Both texts are sources. They say what Jews and Christians believe. They do not say who is “right”. The commandment to love God is already in the Torah. Jesus takes it up.
+Both texts are sources: they say what Jews and Christians believe, but not who is “right”. They are alike because Jesus was a Jew. That is why he takes up the commandment to love God from the Torah.
 
 ### Where they differ
 
-The religions believe different things about Jesus. For Christians he is the Son of God, the Christ. For Jews he is a human being, but not the expected saviour. For Muslims he is a great prophet, but not the Son of God. The holy books and the ways of faith are different, too.
+Despite their common roots, the three religions believe different things about Jesus. For Christians he is the Son of God, the Christ. For Jews he is a human being, but not the expected saviour. For Muslims he is a great prophet, but not the Son of God. The holy books, the festivals and the ways of living the faith differ, too.
 
 ### Practice
 
@@ -121,7 +123,7 @@ The religions believe different things about Jesus. For Christians he is the Son
   - ✗ Paul – Paul belongs only to Christianity.
   - ✓ Abraham – All three religions tell of Abraham.
 - Solution: Abraham
-- Explanation: This is why people sometimes speak of the “Abrahamic” religions.
+- Explanation: Because all three tell of Abraham, people sometimes speak of the “Abrahamic” religions.
 - Link: [../?via=tutor#abraham-gestalt](../?via=tutor#abraham-gestalt)
 
 ### Exercise gemeinsam

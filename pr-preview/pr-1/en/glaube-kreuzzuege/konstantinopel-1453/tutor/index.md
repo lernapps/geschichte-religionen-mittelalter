@@ -45,31 +45,35 @@ Why the conquest of Constantinople by the Ottomans in 1453 is seen as a turning 
 
 ### The map of 1453
 
-Switch the map between “About 1100” and “1453”. What has become of Byzantium? Afterwards you can explain why the year 1453 is often seen as a turning point. You will also see that not everyone judges this in the same way.
+Byzantium had once asked the pope for help. The map answers the question: how large was the empire about 1100 and how large in 1453? Switch between “About 1100” and “1453”.
 
 Interactive: Map of the Mediterranean world about 1100 and 1453. In 1453 Byzantium consists almost only of the city of Constantinople. Around it lies the area of the Ottomans, which counts as part of the Islamic world.
 
 ### What happened in 1453?
 
-The **Ottomans** were a Turkish ruling house that had grown great in Asia Minor. Their sultan Mehmed II wanted to conquer Constantinople. The city had high walls but only a few defenders. From 6 April the Ottomans besieged it with large cannons. On 29 May 1453 they entered the city. The last emperor, Constantine XI, fell in the fighting. The soldiers plundered the city for three days, and many people were enslaved.
+**The attackers:** The **Ottomans** were Muslim Turks who had become powerful in Asia Minor. They are named after their ruling house, that is, the family in which rule was handed down. Their ruler was called sultan. Sultan Mehmed II wanted to conquer Constantinople. The famous city lay right between his lands in Asia and Europe, and he wanted to make it his capital.
 
-Afterwards Constantinople became the capital of the Ottomans, today’s Istanbul. The Hagia Sophia, the great church, became a mosque. The Orthodox church remained, however. Many Greeks stayed in the city, some moved to Italy.
+**The defenders:** The people in the city wanted to protect their home and their faith. The walls were high, but there were only a few defenders because little more than the city was left of Byzantium.
+
+**The conquest:** On 6 April the siege began, with large cannons. On 29 May 1453 the Ottomans entered the city. The last emperor, Constantine XI, fell in the fighting. The soldiers plundered the city for three days and enslaved many people.
+
+**Afterwards:** Constantinople became the capital of the Ottomans, today’s Istanbul. The Hagia Sophia, the great church, became a mosque. The Orthodox church remained all the same. Many Greeks stayed in the city, some moved to Italy.
 
 Picture: A huge building with a flat dome and four tall slim towers at the corners. Caption: The Hagia Sophia in Istanbul. Built 532 to 537 as a church, a mosque since 1453. The four minarets were added under the Ottomans. Photo: Arild Vågen.
 
-- **Ottomans**: A Turkish ruling house. It founded the Ottoman Empire, which conquered Constantinople in 1453.
+- **Ottomans**: A Muslim Turkish ruling house. It founded the Ottoman Empire, which conquered Constantinople in 1453.
 
 ### A turning point?
 
-Many books see 1453 as a turning point. With the end of Byzantium the old Roman Empire in the East ended. Some say that the Middle Ages end here. Others say the way to Asia became harder, so later Europeans looked for new sea routes. But this is disputed. The Ottomans went on trading with Venice and Genoa. Historians argue about how large the consequences were.
+Many books call 1453 a turning point because with Byzantium the old Roman Empire in the East ended then. Some even say that the Middle Ages end here. Another argument: because the way to Asia was now harder, Europeans later looked for new sea routes. But this is disputed, since the Ottomans went on trading with Venice and Genoa.
 
-**Voices from the city (all invented, based on sources)**
+**How did people experience the conquest? Three voices (all invented, based on sources)**
 
-**Anna** (a baker in Constantinople, invented): Our walls were high. We prayed and hoped that the West would help. It did not come in time.
+**Anna** (a baker in Constantinople, invented): Our walls were high. We prayed and hoped that the West would help us. The help did not come in time.
 
 **Hasan** (a soldier in the sultan’s army, invented): We have conquered the city that was thought impregnable for so long. The sultan promised that the Christians could keep their faith.
 
-**Giovanni** (a merchant from Genoa, invented): For my business it is not all bad. I go on trading, but I have to come to terms with the new masters.
+**Giovanni** (a merchant from Genoa, invented): For my business it is not all bad. I want to go on trading, so I have to come to terms with the new masters.
 
 ### Practice
 
@@ -83,11 +87,13 @@ Many books see 1453 as a turning point. With the end of Byzantium the old Roman 
 
 - Exercise `belagerung-ablauf` (below)
 
+- Exercise `lage-1453-beschreiben` (below)
+
 ### Back to the key question
 
 **Key question: Were Christians and Muslims in the Middle Ages only enemies?**
 
-An answer could be: **No. They often fought each other, but they traded, made treaties and learned from each other.** Check the evidence.
+An answer could be: **No. They often fought each other, but they also traded with each other, made treaties and learned from each other.** Now check the evidence to see whether this is true.
 
 - Exercise `urteil2-belege` (below)
 
@@ -97,8 +103,8 @@ An answer could be: **No. They often fought each other, but they traded, made tr
 
 - Task: Which person says what? Match each statement to the invented person.
 - Answer format: match each item on the left with one on the right
-- Solution: We hoped that the West would help. – Anna, the baker; The Christians may keep their faith. – Hasan, the soldier; I go on trading, but with new masters. – Giovanni, the merchant
-- Explanation: Each person speaks from their situation: defender, conqueror, merchant.
+- Solution: The walls were meant to protect us, but we waited in vain for help. – Anna, the baker; For a long time nobody could take the city. Now it belongs to our lord. – Hasan, the soldier; The masters have changed. If I negotiate wisely, I can stay. – Giovanni, the merchant
+- Explanation: Each person speaks from their situation: Anna hoped for help, Hasan belongs to the conquerors, Giovanni wants to trade.
 - Link: [../?via=tutor#stimmen](../?via=tutor#stimmen)
 
 ### Exercise nach-1453
@@ -106,12 +112,12 @@ An answer could be: **No. They often fought each other, but they traded, made tr
 - Task: What continued to exist in Constantinople after the conquest in 1453?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Orthodox church with its patriarch. – It was allowed to go on under Ottoman rule.
-  - ✗ The imperial office under a Byzantine governor. – The last emperor fell and the imperial office ended.
-  - ✗ The Latin church of the pope. – The city did not belong to the West.
-  - ✗ The rule of Venice over the city. – Venice had merchants there but did not rule.
-- Solution: The Orthodox church with its patriarch.
-- Explanation: The city passed to the Ottomans, the Orthodox church remained.
+  - ✓ The Orthodox church with the patriarch at its head. – It was allowed to go on under Ottoman rule.
+  - ✗ The imperial office, now under a governor of the sultan. – The last emperor fell and the imperial office ended.
+  - ✗ The Hagia Sophia as the most important church of the Christians. – It became a mosque.
+  - ✗ The rule of the merchants from Venice over the city. – Venice had merchants there but did not rule.
+- Solution: The Orthodox church with the patriarch at its head.
+- Explanation: The city now belonged to the Ottomans, but the Orthodox church was allowed to stay.
 - Link: [../?via=tutor#nach-1453](../?via=tutor#nach-1453)
 
 ### Exercise wendepunkt-gruende
@@ -122,17 +128,17 @@ An answer could be: **No. They often fought each other, but they traded, made tr
   - ✓ The Eastern Roman Empire, which came from the Roman Empire, ended. – Since the division in 395 it had lasted more than a thousand years.
   - ✓ Constantinople became the capital of the Ottomans. – The Ottomans became a great power on the Mediterranean.
   - ✓ Some say Europeans looked for new sea routes afterwards. – This is disputed, but a common argument.
-  - ✗ Afterwards the Ottomans closed all trade routes to Asia for ever. – Trade with Venice and Genoa went on.
+  - ✗ Afterwards the Ottomans ended all trade between Europe and Asia. – Trade with Venice and Genoa went on.
 - Solution: The Eastern Roman Empire, which came from the Roman Empire, ended.; Constantinople became the capital of the Ottomans.; Some say Europeans looked for new sea routes afterwards.
 - Explanation: 1453 is seen as a turning point because Byzantium ended and the Ottomans rose. How large the consequences were is disputed.
 - Link: [../?via=tutor#wendepunkt-gruende](../?via=tutor#wendepunkt-gruende)
 
 ### Exercise hagia-sophia
 
-- Task: After 1453 the Hagia Sophia became a mosque, and the Orthodox church in the city remained.
+- Task: After 1453 the Greeks left Constantinople, and the city lost its importance.
 - Answer format: choose “true” or “false”
-- Solution: The statement is true.
-- Explanation: Right. Both are true: the great church became a mosque, and the Orthodox church was allowed to go on.
+- Solution: The statement is false.
+- Explanation: False. Many Greeks stayed, and the city became the capital of the Ottomans.
 - Link: [../?via=tutor#hagia-sophia](../?via=tutor#hagia-sophia)
 
 ### Exercise belagerung-ablauf
@@ -143,17 +149,31 @@ An answer could be: **No. They often fought each other, but they traded, made tr
 - Explanation: On 6 April the siege began, on 29 May the city fell. Afterwards the great church became a mosque.
 - Link: [../?via=tutor#belagerung-ablauf](../?via=tutor#belagerung-ablauf)
 
+### Exercise lage-1453-beschreiben
+
+- Task: Describe in your own words what the situation in Constantinople was like in 1453 and what made people attack or defend the city.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) I have described that little more than the city was left of Byzantium. Source: [/glaube-kreuzzuege/konstantinopel-1453/#ereignis](../../../glaube-kreuzzuege/konstantinopel-1453/#ereignis)
+  - P2 (content) I have said why Mehmed II wanted to conquer the city. Source: [/glaube-kreuzzuege/konstantinopel-1453/#ereignis](../../../glaube-kreuzzuege/konstantinopel-1453/#ereignis)
+  - P3 (content) I have said what the people in the city wanted to protect. Source: [/glaube-kreuzzuege/konstantinopel-1453/#ereignis](../../../glaube-kreuzzuege/konstantinopel-1453/#ereignis)
+  - P4 (form) I have linked the reasons with words such as “because” or “so”.
+- Model answer: In 1453 almost only the city of Constantinople was left of Byzantium. So there were only a few defenders, although the walls were high. Sultan Mehmed II attacked because the famous city lay right between his lands and he wanted to make it his capital. The people in the city defended it because they wanted to protect their home and their faith.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#lage-1453-beschreiben](../?via=tutor#lage-1453-beschreiben)
+
 ### Exercise urteil2-belege
 
 - Task: Which pieces of evidence support the answer “No, not only enemies”? Choose all that are right.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ In 1229 Frederick II got Jerusalem by treaty. – This shows negotiation instead of war.
-  - ✓ In Toledo Arabic books were translated. – This shows learning from each other.
-  - ✓ At the court in Palermo Christians, Muslims and Jews worked. – This shows cooperation.
-  - ✗ In 1099 Crusaders killed many people in Jerusalem. – This shows violence. It does not support the answer but the part “often against each other”.
-- Solution: In 1229 Frederick II got Jerusalem by treaty.; In Toledo Arabic books were translated.; At the court in Palermo Christians, Muslims and Jews worked.
-- Explanation: Evidence for “not only enemies” is treaty, translation and cooperation.
+  - ✗ In 1291 the Muslims captured Acre and ended Crusader rule. – This shows war, that is, enmity.
+  - ✓ In 1229 Frederick II and al-Kamil came to an agreement on Jerusalem. – This shows negotiation instead of war.
+  - ✗ In 1099 Crusaders killed many people when they captured Jerusalem. – This shows violence. It supports only the part “often against each other”.
+  - ✓ In Toledo Arabic books were translated into Latin. – This shows learning from each other.
+  - ✓ At the court in Palermo Christians, Muslims and Jews worked together. – This shows cooperation.
+- Solution: In 1229 Frederick II and al-Kamil came to an agreement on Jerusalem.; In Toledo Arabic books were translated into Latin.; At the court in Palermo Christians, Muslims and Jews worked together.
+- Explanation: A treaty, translations and cooperation show that Christians and Muslims were not only enemies.
 - Link: [../?via=tutor#urteil2-belege](../?via=tutor#urteil2-belege)
 
 ### Exercise urteil2-widerspruch
@@ -161,10 +181,10 @@ An answer could be: **No. They often fought each other, but they traded, made tr
 - Task: Someone writes: “The Crusades show that Christians and Muslims could only wage war.” Which evidence contradicts this best?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The treaty of 1229 between Frederick II and al-Kamil – Here both sides agreed without a battle.
-  - ✗ The report of Raymond of Aguilers on 1099 – He reports violence and rather supports the sentence.
-  - ✗ The report of Ibn al-Athir on 1099 – He reports violence and rather supports the sentence.
-  - ✗ The call of the pope at Clermont in 1095 – The call urged people to fight.
-- Solution: The treaty of 1229 between Frederick II and al-Kamil
+  - ✗ In 1095 the pope called on the knights to stop fighting each other. – At the same time he called for fighting in the East.
+  - ✗ Christians and Muslims described the capture of Jerusalem in 1099. – Both reports tell of violence.
+  - ✓ In 1229 Frederick II and al-Kamil came to an agreement on Jerusalem. – Here both sides agreed without a battle.
+  - ✗ In 1204 Crusaders attacked the Christian city of Constantinople. – This was violence among Christians.
+- Solution: In 1229 Frederick II and al-Kamil came to an agreement on Jerusalem.
 - Explanation: Treaties and exchange show: there was not only war.
 - Link: [../?via=tutor#urteil2-widerspruch](../?via=tutor#urteil2-widerspruch)

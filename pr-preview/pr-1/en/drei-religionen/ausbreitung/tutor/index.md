@@ -45,21 +45,25 @@ The fast spread of Islam from Arabia to Spain: course, reasons and the life of t
 
 ### The map first, then the text
 
-On the last page Mohammed died in 632. What happened next? Switch the map between the three stages and see what changes. A thick border shows what is new. Afterwards you can describe how Islam spread.
+Mohammed died in 632. His followers held on to their faith. They also built a large empire. The map answers the question of how far Muslim rule reached at three points in time. Switch between the stages. A thick border shows what is new. The map also names Byzantium, the Eastern Roman Empire, and Latin Europe: the areas where the church spoke Latin. After this page you can describe how and why Islam spread.
 
 Interactive: Map of the Mediterranean world in three stages: about 632, about 650 and about 750. The Islamic world grows from the Arabian peninsula to Spain and Central Asia. Byzantium and Latin Europe shrink or stay the same.
 
 ### What happened?
 
-After Mohammed’s death **caliphs** led the Muslims. “Caliph” means “successor”. The caliphs were political and religious leaders.
+**The caliphs:** After Mohammed’s death the community needed new leaders. These were the **caliphs**. “Caliph” means “successor”. They led the Muslims in faith and ruled them as well.
 
-The Arab armies moved quickly to the north, west and east. They defeated troops of Byzantium and of the Persian Empire. In 636 Syria fell, soon after Egypt. By 698 North Africa had been conquered, including the city of Carthage. In 711 armies crossed over to Spain. In 732 the Franks stopped them at Poitiers in France. The seat of the caliphs was Medina at first, then Damascus, and Baghdad from 762.
+**The conquests:** Under the caliphs the Arab armies moved north, west and east. Many warriors wanted to spread the rule of the Muslims, and many also hoped for booty and land. They defeated the troops of Byzantium, the Eastern Roman Empire, and of the Persian Empire. In 636 Syria fell, soon after Egypt. By 698 North Africa with the city of Carthage had been conquered. In 711 armies crossed over to Spain, and only in 732 did the Franks stop them at Poitiers in France.
+
+**The seat of the caliphs:** It was in Medina at first, then in Damascus, and in Baghdad from 762.
 
 - **Caliph**: The successor of Mohammed as leader of the Muslims.
 
 ### Why so fast?
 
-Historians name several reasons. Byzantium and Persia had fought each other for a long time and were exhausted. The Arab cavalry armies were mobile. Many people in the conquered cities found the new rulers no worse than the old ones. Jews and Christians were allowed to keep their faith, if they paid a protection tax and accepted restrictions.
+**Weak opponents:** Why did the spread happen so fast? Historians name several reasons. Byzantium and Persia had fought each other for a long time and were therefore exhausted. The Arab cavalry armies, by contrast, were mobile.
+
+**The people in the conquered cities:** Many found the new rulers no worse than the old ones. Jews and Christians were allowed to keep their faith. In return they had to pay a protection tax. For this the new rulers were to protect their lives and property and let them practise their faith. But they had fewer rights than Muslims. Even so, many could carry on with their lives, and that is one reason why they came to terms with the new rule.
 
 ### Practice
 
@@ -73,17 +77,19 @@ Historians name several reasons. Byzantium and Persia had fought each other for 
 
 - Exercise `schutzsteuer` (below)
 
+- Exercise `eroberte-staedte` (below)
+
 ### Exercise folge-syrien
 
 - Task: Syria and Egypt became Arab after 636. What did this mean for Byzantium?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It lost rich provinces in the East and South to the caliphs. – Syria and Egypt were important and rich areas of Byzantium.
-  - ✗ It gave the areas back to the Persians of its own accord. – The Persian Empire was also defeated by the Arabs and got nothing back.
-  - ✗ It had to share the areas with the pope in Rome. – The pope never ruled there. The areas went to the caliphs.
-  - ✗ It kept the areas but lost its capital. – Constantinople remained the capital; the areas in the East were lost.
-- Solution: It lost rich provinces in the East and South to the caliphs.
-- Explanation: Byzantium lost the rich East and South. It remained a smaller empire around Constantinople.
+  - ✗ It lost poor border areas and gained land from the Persians instead. – The lost areas were rich, and Persia was also defeated by the Arabs.
+  - ✗ It kept the areas but had to accept the caliphs as its overlords. – The areas passed entirely to the caliphs.
+  - ✓ It lost rich provinces in the East and South to the empire of the caliphs. – Syria and Egypt were important and rich areas of Byzantium.
+  - ✗ It lost its capital, so the emperor moved to Rome. – Constantinople remained the capital.
+- Solution: It lost rich provinces in the East and South to the empire of the caliphs.
+- Explanation: Byzantium lost the rich East and South. So only a smaller empire around Constantinople remained.
 - Link: [../?via=tutor#folge-syrien](../?via=tutor#folge-syrien)
 
 ### Exercise eroberungen-reihenfolge
@@ -96,15 +102,15 @@ Historians name several reasons. Byzantium and Persia had fought each other for 
 
 ### Exercise gruende-schnell
 
-- Task: Which reasons do historians give for the fast spread? Choose all that are right.
+- Task: What made the conquests easier for the Arab armies? Choose all that are right.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Byzantium and Persia were exhausted by long wars. – The long war between the two powers had weakened them.
-  - ✓ The Arab cavalry armies were mobile. – Fast riders could cross large areas.
-  - ✓ Jews and Christians could keep their faith if they paid a tax. – This made the new rule bearable for many people.
-  - ✗ The armies of the caliphs were much larger than those of their opponents. – The opponents were not smaller in number. They were exhausted and divided.
-- Solution: Byzantium and Persia were exhausted by long wars.; The Arab cavalry armies were mobile.; Jews and Christians could keep their faith if they paid a tax.
-- Explanation: Several reasons worked together: the weakness of the opponents, the mobility of the armies and the treatment of the conquered.
+  - ✗ The Persians helped the Arabs fight against Byzantium. – The Arabs fought against the Persians, too.
+  - ✓ The Arab cavalry armies were very mobile. – Fast riders could cross large areas.
+  - ✗ The armies of the caliphs were far larger than all others. – They were not much larger. Their opponents, however, were exhausted.
+- Solution: Byzantium and Persia were exhausted by long wars.; The Arab cavalry armies were very mobile.
+- Explanation: Two reasons worked together: the opponents were exhausted, and the Arab armies were mobile.
 - Link: [../?via=tutor#gruende-schnell](../?via=tutor#gruende-schnell)
 
 ### Exercise abfinden
@@ -112,18 +118,31 @@ Historians name several reasons. Byzantium and Persia had fought each other for 
 - Task: Many people in the conquered cities came to terms with the new rulers. What explains this best?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The caliphs let the old rulers go on governing as advisers. – The rulers of Byzantium and Persia lost their power.
-  - ✓ Jews and Christians could keep their faith if they paid the protection tax. – For many, life went on, with a tax and restrictions.
-  - ✗ The caliphs abolished all taxes for the conquered cities. – There were taxes, including the protection tax.
-  - ✗ Most inhabitants became Muslims at once and were content. – Changing faith happened only gradually.
-- Solution: Jews and Christians could keep their faith if they paid the protection tax.
-- Explanation: An important reason was the rule for Jews and Christians: faith stays, protection tax is paid.
+  - ✗ The caliphs let the old rulers go on governing in the cities. – The rulers of Byzantium and Persia lost their power there.
+  - ✗ The caliphs abolished taxes for the people living in the cities. – There were taxes, for Jews and Christians also the protection tax.
+  - ✓ Jews and Christians could keep their faith in return for a tax. – So many could carry on with their lives.
+  - ✗ The inhabitants could choose and remove the new rulers themselves. – The caliphs were not chosen by the conquered cities.
+- Solution: Jews and Christians could keep their faith in return for a tax.
+- Explanation: An important reason: Jews and Christians could keep their faith if they paid the protection tax.
 - Link: [../?via=tutor#abfinden](../?via=tutor#abfinden)
 
 ### Exercise schutzsteuer
 
-- Task: Under the caliphs Jews and Christians usually kept their faith but paid an additional tax.
+- Task: Whoever paid the protection tax had the same rights as a Muslim.
 - Answer format: choose “true” or “false”
-- Solution: The statement is true.
-- Explanation: Right. That was the rule of the protection tax. There were also restrictions.
+- Solution: The statement is false.
+- Explanation: False. Jews and Christians were protected and could practise their faith, but they had fewer rights than Muslims.
 - Link: [../?via=tutor#schutzsteuer](../?via=tutor#schutzsteuer)
+
+### Exercise eroberte-staedte
+
+- Task: Describe in your own words what the situation was like after Mohammed’s death, what made the warriors conquer and why many inhabitants came to terms with the new rulers.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) I have said that Byzantium and Persia were exhausted by long wars. Source: [/drei-religionen/ausbreitung/#gruende](../../../drei-religionen/ausbreitung/#gruende)
+  - P2 (content) I have said that many warriors wanted to spread Muslim rule and hoped for booty and land. Source: [/drei-religionen/ausbreitung/#ablauf](../../../drei-religionen/ausbreitung/#ablauf)
+  - P3 (content) I have used “because” or “so” to explain why many inhabitants came to terms with the new rulers. Source: [/drei-religionen/ausbreitung/#gruende](../../../drei-religionen/ausbreitung/#gruende)
+  - P4 (content) I have said that Jews and Christians paid a protection tax and had fewer rights than Muslims. Source: [/drei-religionen/ausbreitung/#gruende](../../../drei-religionen/ausbreitung/#gruende)
+- Model answer: After Mohammed’s death the caliphs led the Muslims. Their armies conquered wide lands, because many warriors wanted to spread Muslim rule and hoped for booty and land. Byzantium and Persia were exhausted after long wars. Many inhabitants found the new rulers no worse than the old ones. Jews and Christians were allowed to keep their faith and were protected. In return they paid a protection tax, and they had fewer rights than Muslims. So many could carry on with their lives and came to terms with the new rule.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#eroberte-staedte](../?via=tutor#eroberte-staedte)

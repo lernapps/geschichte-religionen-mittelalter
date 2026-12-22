@@ -45,7 +45,9 @@ The houses of worship of the three religions: what they look like, what happens 
 
 ### A visit in your mind
 
-Imagine you go in turn into a synagogue, a church and a mosque. What do you see? This page shows you three real houses of worship. Afterwards you can tell such houses apart and say what they are for. The photos are from today. The synagogue in Worms was rebuilt true to the original in the 20th century. The west front of the cathedral in Speyer dates from the 19th century. You will see a mosque with minarets on the page about 1453.
+Imagine you go in turn into a synagogue, a church and a mosque. What do you see there, and how can you tell what each house is for? The three photos help you. Afterwards you can tell the houses apart.
+
+**About the photos:** The photos are from today. Some parts were renewed later.
 
 Picture: Interior of a synagogue (A): vaults, in the middle a raised reading desk, on the wall a decorated ark. Caption: A: The Old Synagogue in Worms, founded in 1034, with Torah ark and reading desk (bimah). Photo: Ramessos.
 
@@ -55,11 +57,13 @@ Picture: Prayer niche (C) in a mosque: a tall arch with golden patterns and writ
 
 ### What happens inside
 
-**Synagogue:** Here Jews gather for prayer and for learning. The Torah ark holds the Torah scrolls, rolls with the text of the five books of Moses. On the Sabbath they are read from. The Sabbath lasts from Friday evening to Saturday evening.
+**Synagogue:** Here Jews gather for prayer and for learning. The Torah ark holds the Torah scrolls with the text of the five books of Moses. Because the Torah is holy to Jews, the scrolls are kept there with special care. On the Sabbath they are read from. The Sabbath lasts from Friday evening to Saturday evening.
 
 **Church:** Here Christians hold their service, above all on Sunday. The altar is at the centre. Communion is celebrated there, in memory of the last meal of Jesus. There is a pulpit for the sermon and often pictures and crosses.
 
-**Mosque:** Here Muslims pray, especially at the shared prayer on Friday. Before the prayer they take off their shoes and wash. A niche in the wall, the mihrab, shows the direction of Mecca. From the minaret the muezzin calls to prayer. There are no pictures of God. The Arabic word for God is “Allah”. Arabic-speaking Christians and Jews use it, too. The walls are decorated with writing and patterns.
+**Mosque:** Here Muslims pray, especially at the shared prayer on Friday. Because they want to come before God clean, they first take off their shoes and wash. A niche in the wall, the mihrab, shows the direction of Mecca. From the minaret the muezzin calls to prayer. There are no pictures of God, because Muslims do not depict God. Instead, writing and patterns decorate the walls.
+
+**The word “Allah”:** It is the Arabic word for God. Arabic-speaking Christians and Jews use it, too.
 
 - **Synagogue**: The house where Jews pray and study.
 
@@ -85,13 +89,13 @@ Picture: Prayer niche (C) in a mosque: a tall arch with golden patterns and writ
 
 ### In your town
 
-Is there a synagogue, a church or a mosque near you? First look at the buildings from the outside and look for the signs from the photos: ark, cross or prayer niche. Ask adults, or ask at a house of worship about a visit, if you want to know something. Many communities invite guests, for example on the open day of mosques.
+Is there a synagogue, a church or a mosque near you? First look at the building from the outside and look for signs that show what it is for, for example a cross or a minaret. You will only find the ark and the prayer niche inside. If you want to go in, ask adults or ask at the house of worship about a visit. Many communities invite guests, for example on the open day of mosques.
 
 - Exercise `heute-gotteshaus` (below)
 
 ### Exercise foto-1
 
-- Task: Which house of worship does this photo show? It shows a room where Torah scrolls are kept in an ark.
+- Task: Which house of worship does this photo show?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ A mosque – In a mosque there is a prayer niche, but no Torah scrolls.
@@ -104,7 +108,7 @@ Is there a synagogue, a church or a mosque near you? First look at the buildings
 
 ### Exercise foto-2
 
-- Task: Which feature of this house of worship does the photo show? It shows a niche in the wall that points to Mecca.
+- Task: Which feature of this house of worship does the photo show?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ The baptismal font of a church – A font is a basin, not an arched niche.
@@ -117,10 +121,10 @@ Is there a synagogue, a church or a mosque near you? First look at the buildings
 
 ### Exercise gegenstaende
 
-- Task: Which object belongs in which house of worship?
+- Task: What is each thing in a house of worship used for? Match them.
 - Answer format: match each item on the left with one on the right
-- Solution: Torah ark – Synagogue; Altar – Church; Mihrab, the prayer niche – Mosque
-- Explanation: The Torah ark keeps the Torah scrolls, the altar is at the centre of the service, the mihrab points to Mecca.
+- Solution: Torah ark – The scrolls with the five books of Moses are kept here; Altar – Communion is celebrated here; Pulpit – The sermon is preached from here; Minaret – The muezzin calls to prayer from here
+- Explanation: Each place or object has a task: for reading, for communion, for the sermon or for the call to prayer.
 - Link: [../?via=tutor#gegenstaende](../?via=tutor#gegenstaende)
 
 ### Exercise ruhetage
@@ -128,7 +132,7 @@ Is there a synagogue, a church or a mosque near you? First look at the buildings
 - Task: Which day is the special day of the community in which religion?
 - Answer format: match each item on the left with one on the right
 - Solution: Judaism – Saturday, the Sabbath; Christianity – Sunday; Islam – Friday, the shared prayer
-- Explanation: Each religion has a day of its own. It reminds of important events of its faith.
+- Explanation: Each religion has its own special day, on which the community gathers.
 - Link: [../?via=tutor#ruhetage](../?via=tutor#ruhetage)
 
 ### Exercise mihrab-richtung
@@ -157,10 +161,11 @@ Is there a synagogue, a church or a mosque near you? First look at the buildings
 - Task: You want to visit a house of worship in your town. What is part of a respectful visit? Choose all that are right.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Speaking along loudly in every house of worship to belong – Guests do not speak along if they do not share the faith.
-  - ✓ Asking beforehand when visitors are welcome – This way you do not disturb a prayer and you know what is allowed.
-  - ✓ Taking off your shoes in a mosque – In a mosque this shows respect for the prayer room.
-  - ✓ Staying quiet and listening during a service – This shows respect for the people praying.
-- Solution: Asking beforehand when visitors are welcome; Taking off your shoes in a mosque; Staying quiet and listening during a service
-- Explanation: Respect means: asking, listening and following the rules of the house.
+  - ✗ Walking around quietly during prayer to look at everything closely – Even walking around quietly can disturb people at prayer.
+  - ✓ Asking beforehand on which days visitors are welcome – This way you do not disturb a prayer and you know what is allowed.
+  - ✓ Taking off your shoes before the prayer room of a mosque – This shows respect for the prayer room.
+  - ✗ Touching holy objects carefully to get to know them – Holy objects are not touched without permission.
+  - ✓ Staying in your seat and listening during a service – This shows respect for the people praying.
+- Solution: Asking beforehand on which days visitors are welcome; Taking off your shoes before the prayer room of a mosque; Staying in your seat and listening during a service
+- Explanation: Respect means: asking, not disturbing people at prayer and following the rules of the house.
 - Link: [../?via=tutor#heute-gotteshaus](../?via=tutor#heute-gotteshaus)

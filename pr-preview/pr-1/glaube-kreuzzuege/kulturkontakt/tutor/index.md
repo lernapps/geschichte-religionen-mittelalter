@@ -45,7 +45,7 @@ Wie Christen und Muslime im Mittelalter nicht nur kämpften, sondern auch Wissen
 
 ### Mehr als Krieg
 
-Nach den Kreuzzügen denkt man oft nur an Krieg. Es gab aber auch **Kulturkontakt**: Menschen verschiedener Religionen lernten voneinander. Auf dieser Seite siehst du Beispiele. Danach kannst du zeigen, dass Christen und Muslime nicht nur gegeneinander kämpften.
+Wer von den Kreuzzügen hört, denkt oft nur an Krieg. Christen, Muslime und Juden lebten aber auch nebeneinander, handelten miteinander und lernten voneinander. Das nennt man **Kulturkontakt**. Auf dieser Seite siehst du Beispiele. Die Tabelle beantwortet die Frage: Welche Wörter bei uns stammen aus dem Arabischen?
 
 - **Kulturkontakt**: Die Begegnung von Menschen verschiedener Kulturen, bei der sie Dinge, Wissen oder Wörter austauschen.
 
@@ -56,15 +56,17 @@ Wörter aus dem Arabischen:
 - Ziffer | sifr, „null“
 - Admiral | amir al-bahr, „Herrscher über das Meer“
 - Laute | al-ud, ein Saiteninstrument
-- Kaffee (kam erst später und gilt bis heute) | qahwa
+- Kaffee (kam erst nach dem Mittelalter) | qahwa
 
 ### Orte des Austauschs
 
-**Toledo in Spanien:** 1085 eroberten Christen die Stadt von muslimischen Herrschern. Dort lagen viele arabische Bücher. Gelehrte übersetzten sie ins Lateinische, oft mit jüdischen und mozarabischen Helfern, also arabisch sprechenden Christen. So kam Wissen über Medizin, Mathematik und Sterne nach Europa. Viele Bücher der Antike, etwa von Aristoteles, kamen über arabische Übersetzungen zurück. Arabische Gelehrte hatten sie vorher oft mit syrischen Christen ins Arabische übersetzt.
+**Toledo in Spanien:** 1085 eroberten Christen die Stadt von muslimischen Herrschern. Dort lagen viele arabische Bücher. Gelehrte aus Europa wollten ihr Wissen kennenlernen, konnten aber oft kein Arabisch. Deshalb übersetzten sie die Bücher ins Lateinische, oft zusammen mit Juden und mozarabischen Christen. Das waren Christen, die unter muslimischer Herrschaft Arabisch gelernt hatten. So kam Wissen über Medizin, Mathematik und Sterne nach Europa. Später las man diese Bücher an europäischen Schulen.
 
-**Sizilien:** Auf der Insel herrschten erst Araber, später Normannen. Am Hof von König Roger II. in Palermo arbeiteten Christen, Muslime und Juden zusammen. Ein arabischer Gelehrter, al-Idrisi, zeichnete für ihn eine Weltkarte.
+**Alte Bücher auf Umwegen:** Auch viele Bücher der Antike, etwa von Aristoteles, kamen so zurück. Arabische Gelehrte hatten sie vorher ins Arabische übersetzt, oft zusammen mit syrischen Christen.
 
-**Zahlen:** Die Ziffern, mit denen wir rechnen, kamen aus Indien über die arabische Welt nach Europa. Der Italiener Fibonacci lernte sie bei Kaufleuten in Nordafrika kennen und schrieb 1202 ein Buch darüber.
+**Sizilien:** Auf der Insel herrschten erst Araber, später Normannen, Eroberer aus dem Norden Frankreichs. Deshalb lebten dort Menschen mit verschiedenen Sprachen und Religionen. König Roger II. wollte ihr Wissen nutzen. An seinem Hof in Palermo arbeiteten Christen, Muslime und Juden zusammen. Der arabische Gelehrte al-Idrisi zeichnete für ihn eine Weltkarte.
+
+**Zahlen:** Die Ziffern, mit denen wir rechnen, kamen aus Indien über die arabische Welt nach Europa. Der Italiener Fibonacci lernte sie bei Kaufleuten in Nordafrika kennen. Weil man mit ihnen leichter rechnet, stellte er sie 1202 in einem Buch vor.
 
 ### Übung
 
@@ -80,14 +82,14 @@ Wörter aus dem Arabischen:
 
 ### Wörter und Dinge bei uns
 
-Sammle Wörter und Dinge aus deiner Umgebung, die aus dem Arabischen oder über die arabische Welt zu uns kamen: im Supermarkt, in der Küche, im Mathe-Heft. Schreibe sie auf und frage, wie sie zu uns kamen. Das zeigt: Austausch geschah nicht nur im Mittelalter, er geht bis heute weiter.
+Welche Spuren des Austauschs findest du heute? Sammle Wörter und Dinge, die aus dem Arabischen oder über die arabische Welt zu uns kamen: im Supermarkt, in der Küche, im Mathe-Heft. Schreibe sie auf und frage nach, wie sie zu uns kamen. So merkst du: Austausch gab es nicht nur im Mittelalter, er geht bis heute weiter.
 
 ### Aufgabe orte-austausch
 
 - Aufgabe: Welcher Ort gehört zu welchem Beispiel für Austausch?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Toledo – Arabische Bücher wurden ins Lateinische übersetzt; Palermo – Christen, Muslime und Juden arbeiteten am Hof zusammen; Nordafrika – Fibonacci lernte dort die neuen Ziffern kennen
-- Erklärung: Jeder Ort steht für eine Art des Austauschs.
+- Erklärung: In jedem Ort lief der Austausch anders: durch Übersetzen, durch Zusammenarbeit am Hof und durch Lernen bei Kaufleuten.
 - Link: [../?via=tutor#orte-austausch](../?via=tutor#orte-austausch)
 
 ### Aufgabe toledo-beispiele
@@ -95,12 +97,13 @@ Sammle Wörter und Dinge aus deiner Umgebung, die aus dem Arabischen oder über 
 - Aufgabe: Welche Beispiele zeigen Austausch zwischen Christen und Muslimen? Wähle alle richtigen aus.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die indisch-arabischen Ziffern kamen nach Europa. – Fibonacci lernte sie in Nordafrika kennen.
-  - ✗ Die Päpste ließen arabische Bücher sammeln und verbrennen. – Die Bücher wurden übersetzt und genutzt.
-  - ✓ In Toledo wurden arabische Bücher ins Lateinische übersetzt. – So kam Wissen nach Europa.
-  - ✓ Am Hof in Palermo arbeiteten Christen, Muslime und Juden zusammen. – Al-Idrisi zeichnete dort eine Weltkarte.
-- Lösung: Die indisch-arabischen Ziffern kamen nach Europa.; In Toledo wurden arabische Bücher ins Lateinische übersetzt.; Am Hof in Palermo arbeiteten Christen, Muslime und Juden zusammen.
-- Erklärung: Austausch gab es im Handel, in der Wissenschaft, in der Sprache und am Hof.
+  - ✗ Die Kreuzfahrer brachten die neuen Ziffern aus Jerusalem mit. – Die Ziffern wurden durch Kaufleute und Bücher bekannt, etwa bei Fibonacci.
+  - ✓ In Toledo übersetzte man arabische Bücher ins Lateinische. – So kam Wissen nach Europa.
+  - ✗ In Palermo arbeitete jede Religion für sich an einem eigenen Hof. – Am Hof Rogers II. arbeiteten sie zusammen.
+  - ✓ Fibonacci lernte bei Kaufleuten in Nordafrika neue Ziffern kennen. – Er stellte sie in einem Buch vor.
+  - ✓ Al-Idrisi zeichnete für einen christlichen König eine Weltkarte. – Er arbeitete am Hof Rogers II. in Palermo.
+- Lösung: In Toledo übersetzte man arabische Bücher ins Lateinische.; Fibonacci lernte bei Kaufleuten in Nordafrika neue Ziffern kennen.; Al-Idrisi zeichnete für einen christlichen König eine Weltkarte.
+- Erklärung: Menschen tauschten sich im Handel, in der Wissenschaft, in der Sprache und am Hof aus.
 - Link: [../?via=tutor#toledo-beispiele](../?via=tutor#toledo-beispiele)
 
 ### Aufgabe toledo-wissen
@@ -108,12 +111,12 @@ Sammle Wörter und Dinge aus deiner Umgebung, die aus dem Arabischen oder über 
 - Aufgabe: Welches Wissen gelangte durch die Übersetzungen in Toledo nach Europa?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das Wissen über Schießpulver und Kanonen. – Das spielte in Toledo keine Rolle.
-  - ✗ Die Regeln für den Bau gotischer Kathedralen. – Das gotische Bauen entstand in Europa selbst.
-  - ✗ Die Handelsregeln der Hanse. – Die Hanse lag im Norden Europas.
-  - ✓ Wissen über Medizin, Mathematik und Sterne, auch antike Bücher. – Viele Werke kamen über arabische Übersetzungen.
-- Lösung: Wissen über Medizin, Mathematik und Sterne, auch antike Bücher.
-- Erklärung: Toledo wurde ein Ort, an dem Wissen wanderte.
+  - ✓ Wissen über Medizin, Mathematik und die Sterne am Himmel. – Viele Werke kamen über arabische Übersetzungen.
+  - ✗ Wissen über Schiffbau, Kompass und die Seewege nach Asien. – Darum ging es bei den Übersetzungen in Toledo nicht.
+  - ✗ Wissen über Kirchenrecht und das Leben christlicher Heiliger. – Dafür brauchte man keine arabischen Bücher.
+  - ✗ Wissen über Burgenbau, Waffen und das Kämpfen zu Pferd. – Die Übersetzer arbeiteten an gelehrten Büchern.
+- Lösung: Wissen über Medizin, Mathematik und die Sterne am Himmel.
+- Erklärung: In Toledo wurden arabische Bücher übersetzt. So wanderte ihr Wissen weiter.
 - Link: [../?via=tutor#toledo-wissen](../?via=tutor#toledo-wissen)
 
 ### Aufgabe ziffern-neu
@@ -121,12 +124,12 @@ Sammle Wörter und Dinge aus deiner Umgebung, die aus dem Arabischen oder über 
 - Aufgabe: Was war an den Ziffern neu, die Fibonacci 1202 in Europa bekannt machte?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Es waren römische Zahlen mit neuen Zeichen. – Römische Zahlen hatten keine Null.
-  - ✗ Sie kamen aus Griechenland über Byzanz. – Die Griechen rechneten anders.
-  - ✗ Sie wurden von den Kreuzfahrern erfunden. – Sie waren viel älter und aus Indien.
-  - ✓ Sie kamen aus Indien über die arabische Welt und hatten eine Null. – Mit der Null lässt sich viel leichter rechnen.
-- Lösung: Sie kamen aus Indien über die arabische Welt und hatten eine Null.
-- Erklärung: Die neuen Ziffern kamen aus Indien über die arabische Welt.
+  - ✗ Es waren die römischen Zahlen in einer kürzeren Schreibweise. – Römische Zahlen hatten keine Null.
+  - ✗ Sie stammten aus Griechenland und waren über Byzanz gekommen. – Die neuen Ziffern kamen aus Indien.
+  - ✓ Sie stammten aus Indien und hatten ein Zeichen für die Null. – Mit der Null lässt sich viel leichter rechnen.
+  - ✗ Sie stammten aus Toledo und waren für Kaufleute erfunden worden. – Sie waren viel älter und kamen aus Indien.
+- Lösung: Sie stammten aus Indien und hatten ein Zeichen für die Null.
+- Erklärung: Die neuen Ziffern kamen aus Indien über die arabische Welt und hatten ein Zeichen für die Null.
 - Link: [../?via=tutor#ziffern-neu](../?via=tutor#ziffern-neu)
 
 ### Aufgabe wissen-weg
@@ -134,5 +137,5 @@ Sammle Wörter und Dinge aus deiner Umgebung, die aus dem Arabischen oder über 
 - Aufgabe: Wie kam antikes Wissen nach Europa? Bringe die Schritte in die richtige Reihenfolge, den frühesten zuerst.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Griechische Gelehrte schreiben Bücher, 2. Arabische Gelehrte übersetzen sie ins Arabische, 3. In Toledo übersetzt man sie ins Lateinische, 4. Die Bücher werden an europäischen Schulen gelesen
-- Erklärung: Das Wissen wanderte von den Griechen über die Araber nach Europa.
+- Erklärung: Das Wissen wanderte von den Griechen über die arabische Welt nach Europa. Jedes Mal half eine Übersetzung.
 - Link: [../?via=tutor#wissen-weg](../?via=tutor#wissen-weg)

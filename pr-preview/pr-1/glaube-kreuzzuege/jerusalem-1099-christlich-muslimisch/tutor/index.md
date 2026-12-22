@@ -45,19 +45,19 @@ Die Eroberung Jerusalems durch die Kreuzfahrer im Jahr 1099, erzählt aus zwei S
 
 ### Ein Ereignis, viele Berichte
 
-Im Juli 1099 nahmen die Kreuzfahrer Jerusalem ein. Dieses Ereignis erzählten später Menschen aus ganz verschiedenen Gruppen. Hier liest du zwei Berichte. Auf der nächsten Seite kommen zwei weitere dazu. Du lernst: Wer etwas erzählt, erzählt es aus seiner Sicht. Die Karte zeigt, wo Jerusalem liegt.
+Im Juli 1099 eroberten die Kreuzfahrer Jerusalem. Menschen aus ganz verschiedenen Gruppen haben davon erzählt. Jeder erzählte aus seiner Sicht, weil er zu einer Seite gehörte und für bestimmte Leser schrieb. Deshalb vergleichst du hier zwei Berichte. Auf der nächsten Seite folgen zwei weitere Sichten. Die Karte beantwortet die Frage: Wer herrschte um 750 und um 1100 in Jerusalem und in der Nachbarschaft?
 
 Interaktiv: Karte um 750 und um 1100 mit Ausschnitt des östlichen Mittelmeers. Um 1100 gibt es an der Küste die Kreuzfahrerstaaten mit Jerusalem, Antiochia und Edessa.
 
 ### Ein christlicher Bericht
 
-Raimund von Aguilers war Priester im Heer der Kreuzfahrer. Er schrieb seinen Bericht kurz nach 1099. Der nächste Text beschreibt Gewalt. Hier ist eine Nacherzählung seiner Worte.
+Bei der Eroberung töteten die Kreuzfahrer viele Muslime und Juden. Raimund von Aguilers, Priester in ihrem Heer, deutete die Gewalt als Gottes Urteil. Die Kreuzfahrer glaubten nämlich, mit ihrem Zug Gottes Willen zu erfüllen. Raimund schrieb seinen Bericht kurz nach 1099. Achtung: Der nächste Text beschreibt Gewalt. Er ist eine Nacherzählung von Raimunds Worten.
 
 > Im Bezirk des alten Tempels sei das Blut so hoch gestanden, dass die Reiter es bis zu den Knien gespürt hätten. Er nennt das ein gerechtes und wunderbares Urteil Gottes, weil an diesem Ort so lange der Glaube der Gegner geherrscht habe.
 >
 > – Raimund von Aguilers, Geschichte der Franken, die Jerusalem eroberten (Nacherzählung, nicht wörtlich), um 1100
 
-Quellenkärtchen zu Raimund von Aguilers:
+Quellenkärtchen zu Raimund von Aguilers: Wer schrieb den Bericht, wann und warum?:
 - Frage | Antwort
 - Was? | Ein Bericht über die Eroberung Jerusalems.
 - Wer? | Raimund von Aguilers, Priester im Kreuzfahrerheer, Augenzeuge.
@@ -68,13 +68,15 @@ Quellenkärtchen zu Raimund von Aguilers:
 
 ### Ein muslimischer Bericht
 
-Ibn al-Athir war ein arabischer Geschichtsschreiber aus Mosul. Er schrieb gut hundert Jahre nach den Ereignissen. Er war also kein Augenzeuge.
+Viele Menschen wurden getötet. Für die Muslime war die Eroberung eine schwere Niederlage, denn auch ihnen ist Jerusalem heilig. Davon erzählt Ibn al-Athir, ein arabischer Geschichtsschreiber aus Mosul. Er war kein Augenzeuge, denn er schrieb etwa 130 Jahre nach den Ereignissen.
 
-> Die Franken eroberten die Stadt. (Muslime nannten damals alle Kreuzfahrer „Franken“.) Eine Woche lang töteten sie Muslime. In der al-Aqsa-Moschee, so schreibt er, hätten sie nach seiner Angabe mehr als 70 000 Menschen umgebracht, auch Gelehrte und Fromme. Die Frommen hätten gebetet, und viele hätten Zuflucht gesucht. Dann hätten die Franken die Schätze genommen.
+Ibn al-Athir nennt die al-Aqsa-Moschee. Sie steht auf dem Tempelberg, also dort, wo Raimunds „Bezirk des alten Tempels“ liegt.
+
+> Die Franken eroberten die Stadt. (Muslime nannten damals alle Kreuzfahrer „Franken“.) Eine Woche lang töteten sie Muslime. In der al-Aqsa-Moschee hätten sie nach seiner Angabe mehr als 70 000 Menschen umgebracht, auch Gelehrte und Fromme. Viele hätten dort gebetet und Zuflucht gesucht. Dann hätten die Franken die Schätze genommen.
 >
 > – Ibn al-Athir, Die vollständige Geschichte (Nacherzählung, nicht wörtlich), um 1230
 
-Quellenkärtchen zu Ibn al-Athir:
+Quellenkärtchen zu Ibn al-Athir: Wer schrieb den Bericht, wann und warum?:
 - Frage | Antwort
 - Was? | Ein Bericht über die Eroberung Jerusalems in einer großen Weltgeschichte.
 - Wer? | Ibn al-Athir, Geschichtsschreiber aus Mosul, kein Augenzeuge.
@@ -85,7 +87,7 @@ Quellenkärtchen zu Ibn al-Athir:
 
 **Merke: Merke**
 
-Beide Berichte sind Quellen. Beide erzählen von Gewalt. Sie sagen aber nicht dasselbe über den Sinn: Der eine sieht Gottes Urteil, der andere eine Niederlage der Muslime. Wer schreibt, schreibt für seine Leser.
+Beide Quellen berichten von Gewalt. Sie deuten sie aber verschieden: Raimund sieht darin Gottes Urteil, Ibn al-Athir eine Niederlage der Muslime. Das liegt auch daran, dass jeder für Leser seiner eigenen Seite schreibt.
 
 ### Übung
 
@@ -103,8 +105,8 @@ Beide Berichte sind Quellen. Beide erzählen von Gewalt. Sie sagen aber nicht da
 
 - Aufgabe: Ordne jede Beschreibung dem passenden Bericht zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Schrieb als Priester im Heer und war bei der Eroberung dabei – Raimund von Aguilers; Schrieb gut hundert Jahre später in Mosul – Ibn al-Athir
-- Erklärung: Autor, Zeit und Ort des Schreibens gehören zur Quelle.
+- Lösung: Schrieb als Priester im Heer und war bei der Eroberung dabei – Raimund von Aguilers; Schrieb etwa 130 Jahre später in Mosul – Ibn al-Athir
+- Erklärung: Um eine Quelle zu verstehen, fragt man, wer sie wann und wo geschrieben hat.
 - Link: [../?via=tutor#quelle-sicht](../?via=tutor#quelle-sicht)
 
 ### Aufgabe augenzeuge
@@ -112,11 +114,12 @@ Beide Berichte sind Quellen. Beide erzählen von Gewalt. Sie sagen aber nicht da
 - Aufgabe: Wer war ein Augenzeuge der Eroberung Jerusalems?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ibn al-Athir – Er schrieb gut hundert Jahre später.
-  - ✗ Papst Urban II. – Er starb 1099 in Rom, kurz nach der Eroberung, und war nicht in Jerusalem.
+  - ✗ Ibn al-Athir – Er schrieb etwa 130 Jahre später.
+  - ✗ Anna Komnena – Sie lebte in Byzanz und war nicht in Jerusalem.
   - ✓ Raimund von Aguilers – Er war Priester im Kreuzfahrerheer und schrieb kurz danach.
+  - ✗ Papst Urban II. – Er starb 1099 in Rom und war nicht in Jerusalem.
 - Lösung: Raimund von Aguilers
-- Erklärung: Ein Augenzeuge war dabei. Das macht seinen Bericht nahe, aber nicht neutral.
+- Erklärung: Ein Augenzeuge war selbst dabei. Deshalb ist sein Bericht nah am Geschehen, aber trotzdem nicht neutral.
 - Link: [../?via=tutor#augenzeuge](../?via=tutor#augenzeuge)
 
 ### Aufgabe berichte-unterschiede
@@ -124,12 +127,13 @@ Beide Berichte sind Quellen. Beide erzählen von Gewalt. Sie sagen aber nicht da
 - Aufgabe: Warum unterscheiden sich die beiden Berichte? Wähle alle richtigen aus.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie wollten verschiedene Leser erreichen. – Die Absicht prägt, was erzählt wird.
-  - ✗ Einer schrieb auf Latein, der andere auf Arabisch, darum erzählen sie anders. – Die Sprache allein erklärt den Unterschied nicht.
-  - ✓ Die Autoren gehörten zu verschiedenen Religionen und Gruppen. – Wer zu einer Seite gehört, sieht oft mit ihren Augen.
-  - ✓ Sie schrieben zu verschiedenen Zeiten. – Einer schrieb kurz danach, der andere erst viel später.
-- Lösung: Sie wollten verschiedene Leser erreichen.; Die Autoren gehörten zu verschiedenen Religionen und Gruppen.; Sie schrieben zu verschiedenen Zeiten.
-- Erklärung: Autor, Zeit und Leser prägen einen Bericht. Darum vergleicht man mehrere Quellen.
+  - ✗ Der eine berichtet von Gewalt, der andere verschweigt die Toten. – Beide Berichte erzählen von Gewalt.
+  - ✓ Die Verfasser schrieben für Leser ihrer jeweils eigenen Seite. – Die Absicht prägt, was erzählt wird.
+  - ✗ Die Verfasser beschreiben zwei verschiedene Eroberungen der Stadt. – Beide berichten von der Eroberung 1099.
+  - ✓ Die Verfasser gehörten zu verschiedenen Religionen und Gruppen. – Wer zu einer Seite gehört, sieht oft mit ihren Augen.
+  - ✓ Der eine schrieb bald danach, der andere erst viel später. – Raimund schrieb kurz danach, Ibn al-Athir etwa 130 Jahre später.
+- Lösung: Die Verfasser schrieben für Leser ihrer jeweils eigenen Seite.; Die Verfasser gehörten zu verschiedenen Religionen und Gruppen.; Der eine schrieb bald danach, der andere erst viel später.
+- Erklärung: Wer schreibt, wann und für wen, prägt den Bericht. Deshalb vergleicht man mehrere Quellen.
 - Link: [../?via=tutor#berichte-unterschiede](../?via=tutor#berichte-unterschiede)
 
 ### Aufgabe zahl-skepsis
@@ -137,12 +141,12 @@ Beide Berichte sind Quellen. Beide erzählen von Gewalt. Sie sagen aber nicht da
 - Aufgabe: Ibn al-Athir nennt eine sehr hohe Zahl von Toten. Was macht Historiker bei dieser Zahl vorsichtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Zahlen aus dem Mittelalter sind immer vollständig erfunden. – Viele Zahlen sind Schätzungen, aber nicht alle sind erfunden.
-  - ✗ Die Zahl stammt aus dem Bericht Raimunds von Aguilers. – Raimund nennt kein solches Bild für die Muslime.
-  - ✓ Er schrieb mehr als hundert Jahre später und wollte Muslime ermutigen. – Zeitabstand und Absicht können Zahlen verändern.
-  - ✗ Er war selbst in Jerusalem gewesen und zählte ungenau. – Er war kein Augenzeuge.
-- Lösung: Er schrieb mehr als hundert Jahre später und wollte Muslime ermutigen.
-- Erklärung: Historiker prüfen Zahlen: Wer schrieb sie, wann und warum?
+  - ✗ Er schrieb als Augenzeuge und stand noch unter dem Schreck. – Er war kein Augenzeuge.
+  - ✓ Er schrieb lange danach und wollte die Muslime ermutigen. – Zeitabstand und Absicht können Zahlen verändern.
+  - ✗ Er übernahm die Zahl aus Raimunds christlichem Bericht. – Raimund nennt keine solche Zahl.
+  - ✗ Er schrieb auf Arabisch, wo man Zahlen nur ungefähr angab. – Die Sprache macht eine Zahl nicht ungenau.
+- Lösung: Er schrieb lange danach und wollte die Muslime ermutigen.
+- Erklärung: Historiker prüfen Zahlen und fragen: Wer schrieb sie, wann und warum?
 - Link: [../?via=tutor#zahl-skepsis](../?via=tutor#zahl-skepsis)
 
 ### Aufgabe berichte-zeit

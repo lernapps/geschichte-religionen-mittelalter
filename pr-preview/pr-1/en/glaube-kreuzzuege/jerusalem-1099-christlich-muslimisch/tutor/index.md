@@ -45,47 +45,49 @@ The capture of Jerusalem by the Crusaders in 1099, told from two views: a Christ
 
 ### One event, many reports
 
-In July 1099 the Crusaders took Jerusalem. People from very different groups told about this event later. Here you read two reports. On the next page two more follow. You learn: whoever tells something tells it from their point of view. The map shows where Jerusalem lies.
+In July 1099 the Crusaders captured Jerusalem. People from very different groups have told about it. Each told it from their own point of view because they belonged to one side and wrote for certain readers. That is why you compare two reports here. Two more views follow on the next page. The map answers the question: who ruled Jerusalem and its neighbourhood about 750 and about 1100?
 
 Interactive: Map about 750 and about 1100 showing the eastern Mediterranean. About 1100 there are Crusader states on the coast with Jerusalem, Antioch and Edessa.
 
 ### A Christian report
 
-Raymond of Aguilers was a priest in the army of the Crusaders. He wrote his report soon after 1099. The next text describes violence. Here is a retelling of his words.
+During the capture the Crusaders killed many Muslims and Jews. Raymond of Aguilers, a priest in their army, interpreted the violence as God’s judgement. For the Crusaders believed that their expedition fulfilled God’s will. Raymond wrote his report soon after 1099. Note: the next text describes violence. It is a retelling of Raymond’s words.
 
 > In the area of the old Temple, he says, the blood stood so high that riders felt it up to their knees. He calls this a just and wonderful judgement of God, because the faith of the opponents had ruled in this place for so long.
 >
 > – Raymond of Aguilers, History of the Franks Who Captured Jerusalem (retelling, not word for word), about 1100
 
-Source card for Raymond of Aguilers:
+Source card for Raymond of Aguilers: who wrote the report, when and why?:
 - Question | Answer
 - What? | A report on the capture of Jerusalem.
 - Who? | Raymond of Aguilers, priest in the Crusader army, eyewitness.
 - When? | Soon after 1099.
 - For whom? | For Christian readers in the West.
 - Why? | He probably wanted to show the victory as God’s will and to justify the Crusade.
-- Remains or tradition? | Tradition: a chronicle written on purpose. The picture of the blood is probably exaggerated.
+- Remnant or tradition? | Tradition: a chronicle written on purpose. The picture of the blood is probably exaggerated.
 
 ### A Muslim report
 
-Ibn al-Athir was an Arab historian from Mosul. He wrote more than a hundred years after the events. So he was not an eyewitness.
+Many people were killed. For the Muslims the capture was a heavy defeat, because Jerusalem is holy to them too. Ibn al-Athir, an Arab historian from Mosul, tells of it. He was not an eyewitness, as he wrote about 130 years after the events.
 
-> The Franks captured the city. (Muslims at the time called all Crusaders “Franks”.) For a week they killed Muslims. In the al-Aqsa mosque, he writes, they killed, by his account, more than 70,000 people, including scholars and pious men. The pious had been praying, and many had sought refuge. Then the Franks took the treasures.
+Ibn al-Athir names the al-Aqsa mosque. It stands on the Temple Mount, that is, where Raymond’s “area of the old Temple” lies.
+
+> The Franks captured the city. (Muslims at the time called all Crusaders “Franks”.) For a week they killed Muslims. In the al-Aqsa mosque, by his account, they killed more than 70,000 people, including scholars and pious men. Many had been praying and seeking refuge there. Then the Franks took the treasures.
 >
 > – Ibn al-Athir, The Complete History (retelling, not word for word), about 1230
 
-Source card for Ibn al-Athir:
+Source card for Ibn al-Athir: who wrote the report, when and why?:
 - Question | Answer
 - What? | A report on the capture of Jerusalem in a large world history.
 - Who? | Ibn al-Athir, historian from Mosul, not an eyewitness.
 - When? | About 1230, some 130 years later.
 - For whom? | For Muslim readers, to tell the history of the Muslims.
 - Why? | He probably wanted to show how the Muslims lost because they were disunited, and to encourage resistance.
-- Remains or tradition? | Tradition: a history written later. Historians think his high number of victims is exaggerated.
+- Remnant or tradition? | Tradition: a history written later. Historians think his high number of victims is exaggerated.
 
 **Remember: Remember**
 
-Both reports are sources. Both tell of violence. But they do not say the same about its meaning: one sees God’s judgement, the other a defeat of the Muslims. Whoever writes, writes for their readers.
+Both sources report violence. But they explain it differently: Raymond sees God’s judgement in it, Ibn al-Athir a defeat of the Muslims. One reason is that each writes for readers on his own side.
 
 ### Practice
 
@@ -103,8 +105,8 @@ Both reports are sources. Both tell of violence. But they do not say the same ab
 
 - Task: Match each description to the fitting report.
 - Answer format: match each item on the left with one on the right
-- Solution: Wrote as a priest in the army and was there at the capture – Raymond of Aguilers; Wrote more than a hundred years later in Mosul – Ibn al-Athir
-- Explanation: Author, time and place of writing are part of the source.
+- Solution: Wrote as a priest in the army and was there at the capture – Raymond of Aguilers; Wrote about 130 years later in Mosul – Ibn al-Athir
+- Explanation: To understand a source, you ask who wrote it, when and where.
 - Link: [../?via=tutor#quelle-sicht](../?via=tutor#quelle-sicht)
 
 ### Exercise augenzeuge
@@ -112,11 +114,12 @@ Both reports are sources. Both tell of violence. But they do not say the same ab
 - Task: Who was an eyewitness of the capture of Jerusalem?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Ibn al-Athir – He wrote more than a hundred years later.
-  - ✗ Pope Urban II – He died in Rome in 1099, soon after the capture, and was not in Jerusalem.
+  - ✗ Ibn al-Athir – He wrote about 130 years later.
+  - ✗ Anna Komnena – She lived in Byzantium and was not in Jerusalem.
   - ✓ Raymond of Aguilers – He was a priest in the Crusader army and wrote soon after.
+  - ✗ Pope Urban II – He died in Rome in 1099 and was not in Jerusalem.
 - Solution: Raymond of Aguilers
-- Explanation: An eyewitness was there. This makes the report close, but not neutral.
+- Explanation: An eyewitness was there in person. So the report is close to the events, but still not neutral.
 - Link: [../?via=tutor#augenzeuge](../?via=tutor#augenzeuge)
 
 ### Exercise berichte-unterschiede
@@ -124,12 +127,13 @@ Both reports are sources. Both tell of violence. But they do not say the same ab
 - Task: Why do the two reports differ? Choose all that are right.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ They wanted to reach different readers. – The intention shapes what is told.
-  - ✗ One wrote in Latin, the other in Arabic, so they tell it differently. – The language alone does not explain the difference.
+  - ✗ One reports violence, the other says nothing about the dead. – Both reports tell of violence.
+  - ✓ The authors each wrote for readers on their own side. – The intention shapes what is told.
+  - ✗ The authors describe two different captures of the city. – Both report on the capture of 1099.
   - ✓ The authors belonged to different religions and groups. – Whoever belongs to one side often sees through its eyes.
-  - ✓ They wrote at different times. – One wrote soon after, the other much later.
-- Solution: They wanted to reach different readers.; The authors belonged to different religions and groups.; They wrote at different times.
-- Explanation: Author, time and readers shape a report. That is why several sources are compared.
+  - ✓ One wrote soon after, the other only much later. – Raymond wrote soon after, Ibn al-Athir about 130 years later.
+- Solution: The authors each wrote for readers on their own side.; The authors belonged to different religions and groups.; One wrote soon after, the other only much later.
+- Explanation: Who writes, when and for whom shapes a report. That is why several sources are compared.
 - Link: [../?via=tutor#berichte-unterschiede](../?via=tutor#berichte-unterschiede)
 
 ### Exercise zahl-skepsis
@@ -137,11 +141,11 @@ Both reports are sources. Both tell of violence. But they do not say the same ab
 - Task: Ibn al-Athir names a very high number of dead. What makes historians careful about this number?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Numbers from the Middle Ages are always completely invented. – Many numbers are estimates, but not all are invented.
-  - ✗ The number comes from the report of Raymond of Aguilers. – Raymond gives no such figure for the Muslims.
-  - ✓ He wrote more than a hundred years later and wanted to encourage Muslims. – Time gap and intention can change numbers.
-  - ✗ He had been in Jerusalem himself and counted inaccurately. – He was not an eyewitness.
-- Solution: He wrote more than a hundred years later and wanted to encourage Muslims.
+  - ✗ He wrote as an eyewitness and was still in shock. – He was not an eyewitness.
+  - ✓ He wrote long afterwards and wanted to encourage the Muslims. – Time gap and intention can change numbers.
+  - ✗ He took the number from Raymond’s Christian report. – Raymond gives no such number.
+  - ✗ He wrote in Arabic, where numbers were only given roughly. – A language does not make a number inaccurate.
+- Solution: He wrote long afterwards and wanted to encourage the Muslims.
 - Explanation: Historians check numbers: who wrote them, when and why?
 - Link: [../?via=tutor#zahl-skepsis](../?via=tutor#zahl-skepsis)
 

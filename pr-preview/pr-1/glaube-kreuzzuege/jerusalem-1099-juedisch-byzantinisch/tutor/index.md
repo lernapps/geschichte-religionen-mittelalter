@@ -45,13 +45,15 @@ Zwei weitere Sichten auf die Kreuzzüge: Juden in Jerusalem und im Rheinland und
 
 ### Zwei weitere Stimmen
 
-Auf der letzten Seite hast du einen christlichen und einen muslimischen Bericht gelesen. Auch Juden und Menschen in Byzanz erlebten die Kreuzzüge. Hier hörst du ihre Sicht. Danach kannst du vier Sichten auf die Kreuzzüge vergleichen.
+Auf der letzten Seite hast du einen christlichen und einen muslimischen Bericht gelesen. Die Kreuzzüge trafen aber auch Juden und die Menschen in Byzanz. Weil ihre Lage anders war, erzählen sie anderes. Danach kannst du vier Sichten auf die Kreuzzüge vergleichen.
 
 ### Eine jüdische Sicht
 
-1096 zogen Gruppen von Kreuzfahrern durch das Rheinland. In Städten wie Speyer, Worms und Mainz griffen sie jüdische Gemeinden an. Viele Jüdinnen und Juden wurden getötet. Einige Bischöfe und Nachbarn versuchten, sie zu schützen. Jüdische Chroniken erzählen davon. Der Aufruf des Papstes verlangte diese Gewalt nicht. Die hebräischen Chroniken sind eine weitere Quelle, die hier nicht abgedruckt ist.
+**1096 im Rheinland:** Jüdische Familien lebten seit Langem in Städten wie Speyer, Worms und Mainz. 1096 überfielen Gruppen von Kreuzfahrern ihre Gemeinden und töteten viele Jüdinnen und Juden. Jüdische Chroniken erzählen davon.
 
-1099 wurden auch in Jerusalem Juden getötet oder gefangen genommen. Briefe aus der Kairoer Geniza, einer Sammlung alter jüdischer Texte, zeigen: Jüdische Gemeinden in Ägypten sammelten Geld und kauften Gefangene und Torarollen frei.
+Die Täter sahen in den Juden Feinde des christlichen Glaubens, und viele wollten ihren Besitz rauben. Nichts davon rechtfertigt die Morde. Auch der Aufruf des Papstes verlangte diese Gewalt nicht. Einige Bischöfe und Nachbarn versuchten, die Bedrohten zu schützen.
+
+**1099 in Jerusalem:** Auch hier wurden Juden getötet oder gefangen genommen. Jüdische Gemeinden in Ägypten wollten die Gefangenen retten, denn Gefangene freizukaufen gilt im Judentum als wichtige Pflicht. Deshalb sammelten sie Geld und kauften Gefangene und Torarollen frei. Das zeigen Briefe aus der Kairoer Geniza, einer Sammlung alter jüdischer Texte.
 
 Bild: Ein Blatt mit dicht beschriebenen Zeilen in hebräischer Schrift, mit Rissen und Flecken. Bildunterschrift: Beispiel eines Briefes aus der Kairoer Geniza, geschrieben von Abraham, dem Sohn des Maimonides, im frühen 13. Jahrhundert. Er stammt nicht von 1099, zeigt aber, wie solche Briefe aussehen.
 
@@ -59,7 +61,7 @@ Bild: Ein Blatt mit dicht beschriebenen Zeilen in hebräischer Schrift, mit Riss
 >
 > – Briefe der Kairoer Geniza, jüdische Gemeinden, Briefe nach 1099 (Nacherzählung des Sinnes, nicht wörtlich), 1099
 
-Quellenkärtchen zu den Geniza-Briefen:
+Quellenkärtchen zu den Geniza-Briefen: Wer schrieb sie, wann und warum?:
 - Frage | Antwort
 - Was? | Briefe über den Freikauf von Gefangenen nach der Eroberung Jerusalems.
 - Wer? | Mitglieder jüdischer Gemeinden in Ägypten und Palästina.
@@ -70,13 +72,13 @@ Quellenkärtchen zu den Geniza-Briefen:
 
 ### Eine byzantinische Sicht
 
-Anna Komnena war die Tochter des Kaisers Alexios von Byzanz. Sie schrieb das Leben ihres Vaters auf.
+Der Kaiser von Byzanz hatte um Hilfe gebeten, um verlorenes Land zurückzugewinnen. Doch die Heere aus dem Westen hatten eigene Ziele. Deshalb misstrauten beide Seiten einander. Davon erzählt Anna Komnena, die Tochter von Kaiser Alexios. Sie schrieb das Leben ihres Vaters auf.
 
-> Der Kaiser hatte um Hilfstruppen gebeten. Doch es kamen ganze Heere mit Anführern, die ihm nicht trauten. Er ließ sie schwören, eroberte Städte dem Reich zurückzugeben. Anna erzählt, dass das nicht allen gefiel.
+> Der Kaiser hatte um Hilfstruppen gebeten. Doch es kamen ganze Heere, und ihre Anführer trauten ihm nicht. Er ließ sie schwören: Was wir erobern, geben wir dem Reich zurück. Anna erzählt, dass das nicht allen gefiel.
 >
 > – Anna Komnena, Alexias (Nacherzählung, nicht wörtlich), um 1148
 
-Quellenkärtchen zu Anna Komnena:
+Quellenkärtchen zu Anna Komnena: Wer schrieb den Bericht, wann und warum?:
 - Frage | Antwort
 - Was? | Ein Geschichtswerk über das Leben von Kaiser Alexios und die Ankunft der Kreuzfahrer.
 - Wer? | Anna Komnena, Tochter des Kaisers, Gelehrte.
@@ -101,8 +103,8 @@ Quellenkärtchen zu Anna Komnena:
 
 - Aufgabe: Welche Sicht steht hinter welchem Satz?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Der Sieg zeigt Gottes Willen. – Christlicher Priester im Heer; Die Muslime verloren, weil sie zerstritten waren. – Muslimischer Geschichtsschreiber; Wir kaufen Gefangene und Torarollen frei. – Jüdische Gemeinde; Der Kaiser ließ die Anführer schwören, Städte zurückzugeben. – Kaisertochter in Byzanz
-- Erklärung: Jeder Satz gehört zu der Gruppe, deren Erfahrung er beschreibt.
+- Lösung: Gott selbst hat so über die Stadt geurteilt. – Christlicher Priester im Heer; Wären wir einig gewesen, hätten wir die Stadt gehalten. – Muslimischer Geschichtsschreiber; Schickt Geld, damit noch mehr von uns frei werden. – Jüdische Gemeinde; Diese Heere machten meinem Vater neue Sorgen. – Kaisertochter in Byzanz
+- Erklärung: Jeder Satz passt zu dem, was eine Gruppe erlebte und wollte.
 - Link: [../?via=tutor#vier-sichten](../?via=tutor#vier-sichten)
 
 ### Aufgabe multiperspektiv
@@ -110,20 +112,20 @@ Quellenkärtchen zu Anna Komnena:
 - Aufgabe: Was gewinnt man, wenn man mehrere Sichten vergleicht? Wähle alle richtigen aus.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Man sieht, wer was erlebte und warum es verschieden erzählt wird. – Verschiedene Gruppen erlebten dasselbe Ereignis ganz anders.
-  - ✓ Man kann Übertreibungen und Lücken leichter erkennen. – Was eine Quelle verschweigt, nennt oft eine andere.
-  - ✗ Man findet die eine Quelle, die immer die volle Wahrheit sagt. – Jede Quelle hat eine Sicht und Grenzen.
-  - ✗ Man entscheidet, welche Gruppe damals recht hatte. – Es geht ums Verstehen, nicht um ein Urteil über Gruppen.
-- Lösung: Man sieht, wer was erlebte und warum es verschieden erzählt wird.; Man kann Übertreibungen und Lücken leichter erkennen.
-- Erklärung: Mehrere Quellen helfen, ein Ereignis genauer zu verstehen.
+  - ✗ Man erhält die genaue Zahl der Toten, wenn man Angaben mittelt. – Ein Mittelwert macht unsichere Zahlen nicht sicher.
+  - ✓ Man versteht, warum Gruppen dasselbe verschieden erzählen. – Verschiedene Gruppen erlebten dasselbe Ereignis ganz anders.
+  - ✗ Man erkennt, welche Gruppe damals richtig gehandelt hat. – Es geht ums Verstehen, nicht um ein Urteil über Gruppen.
+  - ✓ Man bemerkt eher, wo ein Bericht übertreibt oder etwas weglässt. – Was eine Quelle verschweigt, nennt oft eine andere.
+- Lösung: Man versteht, warum Gruppen dasselbe verschieden erzählen.; Man bemerkt eher, wo ein Bericht übertreibt oder etwas weglässt.
+- Erklärung: Wer mehrere Quellen vergleicht, versteht ein Ereignis genauer.
 - Link: [../?via=tutor#multiperspektiv](../?via=tutor#multiperspektiv)
 
 ### Aufgabe quellen-inhalt
 
 - Aufgabe: Welche Quelle erzählt was?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Briefe der Geniza – Gemeinden kaufen Gefangene und Torarollen frei; Anna Komnena – Der Kaiser lässt die Anführer schwören, Städte zurückzugeben; Chroniken von 1096 – Angriffe auf jüdische Gemeinden im Rheinland
-- Erklärung: Jede Quelle zeigt einen anderen Teil des Geschehens.
+- Lösung: Briefe der Geniza – Freikauf von Menschen aus Jerusalem; Anna Komnena – Misstrauen zwischen dem Kaiser und den Heeren; Jüdische Chroniken – Überfälle auf Gemeinden im Rheinland
+- Erklärung: Jede Quelle zeigt einen anderen Teil des Geschehens, weil jede Gruppe anderes erlebte.
 - Link: [../?via=tutor#quellen-inhalt](../?via=tutor#quellen-inhalt)
 
 ### Aufgabe papst-1096
@@ -131,5 +133,5 @@ Quellenkärtchen zu Anna Komnena:
 - Aufgabe: Der Papst ordnete die Angriffe auf jüdische Gemeinden im Rheinland 1096 an.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Falsch. Der Aufruf von Clermont verlangte diese Gewalt nicht. Gruppen von Kreuzfahrern griffen aus eigenem Antrieb an.
+- Erklärung: Falsch. Der Aufruf von Clermont verlangte diese Gewalt nicht. Die Gruppen von Kreuzfahrern, die die Gemeinden überfielen, sind selbst für ihre Taten verantwortlich.
 - Link: [../?via=tutor#papst-1096](../?via=tutor#papst-1096)

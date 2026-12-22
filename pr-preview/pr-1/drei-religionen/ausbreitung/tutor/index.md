@@ -45,21 +45,25 @@ Die schnelle Ausbreitung des Islam von Arabien bis nach Spanien: Ablauf, Gründe
 
 ### Erst die Karte, dann der Text
 
-Auf der letzten Seite starb Mohammed 632. Wie ging es weiter? Schalte die Karte zwischen den drei Ständen um und sieh, was sich ändert. Ein dicker Rand zeigt, was neu ist. Danach kannst du beschreiben, wie sich der Islam ausbreitete.
+Mohammed starb 632. Seine Anhänger hielten an ihrem Glauben fest. Außerdem gründeten sie ein großes Reich. Die Karte beantwortet die Frage, wie weit die Herrschaft der Muslime zu drei Zeiten reichte. Schalte zwischen den Ständen um. Ein dicker Rand zeigt, was neu ist. Die Karte nennt auch Byzanz, das Oströmische Reich, und das lateinische Europa: die Gebiete, in denen die Kirche Latein sprach. Nach der Seite kannst du beschreiben, wie und warum sich der Islam ausbreitete.
 
 Interaktiv: Karte der Mittelmeerwelt in drei Ständen: um 632, um 650 und um 750. Die islamische Welt wächst von der Arabischen Halbinsel bis nach Spanien und Mittelasien. Byzanz und das lateinische Europa werden kleiner oder bleiben gleich.
 
 ### Was geschah?
 
-Nach Mohammeds Tod führten **Kalifen** die Muslime. „Kalif“ heißt „Nachfolger“. Die Kalifen waren politische und religiöse Führer.
+**Die Kalifen:** Nach Mohammeds Tod brauchte die Gemeinde neue Führer. Das wurden die **Kalifen**. „Kalif“ heißt „Nachfolger“. Sie führten die Muslime im Glauben und regierten sie zugleich.
 
-Die Heere der Araber zogen schnell nach Norden, Westen und Osten. Sie besiegten Truppen von Byzanz und des Perserreiches. 636 fiel Syrien, kurz danach Ägypten. Bis 698 war Nordafrika erobert, auch die Stadt Karthago. 711 setzten Heere nach Spanien über. 732 stoppten Franken die Heere bei Poitiers in Frankreich. Zuerst war Medina der Sitz der Kalifen, dann Damaskus, ab 762 Bagdad.
+**Die Eroberungen:** Unter den Kalifen zogen die Heere der Araber nach Norden, Westen und Osten. Viele Krieger wollten die Herrschaft der Muslime ausbreiten, viele hofften auch auf Beute und Land. Dabei besiegten sie die Truppen von Byzanz, dem Oströmischen Reich, und des Perserreiches. 636 fiel Syrien, kurz danach Ägypten. Bis 698 war Nordafrika mit der Stadt Karthago erobert. 711 setzten Heere nach Spanien über, und erst 732 stoppten die Franken sie bei Poitiers in Frankreich.
+
+**Der Sitz der Kalifen:** Er lag zuerst in Medina, dann in Damaskus und ab 762 in Bagdad.
 
 - **Kalif**: Der Nachfolger Mohammeds als Führer der Muslime.
 
 ### Warum so schnell?
 
-Historikerinnen und Historiker nennen mehrere Gründe. Byzanz und Persien hatten lange gegeneinander Krieg geführt und waren erschöpft. Die arabischen Reiterheere waren beweglich. Viele Menschen in den eroberten Städten erlebten die neuen Herren als nicht schlimmer als die alten. Juden und Christen durften ihren Glauben behalten, sie zahlten dafür eine Schutzsteuer und hatten Einschränkungen.
+**Schwache Gegner:** Warum ging die Ausbreitung so schnell? Historikerinnen und Historiker nennen mehrere Gründe. Byzanz und Persien hatten lange gegeneinander Krieg geführt und waren deshalb erschöpft. Die arabischen Reiterheere waren dagegen beweglich.
+
+**Die Menschen in den eroberten Städten:** Viele erlebten die neuen Herren als nicht schlimmer als die alten. Juden und Christen durften ihren Glauben behalten. Dafür mussten sie eine Schutzsteuer zahlen. Im Gegenzug sollten die neuen Herrscher ihr Leben und ihren Besitz schützen und sie ihren Glauben ausüben lassen. Sie hatten aber weniger Rechte als Muslime. Trotzdem konnten viele ihr Leben weiterführen, und auch deshalb fanden sie sich mit der neuen Herrschaft ab.
 
 ### Übung
 
@@ -73,17 +77,19 @@ Historikerinnen und Historiker nennen mehrere Gründe. Byzanz und Persien hatten
 
 - Aufgabe `schutzsteuer` (unten)
 
+- Aufgabe `eroberte-staedte` (unten)
+
 ### Aufgabe folge-syrien
 
 - Aufgabe: Syrien und Ägypten wurden nach 636 arabisch. Was bedeutete das für Byzanz?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Es verlor reiche Provinzen im Osten und Süden an die Kalifen. – Syrien und Ägypten waren wichtige und reiche Gebiete von Byzanz.
-  - ✗ Es gab die Gebiete freiwillig an die Perser zurück. – Auch das Perserreich wurde von den Arabern besiegt, es bekam nichts zurück.
-  - ✗ Es musste die Gebiete mit dem Papst in Rom teilen. – Der Papst herrschte dort nie. Die Gebiete gingen an die Kalifen.
-  - ✗ Es behielt die Gebiete, verlor aber seine Hauptstadt. – Konstantinopel blieb Hauptstadt, die Gebiete im Osten gingen verloren.
-- Lösung: Es verlor reiche Provinzen im Osten und Süden an die Kalifen.
-- Erklärung: Byzanz verlor den reichen Osten und Süden. Es blieb ein kleineres Reich um Konstantinopel.
+  - ✗ Es verlor arme Randgebiete und gewann dafür Land von den Persern dazu. – Die verlorenen Gebiete waren reich, und auch Persien wurde von den Arabern besiegt.
+  - ✗ Es behielt die Gebiete, musste aber die Kalifen als Oberherren anerkennen. – Die Gebiete gingen ganz an die Kalifen.
+  - ✓ Es verlor reiche Provinzen im Osten und Süden an das Reich der Kalifen. – Syrien und Ägypten waren wichtige und reiche Gebiete von Byzanz.
+  - ✗ Es verlor seine Hauptstadt, und der Kaiser zog deshalb nach Rom um. – Konstantinopel blieb die Hauptstadt.
+- Lösung: Es verlor reiche Provinzen im Osten und Süden an das Reich der Kalifen.
+- Erklärung: Byzanz verlor den reichen Osten und Süden. Deshalb blieb nur ein kleineres Reich um Konstantinopel.
 - Link: [../?via=tutor#folge-syrien](../?via=tutor#folge-syrien)
 
 ### Aufgabe eroberungen-reihenfolge
@@ -96,15 +102,15 @@ Historikerinnen und Historiker nennen mehrere Gründe. Byzanz und Persien hatten
 
 ### Aufgabe gruende-schnell
 
-- Aufgabe: Welche Gründe nennen Historikerinnen und Historiker für die schnelle Ausbreitung? Wähle alle richtigen aus.
+- Aufgabe: Was machte die Eroberungen für die Heere der Araber leichter? Wähle alle richtigen aus.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Byzanz und Persien waren durch lange Kriege erschöpft. – Der lange Krieg zwischen den beiden Mächten hatte sie geschwächt.
-  - ✓ Die arabischen Reiterheere waren beweglich. – Schnelle Reiter konnten große Räume durchqueren.
-  - ✓ Juden und Christen durften ihren Glauben behalten, wenn sie eine Steuer zahlten. – Das machte die neue Herrschaft für viele Menschen erträglich.
-  - ✗ Die Heere der Kalifen waren viel größer als die ihrer Gegner. – Die Gegner waren nicht unterlegen an Zahl. Sie waren erschöpft und uneins.
-- Lösung: Byzanz und Persien waren durch lange Kriege erschöpft.; Die arabischen Reiterheere waren beweglich.; Juden und Christen durften ihren Glauben behalten, wenn sie eine Steuer zahlten.
-- Erklärung: Mehrere Gründe wirkten zusammen: die Schwäche der Gegner, die Beweglichkeit der Heere und die Behandlung der Unterworfenen.
+  - ✗ Die Perser halfen den Arabern im Kampf gegen Byzanz. – Die Araber kämpften auch gegen die Perser.
+  - ✓ Die arabischen Reiterheere waren sehr beweglich. – Schnelle Reiter konnten große Räume durchqueren.
+  - ✗ Die Heere der Kalifen waren viel größer als alle anderen. – Sie waren nicht viel größer. Ihre Gegner waren aber erschöpft.
+- Lösung: Byzanz und Persien waren durch lange Kriege erschöpft.; Die arabischen Reiterheere waren sehr beweglich.
+- Erklärung: Zwei Gründe wirkten zusammen: Die Gegner waren erschöpft, und die Heere der Araber waren beweglich.
 - Link: [../?via=tutor#gruende-schnell](../?via=tutor#gruende-schnell)
 
 ### Aufgabe abfinden
@@ -112,18 +118,31 @@ Historikerinnen und Historiker nennen mehrere Gründe. Byzanz und Persien hatten
 - Aufgabe: Viele Menschen in den eroberten Städten fanden sich mit den neuen Herren ab. Was erklärt das am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Kalifen ließen die alten Herrscher als Berater weiterregieren. – Die Herrscher von Byzanz und Persien verloren ihre Macht.
-  - ✓ Juden und Christen durften ihren Glauben behalten, wenn sie die Schutzsteuer zahlten. – Das Leben ging für viele weiter, mit Steuer und Einschränkungen.
-  - ✗ Die Kalifen schafften alle Steuern für die eroberten Städte ab. – Es gab Steuern, auch die Schutzsteuer.
-  - ✗ Die meisten Einwohner wurden sofort Muslime und waren zufrieden. – Der Glaubenswechsel geschah erst nach und nach.
-- Lösung: Juden und Christen durften ihren Glauben behalten, wenn sie die Schutzsteuer zahlten.
-- Erklärung: Ein wichtiger Grund war die Regel für Juden und Christen: Glaube bleibt, Schutzsteuer wird gezahlt.
+  - ✗ Die Kalifen ließen die alten Herrscher in den Städten weiterregieren. – Die Herrscher von Byzanz und Persien verloren dort ihre Macht.
+  - ✗ Die Kalifen schafften die Steuern für die Einwohner der Städte ab. – Es gab Steuern, für Juden und Christen auch die Schutzsteuer.
+  - ✓ Juden und Christen durften gegen eine Steuer ihren Glauben behalten. – Deshalb konnten viele ihr Leben weiterführen.
+  - ✗ Die Einwohner durften die neuen Herrscher selbst wählen und absetzen. – Die Kalifen wurden nicht von den eroberten Städten gewählt.
+- Lösung: Juden und Christen durften gegen eine Steuer ihren Glauben behalten.
+- Erklärung: Ein wichtiger Grund: Juden und Christen durften ihren Glauben behalten, wenn sie die Schutzsteuer zahlten.
 - Link: [../?via=tutor#abfinden](../?via=tutor#abfinden)
 
 ### Aufgabe schutzsteuer
 
-- Aufgabe: Juden und Christen behielten unter den Kalifen in der Regel ihren Glauben, zahlten aber eine zusätzliche Steuer.
+- Aufgabe: Wer die Schutzsteuer zahlte, hatte dieselben Rechte wie ein Muslim.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: Richtig. Das war die Regel der Schutzsteuer. Dazu gab es Einschränkungen.
+- Lösung: Die Aussage stimmt nicht.
+- Erklärung: Falsch. Juden und Christen wurden geschützt und durften ihren Glauben ausüben, hatten aber weniger Rechte als Muslime.
 - Link: [../?via=tutor#schutzsteuer](../?via=tutor#schutzsteuer)
+
+### Aufgabe eroberte-staedte
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage nach Mohammeds Tod war, was die Krieger zum Erobern brachte und warum viele Bewohner sich mit den neuen Herren abfanden.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Ich habe genannt, dass Byzanz und Persien durch lange Kriege erschöpft waren. Quelle: [/drei-religionen/ausbreitung/#gruende](../../../drei-religionen/ausbreitung/#gruende)
+  - P2 (Inhalt) Ich habe genannt, dass viele Krieger die Herrschaft der Muslime ausbreiten wollten und auf Beute und Land hofften. Quelle: [/drei-religionen/ausbreitung/#ablauf](../../../drei-religionen/ausbreitung/#ablauf)
+  - P3 (Inhalt) Ich habe mit „weil“ oder „deshalb“ erklärt, warum sich viele Bewohner mit den neuen Herren abfanden. Quelle: [/drei-religionen/ausbreitung/#gruende](../../../drei-religionen/ausbreitung/#gruende)
+  - P4 (Inhalt) Ich habe genannt, dass Juden und Christen eine Schutzsteuer zahlten und weniger Rechte als Muslime hatten. Quelle: [/drei-religionen/ausbreitung/#gruende](../../../drei-religionen/ausbreitung/#gruende)
+- Musterantwort: Nach Mohammeds Tod führten die Kalifen die Muslime. Ihre Heere eroberten weite Länder, weil viele Krieger die Herrschaft der Muslime ausbreiten wollten und auf Beute und Land hofften. Byzanz und Persien waren nach langen Kriegen erschöpft. Viele Bewohner fanden die neuen Herren nicht schlimmer als die alten. Juden und Christen durften ihren Glauben behalten und wurden geschützt. Dafür zahlten sie eine Schutzsteuer, und sie hatten weniger Rechte als Muslime. Deshalb konnten viele ihr Leben weiterführen und fanden sich mit der neuen Herrschaft ab.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#eroberte-staedte](../?via=tutor#eroberte-staedte)

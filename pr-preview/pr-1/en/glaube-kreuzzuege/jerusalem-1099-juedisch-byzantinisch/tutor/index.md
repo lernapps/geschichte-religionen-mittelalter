@@ -45,13 +45,15 @@ Two more views of the Crusades: Jews in Jerusalem and the Rhineland, and the imp
 
 ### Two more voices
 
-On the last page you read a Christian and a Muslim report. Jews and people in Byzantium also lived through the Crusades. Here you hear their view. Afterwards you can compare four views of the Crusades.
+On the last page you read a Christian and a Muslim report. But the Crusades also affected Jews and the people in Byzantium. Because their situation was different, they tell other things. Afterwards you can compare four views of the Crusades.
 
 ### A Jewish view
 
-In 1096 groups of Crusaders marched through the Rhineland. In towns such as Speyer, Worms and Mainz they attacked Jewish communities. Many Jews were killed. Some bishops and neighbours tried to protect them. Jewish chronicles tell of this. The pope’s call did not demand this violence. The Hebrew chronicles are another source that is not printed here.
+**1096 in the Rhineland:** Jewish families had long lived in towns such as Speyer, Worms and Mainz. In 1096 groups of Crusaders attacked their communities and killed many Jews. Jewish chronicles tell of this.
 
-In 1099 Jews were also killed or taken prisoner in Jerusalem. Letters from the Cairo Geniza, a collection of old Jewish texts, show that Jewish communities in Egypt raised money and bought back prisoners and Torah scrolls.
+The attackers saw the Jews as enemies of the Christian faith, and many wanted to rob their property. None of this justifies the murders. Nor did the pope’s call demand this violence. Some bishops and neighbours tried to protect those in danger.
+
+**1099 in Jerusalem:** Here, too, Jews were killed or taken prisoner. Jewish communities in Egypt wanted to save the prisoners, because buying prisoners free is an important duty in Judaism. So they raised money and bought back prisoners and Torah scrolls. Letters from the Cairo Geniza, a collection of old Jewish texts, show this.
 
 Picture: A sheet densely covered with lines in Hebrew script, with tears and stains. Caption: Example of a letter from the Cairo Geniza, written by Abraham, the son of Maimonides, in the early 13th century. It is not from 1099, but shows what such letters look like.
 
@@ -59,31 +61,31 @@ Picture: A sheet densely covered with lines in Hebrew script, with tears and sta
 >
 > – Letters from the Cairo Geniza, Jewish communities, Letters after 1099 (retelling of the sense, not word for word), 1099
 
-Source card for the Geniza letters:
+Source card for the Geniza letters: who wrote them, when and why?:
 - Question | Answer
 - What? | Letters about buying back prisoners after the capture of Jerusalem.
 - Who? | Members of Jewish communities in Egypt and Palestine.
 - When? | Soon after 1099.
 - For whom? | For other Jewish communities who could help.
 - Why? | They wanted to raise money and save prisoners.
-- Remains or tradition? | Remains: letters, not written for later times but for daily life.
+- Remnant or tradition? | Remnant: letters, not written for later times but for daily life.
 
 ### A Byzantine view
 
-Anna Komnena was the daughter of Emperor Alexios of Byzantium. She wrote down the life of her father.
+The emperor of Byzantium had asked for help in order to win back lost land. But the armies from the West had goals of their own. So the two sides distrusted each other. Anna Komnena, the daughter of Emperor Alexios, tells of this. She wrote down the life of her father.
 
-> The emperor had asked for auxiliary troops. But whole armies came with leaders who did not trust him. He made them swear to return conquered cities to the empire. Anna tells that this did not please everyone.
+> The emperor had asked for auxiliary troops. But whole armies came, and their leaders did not trust him. He made them swear: What we conquer, we will give back to the empire. Anna tells that this did not please everyone.
 >
 > – Anna Komnena, Alexiad (retelling, not word for word), about 1148
 
-Source card for Anna Komnena:
+Source card for Anna Komnena: who wrote the report, when and why?:
 - Question | Answer
 - What? | A historical work on the life of Emperor Alexios and the arrival of the Crusaders.
 - Who? | Anna Komnena, the emperor’s daughter, a scholar.
 - When? | About 1148, some 50 years later.
 - For whom? | For educated readers in Byzantium.
 - Why? | She wanted to praise her father and explain why the armies from the West caused problems.
-- Remains or tradition? | Tradition: a work that was written on purpose.
+- Remnant or tradition? | Tradition: a work that was written on purpose.
 
 - **Multiple perspectives**: Looking at an event from several viewpoints in order to understand it better.
 
@@ -101,8 +103,8 @@ Source card for Anna Komnena:
 
 - Task: Which view stands behind which sentence?
 - Answer format: match each item on the left with one on the right
-- Solution: The victory shows God’s will. – Christian priest in the army; The Muslims lost because they were divided. – Muslim historian; We are buying back prisoners and Torah scrolls. – Jewish community; The emperor made the leaders swear to return cities. – Emperor’s daughter in Byzantium
-- Explanation: Each sentence belongs to the group whose experience it describes.
+- Solution: God himself has passed this judgement on the city. – Christian priest in the army; Had we been united, we would have held the city. – Muslim historian; Send money so that more of us can go free. – Jewish community; These armies gave my father new worries. – Emperor’s daughter in Byzantium
+- Explanation: Each sentence fits what one group experienced and wanted.
 - Link: [../?via=tutor#vier-sichten](../?via=tutor#vier-sichten)
 
 ### Exercise multiperspektiv
@@ -110,20 +112,20 @@ Source card for Anna Komnena:
 - Task: What do you gain when you compare several views? Choose all that are right.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ You see who experienced what and why it is told differently. – Different groups experienced the same event in very different ways.
-  - ✓ You can spot exaggerations and gaps more easily. – What one source leaves out, another often mentions.
-  - ✗ You find the one source that always tells the full truth. – Every source has a view and limits.
-  - ✗ You decide which group was right back then. – The aim is understanding, not a verdict on groups.
-- Solution: You see who experienced what and why it is told differently.; You can spot exaggerations and gaps more easily.
-- Explanation: Several sources help to understand an event more precisely.
+  - ✗ You get the exact number of dead by averaging the figures. – An average does not make uncertain numbers certain.
+  - ✓ You understand why groups tell the same thing differently. – Different groups experienced the same event in very different ways.
+  - ✗ You see which group acted rightly back then. – The aim is understanding, not a verdict on groups.
+  - ✓ You notice more easily where a report exaggerates or leaves things out. – What one source leaves out, another often mentions.
+- Solution: You understand why groups tell the same thing differently.; You notice more easily where a report exaggerates or leaves things out.
+- Explanation: Comparing several sources helps you understand an event more precisely.
 - Link: [../?via=tutor#multiperspektiv](../?via=tutor#multiperspektiv)
 
 ### Exercise quellen-inhalt
 
 - Task: Which source tells what?
 - Answer format: match each item on the left with one on the right
-- Solution: Geniza letters – Communities buy back prisoners and Torah scrolls; Anna Komnena – The emperor makes the leaders swear to return cities; Chronicles of 1096 – Attacks on Jewish communities in the Rhineland
-- Explanation: Each source shows a different part of the events.
+- Solution: Geniza letters – Buying people from Jerusalem free; Anna Komnena – Distrust between the emperor and the armies; Jewish chronicles – Attacks on communities in the Rhineland
+- Explanation: Each source shows a different part of the events, because each group experienced something else.
 - Link: [../?via=tutor#quellen-inhalt](../?via=tutor#quellen-inhalt)
 
 ### Exercise papst-1096
@@ -131,5 +133,5 @@ Source card for Anna Komnena:
 - Task: The pope ordered the attacks on Jewish communities in the Rhineland in 1096.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: False. The call at Clermont did not demand this violence. Groups of Crusaders attacked on their own.
+- Explanation: False. The call at Clermont did not demand this violence. The groups of Crusaders who attacked the communities are themselves responsible for their deeds.
 - Link: [../?via=tutor#papst-1096](../?via=tutor#papst-1096)

@@ -45,7 +45,7 @@ What happened after 1099: Saladin, the Fourth Crusade, the treaty of 1229, the e
 
 ### What came after 1099?
 
-The First Crusade was not the only one. In total there were several until 1291. Afterwards the Crusader states disappeared. On this page you learn the most important stations and consequences. Afterwards you can say what the Crusades changed.
+The capture of Jerusalem did not end the conflict. The Muslims wanted the city and the land back, and the Christians wanted to keep both. So several more Crusades followed until 1291. After that there were no Crusader states any more. The table answers the question: what happened when between 1099 and 1291?
 
 Stations of the Crusades:
 - Year | What happened?
@@ -53,31 +53,33 @@ Stations of the Crusades:
 - 1144 | Edessa falls to the Muslims. The Second Crusade (until 1149) fails.
 - 1187 | The Muslim ruler Saladin wins Jerusalem back.
 - 1189 | The Third Crusade (until 1192) does not win Jerusalem back, but pilgrims get access.
-- 1204 | On the Fourth Crusade Crusaders sack the Christian city of Constantinople. A Latin Empire lasts there until 1261.
+- 1204 | On the Fourth Crusade Crusaders sack the Christian city of Constantinople. Until 1261 emperors from the West rule there. This is called the Latin Empire.
 - 1229 | Emperor Frederick II gets Jerusalem by treaty, without a battle.
 - 1291 | The Muslims capture Acre, the last large city of the Crusaders.
 
 ### Three turning points
 
-**1187, Saladin:** Saladin united large parts of the Muslims. He defeated the Crusaders at Hattin and won Jerusalem back. According to Muslim and Christian chronicles he treated the defeated more mildly than the Crusaders had in 1099. He let Jews return to the city.
+**1187, Saladin wins Jerusalem:** Jerusalem is holy to Muslims too. That is why the Muslim ruler Saladin wanted the city back. To do this he united large parts of the Muslims. He defeated the Crusaders at Hattin and then took Jerusalem. According to Muslim and Christian chronicles he treated the defeated more mildly than the Crusaders had in 1099. He let Jews return to the city.
 
-**1204, the Fourth Crusade:** The armies wanted to go to Egypt. Venice provided the ships, but the Crusaders could not pay. They helped Venice to capture the Christian city of Zara on the Adriatic and then attacked Constantinople. They plundered the largest Christian city of the East. Byzantium was badly weakened.
+**1204, Crusaders against Christians:** The Fourth Crusade was meant to go to Egypt. Venice provided the ships and wanted to be paid for them. But the Crusaders did not have enough money. So they helped Venice to capture the Christian city of Zara on the Adriatic. Then they attacked Constantinople and plundered the rich city, the largest Christian city of the East. This weakened Byzantium badly.
 
-**1229, a treaty:** Frederick II negotiated with the Egyptian sultan al-Kamil. Jerusalem came to the Christians by treaty, without fighting. The Temple Mount with the Dome of the Rock and the al-Aqsa mosque stayed in Muslim hands. Both sides had reasons to negotiate. Many on both sides were unhappy with it.
+**1229, a treaty:** Frederick II, an emperor in the West, negotiated with al-Kamil, the sultan of Egypt. Frederick had only a small army but wanted to succeed. Al-Kamil was fighting with relatives for power and did not want a second war. So Jerusalem came to the Christians without fighting. The Temple Mount with the Dome of the Rock and the al-Aqsa mosque stayed in Muslim hands. Even so, many on both sides were unhappy.
 
 **Remember: Remember**
 
-The Crusades were not only war between Christians and Muslims. There were treaties. There were quarrels among Christians, as in 1204, and quarrels among Muslims.
+The Crusades were not only war between Christians and Muslims. The two sides also made treaties. There were also quarrels among Christians, as in 1204, and quarrels among Muslims.
 
 ### Consequences
 
-**For Europe:** Italian trading cities such as Venice and Genoa became rich. Goods from the East such as spices, sugar and silk came more often to the West. Orders of knights, that is, communities of monks and knights, such as the Templars and the Hospitallers arose.
+The consequences affected the groups very differently.
 
-**For Byzantium:** From 1204 the empire was weaker.
+**For Europe:** The armies and pilgrims needed ships. So trading cities in Italy such as Venice and Genoa became rich. Goods from the East such as spices, sugar and silk now came to the West more often. Orders of knights also arose, that is, communities whose members lived like monks and fought as knights, for example the Templars and the Hospitallers.
 
-**For Jews:** Already in 1096 attacks hit the communities in the Rhineland. The memory of this and the mistrust remained.
+**For Byzantium:** From 1204 the empire was much weaker.
 
-**For Muslims and Christians in the East:** There were wars, but also trade and treaties. Mistrust remained for a long time.
+**For Jews:** The communities in the Rhineland had already been attacked in 1096. The memory of this and the mistrust remained.
+
+**For Muslims and Christians in the East:** They lived through wars, but also traded and made treaties. Even so, mistrust remained for a long time.
 
 ### Practice
 
@@ -96,20 +98,20 @@ The Crusades were not only war between Christians and Muslims. There were treati
 - Task: Put the stations of the Crusades in the right order, the earliest first.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Crusaders capture Jerusalem, 2. Saladin wins Jerusalem back, 3. Crusaders sack Constantinople, 4. Frederick II gets Jerusalem by treaty, 5. Acre falls
-- Explanation: 1099, 1187, 1204, 1229 and 1291: the Crusaders won and lost Jerusalem, and in 1291 their rule ended.
+- Explanation: In 1099 the Crusaders captured Jerusalem and in 1187 they lost it to Saladin. In 1204 they sacked Constantinople. Jerusalem came back by treaty in 1229 and was lost again in 1244. In 1291 the rule of the Crusaders ended.
 - Link: [../?via=tutor#kreuzzug-stationen](../?via=tutor#kreuzzug-stationen)
 
 ### Exercise saladin-vergleich
 
-- Task: How, according to the reports, did Saladin treat Jerusalem in 1187 compared with the Crusaders in 1099?
+- Task: The reports compare Saladin in 1187 with the Crusaders in 1099. What do they say about Saladin?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ He forbade all Christians access to the city. – Pilgrims kept coming, later expressly allowed.
-  - ✗ He gave the city to the pope. – No source reports this.
+  - ✗ He forbade Christians and Jews to enter the city. – He let Jews return to the city, and pilgrims kept coming.
+  - ✗ He had the defeated killed as had happened in 1099. – The reports say that he was milder.
   - ✓ He treated the defeated more mildly and let Jews return. – So report Muslim and Christian chronicles.
-  - ✗ He had the city destroyed and the walls pulled down. – Jerusalem remained.
+  - ✗ He had the city destroyed so that nobody would take it back. – Jerusalem remained.
 - Solution: He treated the defeated more mildly and let Jews return.
-- Explanation: The sources speak of milder treatment, even though Jerusalem became Muslim again.
+- Explanation: Jerusalem became Muslim again. But the sources report that Saladin treated the defeated more mildly.
 - Link: [../?via=tutor#saladin-vergleich](../?via=tutor#saladin-vergleich)
 
 ### Exercise jahr-ereignis
@@ -117,7 +119,7 @@ The Crusades were not only war between Christians and Muslims. There were treati
 - Task: Match each event to its year.
 - Answer format: match each item on the left with one on the right
 - Solution: Saladin wins Jerusalem back – 1187; Crusaders sack Constantinople – 1204; Treaty between Frederick II and al-Kamil – 1229; Acre falls – 1291
-- Explanation: From 1187 to 1291 Jerusalem was lost and won until the Crusaders lost their last city.
+- Explanation: Jerusalem was lost in 1187, came back by treaty in 1229 and was lost again in 1244. In 1291 the Crusaders lost their last large city.
 - Link: [../?via=tutor#jahr-ereignis](../?via=tutor#jahr-ereignis)
 
 ### Exercise folgen-kreuzzuege
@@ -127,10 +129,10 @@ The Crusades were not only war between Christians and Muslims. There were treati
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Byzantium became weaker after 1204. – The sack of Constantinople hit the empire hard.
   - ✓ Mistrust between groups lasted a long time. – The violence against Jews in 1096 was remembered for a long time, too.
-  - ✗ The church afterwards lost all influence over rulers. – The church remained very powerful.
+  - ✗ The church then lost its influence over rulers. – The church remained very powerful.
   - ✓ Venice and Genoa gained wealth through trade. – They supplied ships and traded in goods from the East.
 - Solution: Byzantium became weaker after 1204.; Mistrust between groups lasted a long time.; Venice and Genoa gained wealth through trade.
-- Explanation: The consequences differed for different groups: gain for merchants, damage for Byzantium, suffering for Jews.
+- Explanation: The consequences differed between the groups: gain for merchants, damage for Byzantium, suffering for Jews.
 - Link: [../?via=tutor#folgen-kreuzzuege](../?via=tutor#folgen-kreuzzuege)
 
 ### Exercise tempelberg-1229
@@ -138,5 +140,5 @@ The Crusades were not only war between Christians and Muslims. There were treati
 - Task: By the treaty of 1229 the Temple Mount with the Dome of the Rock also came to the Christians.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: False. The Temple Mount stayed in Muslim hands. That is why many were unhappy.
+- Explanation: False. The Temple Mount stayed in Muslim hands. That is one reason why many Christians were unhappy.
 - Link: [../?via=tutor#tempelberg-1229](../?via=tutor#tempelberg-1229)

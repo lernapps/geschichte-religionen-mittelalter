@@ -45,7 +45,7 @@ How Christians and Muslims in the Middle Ages did not only fight but also exchan
 
 ### More than war
 
-After the Crusades people often think only of war. But there was also **cultural contact**: people of different religions learned from each other. On this page you see examples. Afterwards you can show that Christians and Muslims did not only fight each other.
+People who hear about the Crusades often think only of war. But Christians, Muslims and Jews also lived side by side, traded with each other and learned from each other. This is called **cultural contact**. On this page you see examples. The table answers the question: which of our words come from Arabic?
 
 - **Cultural contact**: The encounter of people of different cultures in which they exchange things, knowledge or words.
 
@@ -56,15 +56,17 @@ Words from Arabic:
 - Cipher | sifr, “zero”
 - Admiral | amir al-bahr, “ruler of the sea”
 - Lute | al-ud, a stringed instrument
-- Coffee (came later and is still used today) | qahwa
+- Coffee (came only after the Middle Ages) | qahwa
 
 ### Places of exchange
 
-**Toledo in Spain:** In 1085 Christians captured the city from Muslim rulers. Many Arabic books lay there. Scholars translated them into Latin, often with Jewish and Mozarab helpers, that is, Arabic-speaking Christians. In this way knowledge of medicine, mathematics and the stars came to Europe. Many books of antiquity, for example by Aristotle, came back through Arabic translations. Arab scholars had earlier translated them into Arabic, often with Syriac Christians.
+**Toledo in Spain:** In 1085 Christians captured the city from Muslim rulers. Many Arabic books lay there. Scholars from Europe wanted to get to know their knowledge but often knew no Arabic. So they translated the books into Latin, often together with Jews and Mozarab Christians. These were Christians who had learned Arabic under Muslim rule. In this way knowledge of medicine, mathematics and the stars came to Europe. Later these books were read at European schools.
 
-**Sicily:** On the island first Arabs ruled, later Normans. At the court of King Roger II in Palermo Christians, Muslims and Jews worked together. An Arab scholar, al-Idrisi, drew a world map for him.
+**Old books by a roundabout way:** Many books of antiquity, for example by Aristotle, also came back this way. Arab scholars had earlier translated them into Arabic, often together with Syriac Christians.
 
-**Numbers:** The numerals we calculate with came from India via the Arab world to Europe. The Italian Fibonacci got to know them from merchants in North Africa and wrote a book about them in 1202.
+**Sicily:** On the island first Arabs ruled, later Normans, conquerors from the north of France. That is why people with different languages and religions lived there. King Roger II wanted to use their knowledge. At his court in Palermo Christians, Muslims and Jews worked together. The Arab scholar al-Idrisi drew a world map for him.
+
+**Numbers:** The numerals we calculate with came from India via the Arab world to Europe. The Italian Fibonacci got to know them from merchants in North Africa. Because calculating with them is easier, he introduced them in a book in 1202.
 
 ### Practice
 
@@ -80,14 +82,14 @@ Words from Arabic:
 
 ### Words and things around us
 
-Collect words and things around you that came from Arabic or through the Arab world: in the supermarket, in the kitchen, in the maths book. Write them down and ask how they came to us. This shows that exchange did not only happen in the Middle Ages; it goes on today.
+Which traces of exchange can you find today? Collect words and things that came to us from Arabic or through the Arab world: in the supermarket, in the kitchen, in the maths book. Write them down and ask how they came to us. You will notice that exchange did not only happen in the Middle Ages; it goes on today.
 
 ### Exercise orte-austausch
 
 - Task: Which place belongs to which example of exchange?
 - Answer format: match each item on the left with one on the right
 - Solution: Toledo – Arabic books were translated into Latin; Palermo – Christians, Muslims and Jews worked together at court; North Africa – Fibonacci got to know the new numerals there
-- Explanation: Each place stands for a kind of exchange.
+- Explanation: Exchange worked differently in each place: through translating, through working together at court and through learning from merchants.
 - Link: [../?via=tutor#orte-austausch](../?via=tutor#orte-austausch)
 
 ### Exercise toledo-beispiele
@@ -95,12 +97,13 @@ Collect words and things around you that came from Arabic or through the Arab wo
 - Task: Which examples show exchange between Christians and Muslims? Choose all that are right.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Indian-Arabic numerals came to Europe. – Fibonacci got to know them in North Africa.
-  - ✗ The popes had Arabic books collected and burnt. – The books were translated and used.
+  - ✗ The Crusaders brought the new numerals back from Jerusalem. – The numerals became known through merchants and books, for example with Fibonacci.
   - ✓ In Toledo Arabic books were translated into Latin. – This is how knowledge came to Europe.
-  - ✓ At the court in Palermo Christians, Muslims and Jews worked together. – Al-Idrisi drew a world map there.
-- Solution: The Indian-Arabic numerals came to Europe.; In Toledo Arabic books were translated into Latin.; At the court in Palermo Christians, Muslims and Jews worked together.
-- Explanation: There was exchange in trade, science, language and at court.
+  - ✗ In Palermo each religion worked on its own at a court of its own. – At the court of Roger II they worked together.
+  - ✓ Fibonacci learned new numerals from merchants in North Africa. – He introduced them in a book.
+  - ✓ Al-Idrisi drew a world map for a Christian king. – He worked at the court of Roger II in Palermo.
+- Solution: In Toledo Arabic books were translated into Latin.; Fibonacci learned new numerals from merchants in North Africa.; Al-Idrisi drew a world map for a Christian king.
+- Explanation: People exchanged things and ideas in trade, science, language and at court.
 - Link: [../?via=tutor#toledo-beispiele](../?via=tutor#toledo-beispiele)
 
 ### Exercise toledo-wissen
@@ -108,12 +111,12 @@ Collect words and things around you that came from Arabic or through the Arab wo
 - Task: Which knowledge reached Europe through the translations in Toledo?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Knowledge of gunpowder and cannons. – That played no role in Toledo.
-  - ✗ The rules for building Gothic cathedrals. – Gothic building arose in Europe itself.
-  - ✗ The trade rules of the Hanseatic League. – The Hanseatic League lay in northern Europe.
-  - ✓ Knowledge of medicine, mathematics and the stars, also ancient books. – Many works came through Arabic translations.
-- Solution: Knowledge of medicine, mathematics and the stars, also ancient books.
-- Explanation: Toledo became a place where knowledge travelled.
+  - ✓ Knowledge of medicine, mathematics and the stars in the sky. – Many works came through Arabic translations.
+  - ✗ Knowledge of shipbuilding, the compass and sea routes to Asia. – That was not what the translations in Toledo were about.
+  - ✗ Knowledge of church law and the lives of Christian saints. – No Arabic books were needed for that.
+  - ✗ Knowledge of castle building, weapons and fighting on horseback. – The translators worked on scholarly books.
+- Solution: Knowledge of medicine, mathematics and the stars in the sky.
+- Explanation: Arabic books were translated in Toledo. In this way their knowledge travelled on.
 - Link: [../?via=tutor#toledo-wissen](../?via=tutor#toledo-wissen)
 
 ### Exercise ziffern-neu
@@ -121,12 +124,12 @@ Collect words and things around you that came from Arabic or through the Arab wo
 - Task: What was new about the numerals that Fibonacci made known in Europe in 1202?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ They were Roman numerals with new signs. – Roman numerals had no zero.
-  - ✗ They came from Greece via Byzantium. – The Greeks calculated differently.
-  - ✗ They were invented by the Crusaders. – They were much older and from India.
-  - ✓ They came from India via the Arab world and had a zero. – With a zero calculating is much easier.
-- Solution: They came from India via the Arab world and had a zero.
-- Explanation: The new numerals came from India via the Arab world.
+  - ✗ They were Roman numerals in a shorter way of writing. – Roman numerals had no zero.
+  - ✗ They came from Greece and had arrived via Byzantium. – The new numerals came from India.
+  - ✓ They came from India and had a sign for zero. – With a zero calculating is much easier.
+  - ✗ They came from Toledo and had been invented for merchants. – They were much older and came from India.
+- Solution: They came from India and had a sign for zero.
+- Explanation: The new numerals came from India via the Arab world and had a sign for zero.
 - Link: [../?via=tutor#ziffern-neu](../?via=tutor#ziffern-neu)
 
 ### Exercise wissen-weg
@@ -134,5 +137,5 @@ Collect words and things around you that came from Arabic or through the Arab wo
 - Task: How did ancient knowledge come to Europe? Put the steps in the right order, the earliest first.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Greek scholars write books, 2. Arab scholars translate them into Arabic, 3. In Toledo they are translated into Latin, 4. The books are read at European schools
-- Explanation: The knowledge travelled from the Greeks via the Arabs to Europe.
+- Explanation: The knowledge travelled from the Greeks via the Arab world to Europe. Each time a translation helped.
 - Link: [../?via=tutor#wissen-weg](../?via=tutor#wissen-weg)

@@ -45,7 +45,7 @@ Warum Christen aus dem Westen zu Kreuzzügen aufbrachen und wie der erste Kreuzz
 
 ### Erst die Wege auf der Karte
 
-Ein **Kreuzzug** war ein Kriegszug, zu dem die Kirche aufrief. Das Ziel war Jerusalem. Die Kämpfer trugen ein Kreuz auf der Kleidung. Auf der Karte siehst du zwei Wege. Danach kannst du Ursachen und Verlauf des ersten Kreuzzugs erklären.
+Ein **Kreuzzug** war ein Kriegszug, zu dem die Kirche aufrief. Das Ziel war meist Jerusalem. Die Kämpfer nähten sich ein Kreuz auf die Kleidung, deshalb der Name. Auf dieser Seite erfährst du, warum Menschen aufbrachen und wie der erste Kreuzzug verlief. Die Karte beantwortet die Frage: Auf welchen Wegen zogen der erste und der vierte Kreuzzug nach Osten?
 
 Bild: Karte des östlichen Mittelmeers mit Europa und Kleinasien. Eine durchgezogene Linie führt von Clermont (A) in Frankreich über Konstantinopel (B) und Antiochia (C) nach Jerusalem (D). Eine gestrichelte Linie führt von Venedig (E) über das Meer nach Konstantinopel. Bildunterschrift: Wege des ersten Kreuzzugs (durchgezogen) und des vierten Kreuzzugs (gestrichelt). Stark vereinfacht: Die Heere zogen auf mehreren Wegen. Eigene Zeichnung nach Fachliteratur. Beschriftungen: A Clermont: Aufruf des Papstes 1095, B Konstantinopel, die Hauptstadt von Byzanz, C Antiochia, 1098 erobert, D Jerusalem, 1099 erobert, E Venedig, Ausgangspunkt des vierten Kreuzzugs
 
@@ -53,26 +53,26 @@ Bild: Karte des östlichen Mittelmeers mit Europa und Kleinasien. Eine durchgezo
 
 ### Warum zogen sie los?
 
-**Hilferuf aus Byzanz:** Die **Seldschuken**, ein türkisches Volk, hatten 1071 das Heer von Byzanz besiegt und Kleinasien erobert. Der Kaiser in Konstantinopel bat 1095 den Papst um Hilfe.
+**Der Kaiser von Byzanz braucht Hilfe:** Die **Seldschuken**, ein muslimisches türkisches Volk, hatten 1071 das Heer von Byzanz besiegt. Danach eroberten sie große Teile Kleinasiens, das heute zur Türkei gehört. Der Kaiser wollte diese Gebiete zurück. Weil ihm dafür Soldaten fehlten, bat er 1095 den Papst um Hilfe.
 
-**Aufruf des Papstes:** Urban II. rief 1095 in Clermont zum Kreuzzug auf. Er versprach: Wer zieht, dem werden Strafen für Sünden erlassen. Das heißt **Ablass**.
+**Der Papst ruft auf:** Urban II. rief 1095 in Clermont zum Kreuzzug auf. Er wollte den Christen im Osten helfen. Außerdem sollten die Ritter im Westen nicht länger gegeneinander kämpfen. Wer mitzog, dem versprach er, die Strafen für seine Sünden zu erlassen. Das heißt **Ablass**.
 
-**Glaube:** Jerusalem ist die Stadt, in der Jesus lebte und starb. Viele wollten sie „befreien“ und dorthin pilgern.
+**Der Glaube treibt an:** Jerusalem ist für Christen heilig, weil Jesus dort lebte und starb. Auch Juden und Muslimen ist die Stadt heilig. Sie gehörte seit dem 7. Jahrhundert zur islamischen Welt. Viele Christen wollten sie „befreien“, wie sie es nannten, und dorthin pilgern.
 
-**Weitere Gründe:** Ritter suchten Ruhm und Land. Italienische Städte wie Venedig und Genua hofften auf Handel. Auch Arme zogen mit, weil sie auf ein besseres Leben hofften.
+**Auch eigene Hoffnungen:** Ritter suchten Ruhm und Land. Städte wie Venedig und Genua hofften auf Handel. Auch viele Arme zogen mit, weil sie sich ein besseres Leben erhofften.
 
 - **Seldschuken**: Ein türkisches Volk, das im 11. Jahrhundert Teile Vorderasiens beherrschte.
 
 - **Ablass**: Das Versprechen der Kirche, dass Strafen für Sünden erlassen werden.
 
-> Der Papst rief die Ritter auf: Statt gegeneinander zu kämpfen, sollten sie den Christen im Osten helfen. Andere Fassungen der Rede nennen Jerusalem als Ziel. Wer dabei sterbe, dem würden seine Sünden vergeben.
+> Der Papst rief die Ritter auf: Statt gegeneinander zu kämpfen, sollten sie den Christen im Osten helfen. Wer dabei sterbe, dem würden seine Sünden vergeben.
 >
 > – Fulcher von Chartres, Priester, Geschichte des Zugs nach Jerusalem (Nacherzählung, nicht wörtlich), um 1100 bis 1127
 
-Quellenkärtchen zur Rede von Clermont:
+Quellenkärtchen zur Rede von Clermont: Wer schrieb sie auf, wann und warum?:
 - Frage | Antwort
 - Was? | Eine Aufzeichnung der Rede des Papstes in Clermont.
-- Wer? | Fulcher von Chartres, ein Priester, der wohl beim Konzil dabei war.
+- Wer? | Fulcher von Chartres, ein Priester. Er war wohl beim Konzil dabei, der Versammlung der Bischöfe in Clermont.
 - Wann? | Geschrieben zwischen etwa 1100 und 1127. Mehrere Fassungen der Rede sind erhalten, sie unterscheiden sich.
 - Für wen? | Für christliche Leser im Westen.
 - Warum? | Er wollte erzählen, wie der Zug begann, und ihn als gottgewollt zeigen.
@@ -80,11 +80,11 @@ Quellenkärtchen zur Rede von Clermont:
 
 ### Der erste Kreuzzug
 
-1096 brachen mehrere Heere auf. Sie zogen über Land nach Konstantinopel und dann durch Kleinasien. Sie eroberten Nikaia und 1098 Antiochia. Am 15. Juli 1099 nahmen sie Jerusalem ein. Dort und an der Küste gründeten sie **Kreuzfahrerstaaten**.
+Die Heere brachen 1096 auf. Sie zogen über Land nach Konstantinopel und dann durch Kleinasien. Dort eroberten sie Nikaia und 1098 Antiochia. Am 15. Juli 1099 nahmen sie Jerusalem ein. In den eroberten Gebieten gründeten sie **Kreuzfahrerstaaten**, weil sie das Land behalten wollten.
 
-Sie hatten auch Erfolg, weil die Muslime zerstritten waren. Seldschuken und die Fatimiden in Ägypten standen gegeneinander.
+Die Kreuzfahrer hatten auch deshalb Erfolg, weil die Muslime zerstritten waren. Die Seldschuken und die Fatimiden, die Herrscher in Ägypten, waren beide Muslime, kämpften aber gegeneinander. Deshalb verteidigten sie sich nicht gemeinsam.
 
-- **Kreuzfahrerstaaten**: Die christlichen Herrschaften, die Kreuzfahrer nach 1099 an der Ostküste des Mittelmeers gründeten, zum Beispiel das Königreich Jerusalem.
+- **Kreuzfahrerstaaten**: Die christlichen Herrschaften, die Kreuzfahrer während und nach dem ersten Kreuzzug im Osten gründeten, zum Beispiel das Königreich Jerusalem.
 
 ### Übung
 
@@ -98,6 +98,8 @@ Sie hatten auch Erfolg, weil die Muslime zerstritten waren. Seldschuken und die 
 
 - Aufgabe `orte-rolle` (unten)
 
+- Aufgabe `aufbruch-beschreiben` (unten)
+
 ### Aufgabe wege-unterschied
 
 - Aufgabe: Wie unterschied sich der Weg des ersten Kreuzzugs von dem des vierten?
@@ -108,7 +110,7 @@ Sie hatten auch Erfolg, weil die Muslime zerstritten waren. Seldschuken und die 
   - ✗ Beide fuhren mit Schiffen von Venedig aus. – Der erste Kreuzzug zog zu Land nach Konstantinopel.
   - ✗ Der erste fuhr von Venedig, der vierte zog über Land. – Es war umgekehrt.
 - Lösung: Der erste zog über Land, der vierte fuhr mit Schiffen von Venedig.
-- Erklärung: Der Weg über das Meer hing mit Venedig zusammen. Die Heere des ersten Kreuzzugs zogen zu Fuß.
+- Erklärung: Der erste Kreuzzug zog über Land. Für den vierten stellte Venedig die Schiffe, deshalb ging er über das Meer.
 - Link: [../?via=tutor#wege-unterschied](../?via=tutor#wege-unterschied)
 
 ### Aufgabe kreuzzug-ablauf
@@ -116,7 +118,7 @@ Sie hatten auch Erfolg, weil die Muslime zerstritten waren. Seldschuken und die 
 - Aufgabe: Bringe den Ablauf des ersten Kreuzzugs in die richtige Reihenfolge, das früheste zuerst.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Der Papst ruft in Clermont zum Kreuzzug auf, 2. Die Heere erreichen Konstantinopel, 3. Die Kreuzfahrer erobern Antiochia, 4. Die Kreuzfahrer erobern Jerusalem
-- Erklärung: 1095 der Aufruf, 1096 der Aufbruch, 1098 Antiochia, 1099 Jerusalem.
+- Erklärung: Erst rief der Papst auf (1095), dann brachen die Heere auf (1096). 1098 eroberten sie Antiochia und 1099 Jerusalem.
 - Link: [../?via=tutor#kreuzzug-ablauf](../?via=tutor#kreuzzug-ablauf)
 
 ### Aufgabe kreuzzug-ursachen
@@ -137,12 +139,12 @@ Sie hatten auch Erfolg, weil die Muslime zerstritten waren. Seldschuken und die 
 - Aufgabe: Was versprach der Papst denen, die an einem Kreuzzug teilnahmen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Den Erlass von Strafen für Sünden, den Ablass. – Das machte den Zug für viele Gläubige wichtig.
   - ✗ Ein Stück Land in Jerusalem für jeden Teilnehmer. – Land wurde nicht an alle verteilt.
   - ✗ Ein Amt am Hof des Kaisers von Byzanz. – Der Kaiser misstraute den Heeren.
   - ✗ Eine Rente für die Familie zu Hause. – Eine Rente gab es nicht.
-  - ✓ Den Erlass von Strafen für Sünden, den Ablass. – Das machte den Zug für viele Gläubige wichtig.
 - Lösung: Den Erlass von Strafen für Sünden, den Ablass.
-- Erklärung: Der Ablass war das geistliche Versprechen des Papstes.
+- Erklärung: Der Papst versprach den Ablass. Das Versprechen betraf also den Glauben, nicht Geld oder Land.
 - Link: [../?via=tutor#versprechen](../?via=tutor#versprechen)
 
 ### Aufgabe orte-rolle
@@ -150,5 +152,19 @@ Sie hatten auch Erfolg, weil die Muslime zerstritten waren. Seldschuken und die 
 - Aufgabe: Welche Rolle hatte der Ort bei den Kreuzzügen?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Clermont – Hier rief der Papst 1095 zum Kreuzzug auf; Konstantinopel – Hauptstadt von Byzanz, Ziel der Heere und 1204 geplündert; Venedig – Stellte die Schiffe für den vierten Kreuzzug
-- Erklärung: Orte erzählen die Geschichte der Kreuzzüge.
+- Erklärung: In Clermont rief der Papst auf, Konstantinopel lag auf dem Weg der Heere, und Venedig lieferte Schiffe.
 - Link: [../?via=tutor#orte-rolle](../?via=tutor#orte-rolle)
+
+### Aufgabe aufbruch-beschreiben
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage um das Jahr 1095 war und was die Menschen dazu brachte, zum Kreuzzug aufzubrechen.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Ich habe erklärt, warum der Kaiser von Byzanz den Papst um Hilfe bat. Quelle: [/glaube-kreuzzuege/kreuzzuege-ursachen-verlauf/#ursachen](../../../glaube-kreuzzuege/kreuzzuege-ursachen-verlauf/#ursachen)
+  - P2 (Inhalt) Ich habe gesagt, was der Papst wollte und was er versprach. Quelle: [/glaube-kreuzzuege/kreuzzuege-ursachen-verlauf/#ursachen](../../../glaube-kreuzzuege/kreuzzuege-ursachen-verlauf/#ursachen)
+  - P3 (Inhalt) Ich habe erklärt, warum Jerusalem vielen Christen wichtig war. Quelle: [/glaube-kreuzzuege/kreuzzuege-ursachen-verlauf/#ursachen](../../../glaube-kreuzzuege/kreuzzuege-ursachen-verlauf/#ursachen)
+  - P4 (Inhalt) Ich habe Hoffnungen von Rittern, Städten oder Armen genannt. Quelle: [/glaube-kreuzzuege/kreuzzuege-ursachen-verlauf/#ursachen](../../../glaube-kreuzzuege/kreuzzuege-ursachen-verlauf/#ursachen)
+  - P5 (Form) Ich habe die Gründe mit Wörtern wie „weil“ oder „deshalb“ verbunden.
+- Musterantwort: Die Seldschuken hatten Byzanz große Gebiete abgenommen. Weil dem Kaiser Soldaten fehlten, bat er den Papst um Hilfe. Urban II. wollte den Christen im Osten helfen und den Kampf der Ritter untereinander beenden. Deshalb rief er zum Kreuzzug auf und versprach den Ablass. Viele Christen zogen los, weil ihnen Jerusalem heilig war. Außerdem suchten Ritter Ruhm und Land, Städte hofften auf Handel und Arme auf ein besseres Leben. Auf dem Kreuzzug töteten Kreuzfahrer viele Juden und Muslime. Keiner dieser Gründe rechtfertigt das.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#aufbruch-beschreiben](../?via=tutor#aufbruch-beschreiben)
