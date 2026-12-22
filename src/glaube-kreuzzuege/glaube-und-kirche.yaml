@@ -28,13 +28,13 @@ blocks:
 
             Die Antwort braucht mehrere Schritte. Zuerst musst du die Christen im lateinischen Europa verstehen. So heißen die Länder im Westen und in der Mitte Europas, in denen die Kirche Latein sprach. Deshalb geht es auf dieser Seite darum, welche Rolle Glaube und Kirche in ihrem Leben spielten.
 
-            Der Zeitstrahl beantwortet die Frage: Wann spielt dieses Kapitel? Die Zeit davor kennst du aus Kapitel 1.
+            Der Zeitstrahl beantwortet die Frage: Wann spielt dieses Kapitel? Die Zeit davor kennst du aus Kapitel 1. In der Liste steht auch, was in diesem Kapitel noch kommt, zum Beispiel die Kreuzzüge: Kriegszüge, zu denen die Kirche aufrief.
           en: |-
             **Key question of this chapter: Were Christians and Muslims in the Middle Ages only enemies?**
 
             The answer needs several steps. First you have to understand the Christians in Latin Europe. This is the name for the countries in western and central Europe where the church used Latin. That is why this page is about the role that faith and church played in their lives.
 
-            The timeline answers the question: when does this chapter take place? You know the time before from chapter 1.
+            The timeline answers the question: when does this chapter take place? You know the time before from chapter 1. The list also names what is still to come in this chapter, for example the Crusades: military expeditions called for by the church.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -77,7 +77,7 @@ blocks:
               jahr: 1453
           texte:
             massstab:
-              de: "Maßstab: große Zeitleiste"
+              de: "Maßstab: großer Zeitstrahl"
               en: "Scale: the big timeline"
             kaestchen:
               de: Ein Kästchen ist ein Jahrzehnt.
@@ -136,7 +136,7 @@ blocks:
       - type: text
         text:
           de: |-
-            Fast alle Menschen im lateinischen Europa gehörten zur Kirche. Deshalb stand in vielen Dörfern eine Kirche, oft in der Mitte. Dort wurden Kinder getauft, Paare getraut und Tote beerdigt. Am Sonntag gingen die Menschen zur Messe. Die Messe war lateinisch, doch die Predigt hielt der Pfarrer meist in der Sprache der Leute.
+            Fast alle Menschen im lateinischen Europa gehörten zur Kirche. Deshalb stand in vielen Dörfern eine Kirche, oft in der Mitte. Dort wurden Kinder getauft, Paare getraut und Tote beerdigt. Am Sonntag gingen die Menschen zur Messe, dem Gottesdienst. Die Messe war lateinisch, doch die Predigt hielt der Pfarrer meist in der Sprache der Leute.
 
             Der Glaube war den Menschen wichtig, weil sie überzeugt waren, dass Gott ihr Leben lenkt. Sie hofften auf den Himmel und fürchteten die Hölle. Deshalb baten sie die Heiligen um Hilfe und verehrten Reliquien, also Überreste von Heiligen. Viele gingen auf **Pilgerfahrt**, zum Beispiel nach Rom, nach Santiago de Compostela oder nach Jerusalem. Sie hofften, dort Gott näher zu sein und Vergebung zu finden.
 
@@ -146,7 +146,7 @@ blocks:
 
             **Westen und Osten:** Nicht alle Christen folgten dem Papst. In Byzanz, dem Oströmischen Reich, gab es die orthodoxe Kirche. Dort betete man meist auf Griechisch, und an der Spitze stand der Patriarch von Konstantinopel. 1054 begann die Spaltung zwischen den beiden Kirchen.
           en: |-
-            Almost everyone in Latin Europe belonged to the church. That is why there was a church in many villages, often in the middle. There children were baptised, couples married and the dead buried. On Sunday people went to Mass. Mass was in Latin, but the priest mostly preached in the people's own language.
+            Almost everyone in Latin Europe belonged to the church. That is why there was a church in many villages, often in the middle. There children were baptised, couples married and the dead buried. On Sunday people went to Mass, the church service. Mass was in Latin, but the priest mostly preached in the people's own language.
 
             Faith mattered to people because they were sure that God steers their lives. They hoped for heaven and feared hell. So they asked the saints for help and honoured relics, that is, remains of saints. Many went on a **pilgrimage**, for example to Rome, to Santiago de Compostela or to Jerusalem. They hoped to be closer to God there and to find forgiveness.
 
@@ -285,12 +285,12 @@ blocks:
           en: "The church was more than a building: it shaped festivals and payments and helped people in need."
         options:
           - text:
-              de: "Sie brachte allen Kindern im Dorf Lesen und Schreiben bei."
-              en: "It taught all the children in the village to read and write."
+              de: "Sie feierte die ganze Messe in der Sprache der Leute."
+              en: "It celebrated the whole of Mass in the people's own language."
             correct: false
             info:
-              de: Lesen und Schreiben konnten nur wenige, meist Geistliche.
-              en: Only few could read and write, mostly clergy.
+              de: Die Messe war lateinisch. Nur die Predigt war meist in der Sprache der Leute.
+              en: Mass was in Latin. Only the sermon was mostly in the people's own language.
           - text:
               de: Sie feierte Taufe, Hochzeit und Beerdigung.
               en: It celebrated baptism, weddings and burials.
@@ -351,12 +351,12 @@ blocks:
               de: Die Kalifen führten keine christliche Kirche.
               en: The caliphs did not lead a Christian church.
           - text:
-              de: Im Westen feierte man Weihnachten, im Osten feierte man stattdessen nur Ostern.
-              en: In the West people celebrated Christmas, in the East they celebrated only Easter instead.
+              de: Im Westen stand ein Patriarch an der Spitze der Kirche, im Osten der Papst.
+              en: In the West a patriarch stood at the head of the church, in the East the pope.
             correct: false
             info:
-              de: Beide Kirchen kennen Weihnachten und Ostern.
-              en: Both churches know Christmas and Easter.
+              de: "Es war umgekehrt: im Westen der Papst, im Osten der Patriarch."
+              en: "It was the other way round: the pope in the West, the patriarch in the East."
           - text:
               de: Im Westen führte der Papst die Kirche, im Osten erkannte man ihn nicht als Oberhaupt an.
               en: In the West the pope led the church, in the East people did not accept him as its head.

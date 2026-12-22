@@ -278,26 +278,19 @@ blocks:
               de: Mohammed ist ein Prophet nur im Islam.
               en: Mohammed is a prophet only in Islam.
           - text:
-              de: Jesus
-              en: Jesus
-            correct: false
-            info:
-              de: Für Juden ist Jesus kein Vorbild des Glaubens.
-              en: For Jews Jesus is not a model of faith.
-          - text:
-              de: Paulus
-              en: Paul
-            correct: false
-            info:
-              de: Paulus gehört nur zum Christentum.
-              en: Paul belongs only to Christianity.
-          - text:
               de: Abraham
               en: Abraham
             correct: true
             info:
               de: Von Abraham erzählen alle drei Religionen.
               en: All three religions tell of Abraham.
+          - text:
+              de: Jesus
+              en: Jesus
+            correct: false
+            info:
+              de: Für Juden ist Jesus kein Vorbild des Glaubens.
+              en: For Jews Jesus is not a model of faith.
       - type: multiple-choice
         id: gemeinsam
         text:

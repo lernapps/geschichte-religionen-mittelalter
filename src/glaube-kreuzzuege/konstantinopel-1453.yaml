@@ -51,7 +51,6 @@ blocks:
                 - kreuz1100
               orte:
                 - konstantinopel
-                - jerusalem
                 - rom
               satz:
                 de: "Um 1100: Byzanz besitzt noch den Westen Kleinasiens und den Süden des Balkans."
@@ -67,10 +66,9 @@ blocks:
               orte:
                 - konstantinopel
                 - rom
-                - adrianopel
               satz:
-                de: "1453: Byzanz besteht fast nur noch aus der Stadt Konstantinopel. Die Morea, eine Halbinsel im Süden Griechenlands, fällt erst 1460. Gefärbt ist nach Herrschaft, nicht nach dem Glauben der Menschen."
-                en: "1453: Byzantium consists almost only of the city of Constantinople. The Morea, a peninsula in the south of Greece, falls only in 1460. The colours show rule, not the faith of the people."
+                de: "1453: Byzanz besteht fast nur noch aus der Stadt Konstantinopel. Eine Halbinsel im Süden Griechenlands fällt erst 1460. Gefärbt ist nach Herrschaft, nicht nach dem Glauben der Menschen."
+                en: "1453: Byzantium consists almost only of the city of Constantinople. A peninsula in the south of Greece falls only in 1460. The colours show rule, not the faith of the people."
           texte:
             staende:
               de: Stand der Karte
@@ -85,14 +83,14 @@ blocks:
               de: neu
               en: new
             neuLegende:
-              de: "neu seit dem Stand davor"
-              en: "new since the previous stage"
+              de: "neu oder verändert seit dem Stand davor"
+              en: "new or changed since the previous stage"
             schmal:
               de: Die Kürzel stehen in der Karte, die Namen in der Liste.
               en: The letters are in the map, the names in the list.
             karte:
-              de: Karte der Mittelmeerwelt 1453. Die Grenzen sind grob geschätzt.
-              en: Map of the Mediterranean world in 1453. The borders are roughly estimated.
+              de: Karte der Mittelmeerwelt. Die Grenzen sind grob geschätzt.
+              en: Map of the Mediterranean world. The borders are roughly estimated.
         nojs:
           de:
             Karte der Mittelmeerwelt um 1100 und 1453. 1453 besteht Byzanz fast nur noch aus der Stadt Konstantinopel. Rundherum
@@ -265,8 +263,8 @@ blocks:
               en: The Eastern Roman Empire, which came from the Roman Empire, ended.
             correct: true
             info:
-              de: Seit der Teilung 395 hatte es mehr als tausend Jahre bestanden.
-              en: Since the division in 395 it had lasted more than a thousand years.
+              de: Es hatte seit der Antike bestanden, also mehr als tausend Jahre.
+              en: It had lasted since ancient times, that is, more than a thousand years.
           - text:
               de: Konstantinopel wurde Hauptstadt der Osmanen.
               en: Constantinople became the capital of the Ottomans.

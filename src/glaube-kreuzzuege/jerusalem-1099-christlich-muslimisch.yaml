@@ -25,8 +25,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Im Juli 1099 eroberten die Kreuzfahrer Jerusalem. Menschen aus ganz verschiedenen Gruppen haben davon erzählt. Jeder erzählte aus seiner Sicht, weil er zu einer Seite gehörte und für bestimmte Leser schrieb. Deshalb vergleichst du hier zwei Berichte. Auf der nächsten Seite folgen zwei weitere Sichten. Die Karte beantwortet die Frage: Wer herrschte um 750 und um 1100 in Jerusalem und in der Nachbarschaft?"
-          en: "In July 1099 the Crusaders captured Jerusalem. People from very different groups have told about it. Each told it from their own point of view because they belonged to one side and wrote for certain readers. That is why you compare two reports here. Two more views follow on the next page. The map answers the question: who ruled Jerusalem and its neighbourhood about 750 and about 1100?"
+          de: "Im Juli 1099 eroberten die Kreuzfahrer Jerusalem. Menschen aus ganz verschiedenen Gruppen haben davon erzählt. Jeder erzählte aus seiner Sicht, weil er zu einer Seite gehörte und für bestimmte Leser schrieb. Deshalb vergleichst du hier zwei Berichte. Auf der nächsten Seite folgen zwei weitere Sichten. Die Karte beantwortet die Frage: Wer herrschte um 750 und um 1100 in Jerusalem und in der Nachbarschaft? Schalte zwischen „Um 750“ und „Um 1100“ um."
+          en: "In July 1099 the Crusaders captured Jerusalem. People from very different groups have told about it. Each told it from their own point of view because they belonged to one side and wrote for certain readers. That is why you compare two reports here. Two more views follow on the next page. The map answers the question: who ruled Jerusalem and its neighbourhood about 750 and about 1100? Switch between “About 750” and “About 1100”."
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -43,33 +43,31 @@ blocks:
                 de: Um 750
                 en: About 750
               gebiete:
-                - lat600
                 - byz600
                 - isl750
               orte:
-                - rom
-                - konstantinopel
                 - damaskus
                 - jerusalem
               satz:
                 de: "Um 750: Jerusalem liegt in der islamischen Welt."
                 en: "About 750: Jerusalem lies in the Islamic world."
+              ausschnitt:
+                west: 28
+                ost: 45
+                sued: 28.5
+                nord: 40.5
             - id: s1100
               name:
                 de: Um 1100
                 en: About 1100
               gebiete:
-                - lat1100
                 - byz1100
                 - isl1100
                 - kreuz1100
               orte:
-                - rom
-                - konstantinopel
                 - jerusalem
                 - antiochia
                 - edessa
-                - kairo
               satz:
                 de: "Um 1100: An der Küste im Osten sind die Kreuzfahrerstaaten entstanden. Jerusalem gehört dazu."
                 en: "About 1100: On the eastern coast the Crusader states have arisen. Jerusalem belongs to them."
@@ -92,14 +90,14 @@ blocks:
               de: neu
               en: new
             neuLegende:
-              de: "neu seit dem Stand davor"
-              en: "new since the previous stage"
+              de: "neu oder verändert seit dem Stand davor"
+              en: "new or changed since the previous stage"
             schmal:
               de: Die Kürzel stehen in der Karte, die Namen in der Liste.
               en: The letters are in the map, the names in the list.
             karte:
-              de: Karte der Kreuzfahrerstaaten. Die Grenzen sind grob geschätzt.
-              en: Map of the Crusader states. The borders are roughly estimated.
+              de: Karte der Mittelmeerwelt. Die Grenzen sind grob geschätzt.
+              en: Map of the Mediterranean world. The borders are roughly estimated.
         nojs:
           de:
             Karte um 750 und um 1100 mit Ausschnitt des östlichen Mittelmeers. Um 1100 gibt es an der Küste die Kreuzfahrerstaaten
@@ -281,8 +279,8 @@ blocks:
               de: Ibn al-Athir
               en: Ibn al-Athir
         distractors:
-          - de: Anna Komnena
-            en: Anna Komnena
+          - de: Papst Urban II.
+            en: Pope Urban II
       - type: single-choice
         id: augenzeuge
         text:
@@ -300,13 +298,6 @@ blocks:
               de: Er schrieb etwa 130 Jahre später.
               en: He wrote about 130 years later.
           - text:
-              de: Anna Komnena
-              en: Anna Komnena
-            correct: false
-            info:
-              de: Sie lebte in Byzanz und war nicht in Jerusalem.
-              en: She lived in Byzantium and was not in Jerusalem.
-          - text:
               de: Raimund von Aguilers
               en: Raymond of Aguilers
             correct: true
@@ -318,8 +309,8 @@ blocks:
               en: Pope Urban II
             correct: false
             info:
-              de: Er starb 1099 in Rom und war nicht in Jerusalem.
-              en: He died in Rome in 1099 and was not in Jerusalem.
+              de: Er rief zum Kreuzzug auf, zog aber nicht selbst mit.
+              en: He called for the Crusade but did not go on it himself.
       - type: multiple-choice
         id: berichte-unterschiede
         text:

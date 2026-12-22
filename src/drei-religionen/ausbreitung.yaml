@@ -23,8 +23,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Mohammed starb 632. Seine Anhänger hielten an ihrem Glauben fest. Außerdem gründeten sie ein großes Reich. Die Karte beantwortet die Frage, wie weit die Herrschaft der Muslime zu drei Zeiten reichte. Schalte zwischen den Ständen um. Ein dicker Rand zeigt, was neu ist. Die Karte nennt auch Byzanz, das Oströmische Reich, und das lateinische Europa: die Gebiete, in denen die Kirche Latein sprach. Nach der Seite kannst du beschreiben, wie und warum sich der Islam ausbreitete."
-          en: "Mohammed died in 632. His followers held on to their faith. They also built a large empire. The map answers the question of how far Muslim rule reached at three points in time. Switch between the stages. A thick border shows what is new. The map also names Byzantium, the Eastern Roman Empire, and Latin Europe: the areas where the church spoke Latin. After this page you can describe how and why Islam spread."
+          de: "Mohammed starb 632. Seine Anhänger hielten an ihrem Glauben fest. Außerdem gründeten sie ein großes Reich. Die **Karte** beantwortet die Frage, wie weit die Herrschaft der Muslime zu drei Zeiten reichte. Du siehst Gebiete mit eigener Farbe und eigenem Muster, dazu Orte als Punkte. Unter der Karte erklären ein Satz und eine Liste, was du siehst. Auf schmalen Bildschirmen stehen in der Karte nur Buchstaben für die Gebiete. Mit den Knöpfen oben wählst du den Stand, also die Zeit. Ein dicker Rand zeigt, was neu ist oder sich verändert hat. Die Karte zeigt auch Byzanz, das Oströmische Reich, und das lateinische Europa: die Gebiete, in denen die Kirche Latein sprach. Nach der Seite kannst du beschreiben, wie und warum sich der Islam ausbreitete."
+          en: "Mohammed died in 632. His followers held on to their faith. They also built a large empire. The **map** answers the question of how far Muslim rule reached at three points in time. You see areas, each with its own colour and pattern, and places as dots. Below the map a sentence and a list explain what you see. On narrow screens the map shows only letters for the areas. With the buttons at the top you choose the stage, that is, the time. A thick border shows what is new or has changed. The map also shows Byzantium, the Eastern Roman Empire, and Latin Europe: the areas where the church spoke Latin. After this page you can describe how and why Islam spread."
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -65,7 +65,6 @@ blocks:
                 - rom
                 - konstantinopel
                 - damaskus
-                - kairo
               satz:
                 de: "Um 650: Syrien, Ägypten und Persien gehören dazu. Byzanz hat den Osten verloren."
                 en: "About 650: Syria, Egypt and Persia belong to it. Byzantium has lost the East."
@@ -81,8 +80,6 @@ blocks:
                 - rom
                 - konstantinopel
                 - damaskus
-                - kordoba
-                - kairouan
                 - poitiers
               satz:
                 de: "Um 750: Nordafrika und Spanien sind dazu gekommen, im Osten reicht das Gebiet bis nach Mittelasien."
@@ -101,8 +98,8 @@ blocks:
               de: neu
               en: new
             neuLegende:
-              de: "neu seit dem Stand davor"
-              en: "new since the previous stage"
+              de: "neu oder verändert seit dem Stand davor"
+              en: "new or changed since the previous stage"
             schmal:
               de: Die Kürzel stehen in der Karte, die Namen in der Liste.
               en: The letters are in the map, the names in the list.
@@ -250,12 +247,12 @@ blocks:
               de: "Schnelle Reiter konnten große Räume durchqueren."
               en: "Fast riders could cross large areas."
           - text:
-              de: "Die Heere der Kalifen waren viel größer als alle anderen."
-              en: "The armies of the caliphs were far larger than all others."
+              de: "Byzanz und Persien kämpften gemeinsam gegen die Araber."
+              en: "Byzantium and Persia fought together against the Arabs."
             correct: false
             info:
-              de: "Sie waren nicht viel größer. Ihre Gegner waren aber erschöpft."
-              en: "They were not much larger. Their opponents, however, were exhausted."
+              de: "Die beiden hatten lange gegeneinander Krieg geführt."
+              en: "The two had fought each other for a long time."
       - type: single-choice
         id: abfinden
         text:

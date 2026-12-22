@@ -72,8 +72,6 @@ blocks:
                 - rom
                 - konstantinopel
                 - damaskus
-                - kordoba
-                - aachen
               satz:
                 de: "Um 750: Die Mittelmeerwelt ist in drei Teile geteilt: das lateinische Europa, Byzanz und die islamische Welt."
                 en: "About 750: The Mediterranean world is divided into three parts: Latin Europe, Byzantium and the Islamic world."
@@ -91,14 +89,14 @@ blocks:
               de: neu
               en: new
             neuLegende:
-              de: "neu seit dem Stand davor"
-              en: "new since the previous stage"
+              de: "neu oder verändert seit dem Stand davor"
+              en: "new or changed since the previous stage"
             schmal:
               de: Die Kürzel stehen in der Karte, die Namen in der Liste.
               en: The letters are in the map, the names in the list.
             karte:
-              de: Karte der Mittelmeerwelt in drei Teilen. Die Grenzen sind grob geschätzt.
-              en: Map of the Mediterranean world in three parts. The borders are roughly estimated.
+              de: Karte der Mittelmeerwelt. Die Grenzen sind grob geschätzt.
+              en: Map of the Mediterranean world. The borders are roughly estimated.
         nojs:
           de:
             "Karte der Mittelmeerwelt um 600 und um 750. Um 750 gibt es drei Teile: das lateinische Europa im Norden und Westen,
@@ -117,13 +115,13 @@ blocks:
       - type: text
         text:
           de: |
-            **Das lateinische Europa:** Nach 476 herrschten im Westen germanische Könige, später vor allem die Franken. So nennt man die Gebiete, in denen die Kirche Latein sprach. Weil es dort kein gemeinsames Reich mehr gab, verband vor allem die Kirche in Rom die Menschen, mit dem Papst an der Spitze.
+            **Das lateinische Europa:** So nennt man die Gebiete, in denen die Kirche Latein sprach. Nach 476 herrschten dort germanische Könige, später vor allem die Franken. Weil es dort kein gemeinsames Reich mehr gab, verband vor allem die Kirche in Rom die Menschen, mit dem Papst an der Spitze.
 
             **Byzanz:** So nennt man das Oströmische Reich mit der Hauptstadt Konstantinopel, das nach 476 weiterbestand. Hier regierte ein Kaiser, und man sprach Griechisch. Die Kirche dort nennt man später orthodox.
 
             **Die islamische Welt:** Seit dem 7. Jahrhundert herrschten hier die Kalifen, zuerst von Medina und Damaskus aus, später von Bagdad. In ihrem Reich lebten viele Völker. Arabisch, die Sprache des Korans und der Herrscher, verbreitete sich allmählich.
           en: |
-            **Latin Europe:** After 476 Germanic kings ruled in the West, later mostly the Franks. This is the name for the areas where the church spoke Latin. Because there was no longer a common empire there, it was mainly the church in Rome, with the pope at its head, that joined people together.
+            **Latin Europe:** This is the name for the areas where the church spoke Latin. After 476 Germanic kings ruled there, later mostly the Franks. Because there was no longer a common empire there, it was mainly the church in Rome, with the pope at its head, that joined people together.
 
             **Byzantium:** This is the name for the Eastern Roman Empire with its capital Constantinople, which stayed on after 476. An emperor ruled here, and people spoke Greek. The church there is later called Orthodox.
 

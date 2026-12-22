@@ -25,8 +25,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Ein **Kreuzzug** war ein Kriegszug, zu dem die Kirche aufrief. Das Ziel war meist Jerusalem. Die Kämpfer nähten sich ein Kreuz auf die Kleidung, deshalb der Name. Auf dieser Seite erfährst du, warum Menschen aufbrachen und wie der erste Kreuzzug verlief. Die Karte beantwortet die Frage: Auf welchen Wegen zogen der erste und der vierte Kreuzzug nach Osten?"
-          en: "A **Crusade** was a military expedition called for by the church. The goal was mostly Jerusalem. The fighters sewed a cross onto their clothes, hence the name. On this page you find out why people set out and how the First Crusade went. The map answers the question: which routes did the First and the Fourth Crusade take to the East?"
+          de: "Ein **Kreuzzug** war ein Kriegszug, zu dem die Kirche aufrief. Das Ziel war meist Jerusalem. Die Kämpfer nähten sich ein Kreuz auf die Kleidung, deshalb der Name. Auf dieser Seite erfährst du, warum Menschen aufbrachen und wie der erste Kreuzzug verlief. Die Karte darunter beantwortet die Frage: Auf welchen Wegen zogen der erste und der vierte Kreuzzug nach Osten? Diese Karte ist ein festes Bild ohne Knöpfe. Du siehst zwei Linien, eine durchgezogene und eine gestrichelte. Die Buchstaben A bis E markieren Orte, die Liste darunter erklärt sie. Der vierte Kreuzzug kam rund hundert Jahre nach dem ersten: Venedig stellte die Schiffe, und 1204 plünderten die Kreuzfahrer Konstantinopel."
+          en: "A **Crusade** was a military expedition called for by the church. The goal was mostly Jerusalem. The fighters sewed a cross onto their clothes, hence the name. On this page you find out why people set out and how the First Crusade went. The map answers the question: which routes did the First and the Fourth Crusade take to the East? This map is a fixed picture without buttons. You see two lines, a solid one and a dashed one. The letters A to E mark places, and the list below explains them. The Fourth Crusade came about a hundred years after the first: Venice provided the ships, and in 1204 the Crusaders sacked Constantinople."
       - type: labelled-figure
         image: images/kreuzzug-wege.svg
         alt:
@@ -187,11 +187,11 @@ blocks:
       - type: text
         text:
           de: |-
-            Die Heere brachen 1096 auf. Sie zogen über Land nach Konstantinopel und dann durch Kleinasien. Dort eroberten sie Nikaia und 1098 Antiochia. Am 15. Juli 1099 nahmen sie Jerusalem ein. In den eroberten Gebieten gründeten sie **Kreuzfahrerstaaten**, weil sie das Land behalten wollten.
+            Die Heere brachen 1096 auf. Sie zogen über Land nach Konstantinopel und dann durch Kleinasien. Dort eroberten sie Nikaia und 1098 Antiochia. Am 15. Juli 1099 nahmen sie Jerusalem ein. Dabei töteten sie viele Muslime und Juden. In den eroberten Gebieten gründeten sie **Kreuzfahrerstaaten**, weil sie das Land behalten wollten.
 
             Die Kreuzfahrer hatten auch deshalb Erfolg, weil die Muslime zerstritten waren. Die Seldschuken und die Fatimiden, die Herrscher in Ägypten, waren beide Muslime, kämpften aber gegeneinander. Deshalb verteidigten sie sich nicht gemeinsam.
           en: |-
-            The armies set out in 1096. They went overland to Constantinople and then through Asia Minor. There they captured Nicaea and, in 1098, Antioch. On 15 July 1099 they took Jerusalem. In the conquered areas they founded **Crusader states** because they wanted to keep the land.
+            The armies set out in 1096. They went overland to Constantinople and then through Asia Minor. There they captured Nicaea and, in 1098, Antioch. On 15 July 1099 they took Jerusalem. In doing so they killed many Muslims and Jews. In the conquered areas they founded **Crusader states** because they wanted to keep the land.
 
             The Crusaders also succeeded because the Muslims were divided. The Seljuks and the Fatimids, the rulers of Egypt, were both Muslims but fought against each other. So they did not defend themselves together.
       - type: definition
@@ -285,12 +285,12 @@ blocks:
               de: Viele wollten dorthin pilgern oder die Stadt gewinnen.
               en: Many wanted to make a pilgrimage there or win the city.
           - text:
-              de: Die Muslime hatten zuerst Frankreich überfallen.
-              en: The Muslims had first attacked France.
+              de: Jerusalem gehörte zu Byzanz und sollte verteidigt werden.
+              en: Jerusalem belonged to Byzantium and was to be defended.
             correct: false
             info:
-              de: Das stimmt nicht. Der Kreuzzug war kein Gegenschlag auf einen Überfall auf Frankreich.
-              en: That is not true. The Crusade was not a reply to an attack on France.
+              de: Jerusalem gehörte seit dem 7. Jahrhundert zur islamischen Welt.
+              en: Jerusalem had belonged to the Islamic world since the 7th century.
           - text:
               de: Der Kaiser von Byzanz bat den Westen um Hilfe.
               en: The emperor of Byzantium asked the West for help.
@@ -308,13 +308,6 @@ blocks:
           en: "The pope promised indulgence. So the promise concerned faith, not money or land."
         options:
           - text:
-              de: Den Erlass von Strafen für Sünden, den Ablass.
-              en: The remission of punishments for sins, indulgence.
-            correct: true
-            info:
-              de: Das machte den Zug für viele Gläubige wichtig.
-              en: This made the expedition important for many believers.
-          - text:
               de: Ein Stück Land in Jerusalem für jeden Teilnehmer.
               en: A piece of land in Jerusalem for every participant.
             correct: false
@@ -326,8 +319,15 @@ blocks:
               en: An office at the court of the emperor of Byzantium.
             correct: false
             info:
-              de: Der Kaiser misstraute den Heeren.
-              en: The emperor distrusted the armies.
+              de: Von einem Amt war nicht die Rede.
+              en: There was no talk of an office.
+          - text:
+              de: Den Erlass von Strafen für Sünden, den Ablass.
+              en: The remission of punishments for sins, indulgence.
+            correct: true
+            info:
+              de: Das machte den Zug für viele Gläubige wichtig.
+              en: This made the expedition important for many believers.
           - text:
               de: Eine Rente für die Familie zu Hause.
               en: A pension for the family at home.

@@ -18,7 +18,7 @@ Alle Ids stehen in der Lernlandkarte. Eine Seite nennt `competencies` (kurz, ohn
 
 Kapitel `drei-religionen` (Drei Religionen am Mittelmeer):
 - `recap`: `geschichte/voelkerwanderung`, `geschichte/christen-im-roemischen-reich` (`das-brauchst-du.yaml`).
-- `islam-ausbreitung`: `mohammed-und-der-islam.yaml` (Übungen `mohammed-reihenfolge`, `koran-bedeutung`, `saeulen`, `hidschra-jahre`, `mohammed-gottes-sohn`), `ausbreitung.yaml`.
+- `islam-ausbreitung`: `mohammed-und-der-islam.yaml` (Übungen `sure112-deutung`, `koran-was`, `saeulen`, `hidschra-grund`, `mohammed-gottes-sohn`), `ausbreitung.yaml`.
 - `drei-religionen`: `judentum-christentum-islam.yaml`, `synagoge-kirche-moschee.yaml` (Gegenwartsbezug: Gotteshäuser in der Stadt).
 - `dreiteilung-mittelmeerwelt`: `dreiteilung.yaml` mit Leitfrage und Urteil (`urteil-belege`, `urteil-art`).
 
@@ -50,8 +50,8 @@ erklärt; ein Glossarbegriff (`definition`) steht nur einmal in der App. `orderi
 ## Exercise patterns
 
 Verwendet werden `single-choice`, `multiple-choice`, `true-false`, `number` (Jahresabstände, mit `mistakes`), `ordering`
-(Abläufe ohne Zahl), `matching` (Quelle und Sicht, Wort und Herkunft, Stimmen) und `matching` mit `pairsFrom: material`
-(`gotteshaus-erkennen` in `synagoge-kirche-moschee.yaml`, `wege-erkennen` in `kreuzzuege-ursachen-verlauf.yaml`). Beispiel für
+(Abläufe ohne Zahl), `matching` (Quelle und Sicht, Wort und Herkunft, Stimmen) und Übungen zu einem Bild
+(`foto-1`, `foto-2` in `synagoge-kirche-moschee.yaml`, `wege-unterschied` in `kreuzzuege-ursachen-verlauf.yaml`). Beispiel für
 Quellenvergleich: `quelle-sicht` in `jerusalem-1099-christlich-muslimisch.yaml`.
 
 `open-task` (offene Aufgabe mit Musterantwort, „Beschreibe in eigenen Worten, wie die Lage … war und was die Menschen dazu
@@ -70,6 +70,18 @@ brachte, …“) steht dort, wo Gruppen mit eigenen Interessen handeln: `mekka-s
   `blauer-koran-kufisch.jpg`, `kairoer-geniza-brief.jpg` (Brief aus dem frühen 13. Jahrhundert, nicht von 1099; die Bildunterschrift sagt das).
   Lieferung der Bilder-Session aus `vorgaben` → `bilder/geschichte-religionen-mittelalter/` mit `nachweis.yaml`.
 - Eigene SVG nur für Karten: `images/kreuzzug-wege.svg` (CC0-1.0, ohne Text im Bild; Beschriftung als `labelled-figure`-Labels).
+
+## Components
+
+Eine Komponente wird auf der Seite ihrer ersten Nutzung erklärt (was man sieht, was man bedienen kann). Spätere Seiten
+nennen nur die Aufgabe. Jede Seite zeigt nur Gebiete, Orte und Begriffe, die sie braucht oder erklärt; bei einem
+Ausschnitt nichts, was außerhalb liegt. Eine Übung zielt nur auf einen Fehler, den die Seite (oder eine frühere) erklärt hat.
+
+| Name | Einführung | Bedienung | Begriffe | Beschriftungen |
+|---|---|---|---|---|
+| `ZeitstrahlAnzeige` | `mohammed-und-der-islam` | nur ansehen | „Zeitstrahl“ (nicht „Zeitleiste“), „Ausschnitt“ | „Maßstab: großer Zeitstrahl“, „Eingetragen:“, „Davor schon eingetragen:“ (zeitlich geordnet) |
+| `KarteAnzeige` | `ausbreitung` | Knöpfe wählen den Stand (auch Pfeiltasten) | „Karte“, „Stand“, „Gebiete“, „Orte“; dicker Rand = neu oder verändert | „neu oder verändert seit dem Stand davor“; Name „Karte der Mittelmeerwelt. Die Grenzen sind grob geschätzt.“; Stände „Um 750“ |
+| `labelled-figure` Wege | `kreuzzuege-ursachen-verlauf` | festes Bild, keine Knöpfe | „durchgezogen“, „gestrichelt“ | Buchstaben A–E mit Liste darunter |
 
 ## Sources
 

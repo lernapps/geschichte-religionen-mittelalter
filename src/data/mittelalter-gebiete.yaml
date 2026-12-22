@@ -106,8 +106,8 @@
   y: 439.6
 - id: byz1453
   name:
-    de: Byzanz (fast nur noch Konstantinopel)
-    en: Byzantium (almost only Constantinople left)
+    de: Byzanz
+    en: Byzantium
   kuerzel: B
   muster: 4
   pfad: M471.6 227.6L489.6 227.6L489.6 238.6L471.6 238.6Z

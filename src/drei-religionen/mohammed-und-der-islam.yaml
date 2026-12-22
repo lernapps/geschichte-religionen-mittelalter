@@ -28,13 +28,13 @@ blocks:
 
             Auf dieser Seite beginnst du mit dem Islam, der jüngsten der drei Religionen. Danach kannst du beschreiben, wie er entstand.
 
-            Wann geschah das? Darauf antwortet der Zeitstrahl.
+            Wann geschah das? Darauf antwortet der **Zeitstrahl**. Oben siehst du vier große Zeitabschnitte nebeneinander. Der dunkle Balken darunter zeigt die Zeit, um die es in diesem Kapitel geht. Der „Ausschnitt“ vergrößert diese Zeit. Jede Zahl im Kreis findest du in der Liste darunter wieder. Du musst nichts anklicken: Der Zeitstrahl zeigt nur.
           en: |
             **Key question of this chapter: What connected and what separated Jews, Christians and Muslims around the Mediterranean?**
 
             On this page you begin with Islam, the youngest of the three religions. Afterwards you can describe how it began.
 
-            When did this happen? The timeline answers this.
+            When did this happen? The **timeline** answers this. At the top you see four large periods side by side. The dark bar below shows the time this chapter is about. The “close-up” enlarges this time. You find each number in a circle again in the list below. There is nothing to click: the timeline only shows.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -47,13 +47,13 @@ blocks:
               en: Islam
           frueher:
             - name:
-                de: Rom
-                en: Rome
-              jahr: 476
-            - name:
                 de: Völkerwanderung
                 en: Migration Period
               jahr: 375
+            - name:
+                de: Rom
+                en: Rome
+              jahr: 476
           ereignisse:
             - name:
                 de: "Hidschra: Auszug nach Medina"
@@ -73,7 +73,7 @@ blocks:
               jahr: 732
           texte:
             massstab:
-              de: "Maßstab: große Zeitleiste"
+              de: "Maßstab: großer Zeitstrahl"
               en: "Scale: the big timeline"
             kaestchen:
               de: Ein Kästchen ist ein Jahrzehnt.
@@ -119,11 +119,11 @@ blocks:
           de:
             "Zeitstrahl mit den Epochen Urgeschichte, Antike, Mittelalter und Neuzeit. Hervorgehoben ist der Zeitraum von 570
             bis 750. Eingetragen: 622 Auszug nach Medina, 632 Tod Mohammeds, 711 Araber in Spanien, 732 Schlacht bei Poitiers.
-            Davor schon eingetragen: Rom bis 476, Völkerwanderung ab 375."
+            Davor schon eingetragen: Völkerwanderung ab 375, Rom bis 476."
           en:
             "Timeline with the epochs prehistory, ancient times, Middle Ages and modern times. The span from 570 to 750 is highlighted.
             Marked: 622 move to Medina, 632 death of Mohammed, 711 Arab armies in Spain, 732 Battle of Poitiers. Marked before:
-            Rome until 476, Migration Period from 375."
+            Migration Period from 375, Rome until 476."
   - type: section
     id: arabien
     title:
@@ -149,13 +149,13 @@ blocks:
       - type: text
         text:
           de: |
-            **Die Offenbarung:** Muslime glauben, dass Mohammed ab etwa 610 Worte Gottes empfing. Sie wurden im **Koran** gesammelt. Für Muslime ist er das Wort Gottes.
+            **Die Offenbarung:** Muslime glauben, dass Mohammed ab etwa 610 Worte Gottes empfing. Sie wurden im **Koran** gesammelt. Für Muslime ist er das Wort Gottes. Mohammed ist für sie ein Mensch und ein Prophet: Er gab Gottes Worte weiter. Er ist nicht Gottes Sohn.
 
             **Der Name:** Das Wort „Islam“ bedeutet „Hingabe“ an Gott. Wer sich Gott hingibt, ist ein **Muslim**.
 
             **Ein Blick in den Koran:** Was glauben Muslime über Gott? Darauf antwortet die folgende **Sure**, ein Abschnitt des Korans. Die Tabelle darunter klärt, wer den Text wann und warum weitergab.
           en: |
-            **The revelation:** Muslims believe that from about 610 Mohammed received words of God. They were collected in the **Koran**. For Muslims it is the word of God.
+            **The revelation:** Muslims believe that from about 610 Mohammed received words of God. They were collected in the **Koran**. For Muslims it is the word of God. For them Mohammed is a human being and a prophet: he passed on the words of God. He is not the son of God.
 
             **The name:** The word “Islam” means “surrender” to God. Someone who surrenders to God is a **Muslim**.
 
@@ -284,13 +284,13 @@ blocks:
 
             **Die Hidschra:** Weil sie in Mekka nicht sicher waren, zogen sie 622 nach Medina. Dieser Auszug heißt **Hidschra**. In Medina konnten die Muslime erstmals eine eigene Gemeinschaft mit eigener Ordnung aufbauen, und darum zählen sie ihre Jahre ab 622. 630 kehrte Mohammed als Anführer nach Mekka zurück. 632 starb er in Medina.
 
-            **Die fünf Säulen:** Fünf Pflichten prägen bis heute das Leben der Muslime, die **fünf Säulen**: das Glaubensbekenntnis, das Gebet fünfmal am Tag, das Almosen für Arme, das Fasten im Monat Ramadan und die Pilgerfahrt nach Mekka.
+            **Die fünf Säulen:** Fünf Pflichten prägen bis heute das Leben der Muslime, die **fünf Säulen**: das Glaubensbekenntnis (es gibt nur einen Gott, und Mohammed ist sein Gesandter), das Gebet fünfmal am Tag, das Almosen für Arme, das Fasten im Monat Ramadan und die Pilgerfahrt nach Mekka.
           en: |
             **Conflict in Mecca:** Mohammed preached that there is only one God. Some people were convinced by his message of the one God and of justice for the poor and for orphans. Many powerful men in Mecca were against it. They feared for their reputation and influence, because the gods at the Kaaba drew pilgrims and traders. That is why Mohammed and his followers were put under pressure.
 
             **The Hijra:** Because they were not safe in Mecca, they moved to Medina in 622. This move is called the **Hijra**. In Medina the Muslims could for the first time build a community of their own with its own rules, and so they count their years from 622. In 630 Mohammed came back to Mecca as a leader. In 632 he died in Medina.
 
-            **The five pillars:** To this day five duties shape the life of Muslims, the **five pillars**: the declaration of faith, prayer five times a day, giving alms to the poor, fasting in the month of Ramadan and the pilgrimage to Mecca.
+            **The five pillars:** To this day five duties shape the life of Muslims, the **five pillars**: the declaration of faith (there is only one God, and Mohammed is his messenger), prayer five times a day, giving alms to the poor, fasting in the month of Ramadan and the pilgrimage to Mecca.
       - type: definition
         term:
           de: Hidschra
@@ -379,12 +379,12 @@ blocks:
               de: "Weil er für sie Gottes Wort ist, behandeln Muslime den Koran mit großer Achtung."
               en: "Because for them it is God’s word, Muslims treat the Koran with great respect."
           - text:
-              de: "Eine Sammlung von Gesetzen, die die Kalifen für ihr Reich verfasst haben"
-              en: "A collection of laws that the caliphs wrote for their empire"
+              de: "Eine Sammlung von Gesetzen, die Herrscher für ihr Reich verfasst haben"
+              en: "A collection of laws that rulers wrote for their empire"
             correct: false
             info:
-              de: "Der Koran gilt nicht als Werk eines Kalifen."
-              en: "The Koran is not regarded as the work of a caliph."
+              de: "Der Koran gilt nicht als Werk eines Herrschers."
+              en: "The Koran is not regarded as the work of a ruler."
       - type: matching
         id: saeulen
         text:

@@ -53,8 +53,8 @@ blocks:
               en: The Third Crusade (until 1192) does not win Jerusalem back, but pilgrims get access.
           - - de: "1204"
               en: "1204"
-            - de: "Beim vierten Kreuzzug plündern Kreuzfahrer das christliche Konstantinopel. Bis 1261 herrschen dort Kaiser aus dem Westen. Man nennt das Lateinisches Kaiserreich."
-              en: "On the Fourth Crusade Crusaders sack the Christian city of Constantinople. Until 1261 emperors from the West rule there. This is called the Latin Empire."
+            - de: "Beim vierten Kreuzzug plündern Kreuzfahrer das christliche Konstantinopel. Bis 1261 herrschen dort Kaiser aus dem Westen."
+              en: "On the Fourth Crusade Crusaders sack the Christian city of Constantinople. Until 1261 emperors from the West rule there."
           - - de: "1229"
               en: "1229"
             - de: Kaiser Friedrich II. erhält Jerusalem durch einen Vertrag, ohne Schlacht.
@@ -81,13 +81,13 @@ blocks:
 
             **1204, Kreuzfahrer gegen Christen:** Der vierte Kreuzzug sollte nach Ägypten gehen. Venedig stellte die Schiffe und wollte dafür bezahlt werden. Die Kreuzfahrer hatten aber nicht genug Geld. Deshalb halfen sie Venedig, die christliche Stadt Zara an der Adria zu erobern. Danach griffen sie Konstantinopel an und plünderten die reiche Stadt, die größte christliche Stadt des Ostens. Das schwächte Byzanz sehr.
 
-            **1229, ein Vertrag:** Friedrich II., ein Kaiser im Westen, verhandelte mit al-Kamil, dem Sultan von Ägypten. Friedrich hatte nur ein kleines Heer, wollte aber Erfolg haben. Al-Kamil stritt mit Verwandten um die Macht und wollte keinen zweiten Krieg. So kam Jerusalem ohne Kampf an die Christen. Der Tempelberg mit dem Felsendom und der al-Aqsa-Moschee blieb in muslimischer Hand. Trotzdem waren viele auf beiden Seiten unzufrieden.
+            **1229, ein Vertrag:** Friedrich II., ein Kaiser im Westen, verhandelte mit al-Kamil, dem Sultan, also dem Herrscher, von Ägypten. Friedrich hatte nur ein kleines Heer, wollte aber Erfolg haben. Al-Kamil stritt mit Verwandten um die Macht und wollte keinen zweiten Krieg. So kam Jerusalem ohne Kampf an die Christen. Der Tempelberg mit dem Felsendom und der al-Aqsa-Moschee blieb in muslimischer Hand. Trotzdem waren viele auf beiden Seiten unzufrieden.
           en: |-
             **1187, Saladin wins Jerusalem:** Jerusalem is holy to Muslims too. That is why the Muslim ruler Saladin wanted the city back. To do this he united large parts of the Muslims. He defeated the Crusaders at Hattin and then took Jerusalem. According to Muslim and Christian chronicles he treated the defeated more mildly than the Crusaders had in 1099. He let Jews return to the city.
 
             **1204, Crusaders against Christians:** The Fourth Crusade was meant to go to Egypt. Venice provided the ships and wanted to be paid for them. But the Crusaders did not have enough money. So they helped Venice to capture the Christian city of Zara on the Adriatic. Then they attacked Constantinople and plundered the rich city, the largest Christian city of the East. This weakened Byzantium badly.
 
-            **1229, a treaty:** Frederick II, an emperor in the West, negotiated with al-Kamil, the sultan of Egypt. Frederick had only a small army but wanted to succeed. Al-Kamil was fighting with relatives for power and did not want a second war. So Jerusalem came to the Christians without fighting. The Temple Mount with the Dome of the Rock and the al-Aqsa mosque stayed in Muslim hands. Even so, many on both sides were unhappy.
+            **1229, a treaty:** Frederick II, an emperor in the West, negotiated with al-Kamil, the sultan, that is, the ruler, of Egypt. Frederick had only a small army but wanted to succeed. Al-Kamil was fighting with relatives for power and did not want a second war. So Jerusalem came to the Christians without fighting. The Temple Mount with the Dome of the Rock and the al-Aqsa mosque stayed in Muslim hands. Even so, many on both sides were unhappy.
       - type: note
         title:
           de: Merke
@@ -137,8 +137,8 @@ blocks:
           de: Bringe die Stationen der Kreuzzüge in die richtige Reihenfolge, die früheste zuerst.
           en: Put the stations of the Crusades in the right order, the earliest first.
         explanation:
-          de: "1099 eroberten die Kreuzfahrer Jerusalem und 1187 verloren sie es an Saladin. 1204 plünderten sie Konstantinopel. Jerusalem kam 1229 durch einen Vertrag zurück und ging 1244 wieder verloren. 1291 endete die Herrschaft der Kreuzfahrer."
-          en: "In 1099 the Crusaders captured Jerusalem and in 1187 they lost it to Saladin. In 1204 they sacked Constantinople. Jerusalem came back by treaty in 1229 and was lost again in 1244. In 1291 the rule of the Crusaders ended."
+          de: "1099 eroberten die Kreuzfahrer Jerusalem und 1187 verloren sie es an Saladin. 1204 plünderten sie Konstantinopel. 1229 kam Jerusalem durch einen Vertrag zurück. 1291 endete die Herrschaft der Kreuzfahrer."
+          en: "In 1099 the Crusaders captured Jerusalem and in 1187 they lost it to Saladin. In 1204 they sacked Constantinople. In 1229 Jerusalem came back by treaty. In 1291 the rule of the Crusaders ended."
         items:
           - de: Kreuzfahrer erobern Jerusalem
             en: Crusaders capture Jerusalem
@@ -193,8 +193,8 @@ blocks:
           de: Ordne jedem Ereignis sein Jahr zu.
           en: Match each event to its year.
         explanation:
-          de: "Jerusalem ging 1187 verloren, kam 1229 durch einen Vertrag zurück und ging 1244 wieder verloren. 1291 verloren die Kreuzfahrer ihre letzte große Stadt."
-          en: "Jerusalem was lost in 1187, came back by treaty in 1229 and was lost again in 1244. In 1291 the Crusaders lost their last large city."
+          de: "Jerusalem ging 1187 verloren und kam 1229 durch einen Vertrag zurück. 1291 verloren die Kreuzfahrer ihre letzte große Stadt."
+          en: "Jerusalem was lost in 1187 and came back by treaty in 1229. In 1291 the Crusaders lost their last large city."
         pairs:
           - left:
               de: Saladin gewinnt Jerusalem zurück
@@ -244,12 +244,12 @@ blocks:
               de: Auch an die Gewalt gegen Juden 1096 erinnerte man sich lange.
               en: The violence against Jews in 1096 was remembered for a long time, too.
           - text:
-              de: "Die Kirche verlor danach ihren Einfluss auf die Herrscher."
-              en: "The church then lost its influence over rulers."
+              de: "Auch nach 1291 gab es im Osten noch Kreuzfahrerstaaten."
+              en: "There were still Crusader states in the East after 1291."
             correct: false
             info:
-              de: Die Kirche blieb sehr mächtig.
-              en: The church remained very powerful.
+              de: Nach 1291 gab es keine Kreuzfahrerstaaten mehr.
+              en: After 1291 there were no Crusader states any more.
           - text:
               de: Venedig und Genua gewannen an Reichtum durch den Handel.
               en: Venice and Genoa gained wealth through trade.

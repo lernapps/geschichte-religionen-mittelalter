@@ -36,33 +36,33 @@ blocks:
       - type: figure
         image: images/synagoge-worms-innen.jpg
         alt:
-          de: "Innenraum einer Synagoge (A): Gewölbe, in der Mitte ein erhöhtes Lesepult, an der Wand ein verzierter Schrein."
-          en: "Interior of a synagogue (A): vaults, in the middle a raised reading desk, on the wall a decorated ark."
+          de: "Innenraum einer Synagoge: Gewölbe, in der Mitte ein erhöhtes Lesepult, an der Wand ein verzierter Schrein."
+          en: "Interior of a synagogue: vaults, in the middle a raised reading desk, on the wall a decorated ark."
         caption:
-          de: "A: Die Alte Synagoge in Worms, gegründet 1034, mit Toraschrein und Lesepult (Bima). Foto: Ramessos."
-          en: "A: The Old Synagogue in Worms, founded in 1034, with Torah ark and reading desk (bimah). Photo: Ramessos."
+          de: "Die Alte Synagoge in Worms, gegründet 1034, mit Toraschrein und Lesepult. Foto: Ramessos."
+          en: "The Old Synagogue in Worms, founded in 1034, with Torah ark and reading desk. Photo: Ramessos."
         source: https://commons.wikimedia.org/wiki/File:WormsSynagogeInnen.jpg
         author: Ramessos
         licence: gemeinfrei
       - type: figure
         image: images/speyerer-dom-aussen.jpg
         alt:
-          de: "Außenansicht einer großen Kirche (B): ein langes Gebäude mit Rundbögen und vier Türmen, darauf ein Kreuz."
-          en: "Outside view of a large church (B): a long building with round arches and four towers, with a cross on top."
+          de: "Außenansicht einer großen Kirche: ein langes Gebäude mit Rundbögen und vier Türmen, darauf ein Kreuz."
+          en: "Outside view of a large church: a long building with round arches and four towers, with a cross on top."
         caption:
-          de: "B: Der Dom in Speyer, begonnen um 1030, eine Kirche der Kaiser. Foto: Michielverbeek."
-          en: "B: The cathedral in Speyer, begun around 1030, a church of the emperors. Photo: Michielverbeek."
+          de: "Der Dom in Speyer, begonnen um 1030, eine Kirche der Kaiser. Foto: Michielverbeek."
+          en: "The cathedral in Speyer, begun around 1030, a church of the emperors. Photo: Michielverbeek."
         source: https://commons.wikimedia.org/wiki/File:Speyer,_Speyerer_Dom_KDm_IMG_2147_2022-05-23_17.10.jpg
         author: Michielverbeek
         licence: CC-BY-SA-4.0
       - type: figure
         image: images/cordoba-mihrab.jpg
         alt:
-          de: "Gebetsnische (C) in einer Moschee: ein hoher Bogen mit goldenen Mustern und Schrift in der Wand."
-          en: "Prayer niche (C) in a mosque: a tall arch with golden patterns and writing in the wall."
+          de: "Gebetsnische in einer Moschee: ein hoher Bogen mit goldenen Mustern und Schrift in der Wand."
+          en: "Prayer niche in a mosque: a tall arch with golden patterns and writing in the wall."
         caption:
-          de: "C: Der Mihrab der Moschee von Córdoba, um 965. Foto: Ingo Mehling."
-          en: "C: The mihrab of the mosque of Córdoba, about 965. Photo: Ingo Mehling."
+          de: "Der Mihrab, die Gebetsnische, in der Moschee von Córdoba, um 965. Foto: Ingo Mehling."
+          en: "The mihrab, the prayer niche, in the mosque of Córdoba, about 965. Photo: Ingo Mehling."
         source: https://commons.wikimedia.org/wiki/File:Mezquita_de_Cordoba_Mihrab.jpg
         author: Ingo Mehling
         licence: CC-BY-SA-4.0
@@ -195,12 +195,12 @@ blocks:
           en: The mihrab is the sign of the mosque on which all who pray align themselves.
         options:
           - text:
-              de: Das Taufbecken einer Kirche
-              en: The baptismal font of a church
+              de: Die Kanzel einer Kirche
+              en: The pulpit of a church
             correct: false
             info:
-              de: Ein Taufbecken ist ein Becken, keine Nische mit Bogen.
-              en: A font is a basin, not an arched niche.
+              de: Von der Kanzel wird gepredigt. Sie ist keine Nische mit Bogen.
+              en: The sermon is preached from the pulpit. It is not an arched niche.
           - text:
               de: Den Mihrab, die Gebetsnische einer Moschee
               en: The mihrab, the prayer niche of a mosque
@@ -220,8 +220,8 @@ blocks:
               en: The Torah ark of a synagogue
             correct: false
             info:
-              de: Der Toraschrein bewahrt Schriftrollen und weist nach Jerusalem.
-              en: The Torah ark keeps scrolls and points towards Jerusalem.
+              de: Der Toraschrein bewahrt die Torarollen auf.
+              en: The Torah ark keeps the Torah scrolls.
       - type: matching
         id: gegenstaende
         text:
@@ -341,8 +341,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Gibt es bei dir in der Nähe eine Synagoge, eine Kirche oder eine Moschee? Sieh dir das Haus zuerst von außen an und suche nach Zeichen, die verraten, wozu es dient, zum Beispiel ein Kreuz oder ein Minarett. Schrein und Gebetsnische findest du erst drinnen. Wenn du hineingehen willst, frage Erwachsene oder das Gotteshaus nach einem Besuch. Viele Gemeinden laden Gäste ein, zum Beispiel am Tag der offenen Moschee."
-          en: "Is there a synagogue, a church or a mosque near you? First look at the building from the outside and look for signs that show what it is for, for example a cross or a minaret. You will only find the ark and the prayer niche inside. If you want to go in, ask adults or ask at the house of worship about a visit. Many communities invite guests, for example on the open day of mosques."
+          de: "Gibt es bei dir in der Nähe eine Synagoge, eine Kirche oder eine Moschee? Sieh dir das Haus zuerst von außen an und suche nach Zeichen, die verraten, wozu es dient, zum Beispiel ein Kreuz oder ein Minarett. Schrein und Gebetsnische findest du erst drinnen. Wenn du hineingehen willst, frage Erwachsene oder das Gotteshaus nach einem Besuch. Viele Gemeinden laden Gäste ein, zum Beispiel am Tag der offenen Moschee. Störe dort die Betenden nicht, auch nicht durch leises Umhergehen, und fasse heilige Gegenstände nicht ohne Erlaubnis an."
+          en: "Is there a synagogue, a church or a mosque near you? First look at the building from the outside and look for signs that show what it is for, for example a cross or a minaret. You will only find the ark and the prayer niche inside. If you want to go in, ask adults or ask at the house of worship about a visit. Many communities invite guests, for example on the open day of mosques. Do not disturb people at prayer there, not even by walking around quietly, and do not touch holy objects without permission."
       - type: multiple-choice
         id: heute-gotteshaus
         text:
