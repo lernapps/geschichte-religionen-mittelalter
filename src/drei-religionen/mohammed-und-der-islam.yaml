@@ -1,0 +1,508 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Mohammed und der Islam
+  en: Mohammed and Islam
+description:
+  de: "Wie Mohammed in Arabien den Islam begründete: Offenbarung, Auszug nach Medina, Koran und die fünf Säulen."
+  en: "How Mohammed founded Islam in Arabia: revelation, the move to Medina, the Koran and the five pillars."
+competencies:
+  - islam-ausbreitung
+scope:
+  de:
+    "Mohammed, Arabien um 570, erste Worte Gottes, Koran als Wort Gottes im Glauben der Muslime, Hidschra 622, Tod 632,
+    fünf Säulen. Nicht hier: Ausbreitung (nächste Seite), Vergleich mit anderen Religionen."
+  en:
+    "Mohammed, Arabia about 570, the first words of God, the Koran as the word of God in Muslim belief, Hijra 622, death
+    632, five pillars. Not here: spread of Islam (next page), comparison with other religions."
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Leitfrage und Ziel
+      en: Key question and goal
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage dieses Kapitels: Was verband und was trennte Juden, Christen und Muslime am Mittelmeer?**
+
+            Auf dieser Seite beginnst du mit dem Islam, der jüngsten der drei Religionen. Danach kannst du beschreiben, wie er entstand.
+
+            Wann geschah das? Darauf antwortet der **Zeitstrahl**. Oben siehst du vier große Zeitabschnitte nebeneinander. Der dunkle Balken darunter zeigt die Zeit, um die es in diesem Kapitel geht. Der „Ausschnitt“ vergrößert diese Zeit. Jede Zahl im Kreis findest du in der Liste darunter wieder. Du musst nichts anklicken: Der Zeitstrahl zeigt nur.
+          en: |
+            **Key question of this chapter: What connected and what separated Jews, Christians and Muslims around the Mediterranean?**
+
+            On this page you begin with Islam, the youngest of the three religions. Afterwards you can describe how it began.
+
+            When did this happen? The **timeline** answers this. At the top you see four large periods side by side. The dark bar below shows the time this chapter is about. The “close-up” enlarges this time. You find each number in a circle again in the list below. There is nothing to click: the timeline only shows.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt:
+            von: 570
+            bis: 750
+            name:
+              de: Islam
+              en: Islam
+          frueher:
+            - name:
+                de: Völkerwanderung
+                en: Migration Period
+              jahr: 375
+            - name:
+                de: Rom
+                en: Rome
+              jahr: 476
+          ereignisse:
+            - name:
+                de: "Hidschra: Auszug nach Medina"
+                en: "Hijra: move to Medina"
+              jahr: 622
+            - name:
+                de: Mohammed stirbt
+                en: Mohammed dies
+              jahr: 632
+            - name:
+                de: Araber in Spanien
+                en: Arab armies in Spain
+              jahr: 711
+            - name:
+                de: Schlacht bei Poitiers
+                en: Battle of Poitiers
+              jahr: 732
+          texte:
+            massstab:
+              de: "Maßstab: großer Zeitstrahl"
+              en: "Scale: the big timeline"
+            kaestchen:
+              de: Ein Kästchen ist ein Jahrzehnt.
+              en: One box is one decade.
+            satz:
+              de: "Zeitstrahl: Dieses Kapitel liegt im Frühmittelalter, von etwa 570 bis 750, nach Rom und der Völkerwanderung."
+              en: "Timeline: This chapter lies in the early Middle Ages, from about 570 to 750, after Rome and the Migration Period."
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            vChr:
+              de: v. Chr.
+              en: BC
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            davor:
+              de: "Davor schon eingetragen:"
+              en: "Already marked before:"
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
+
+        nojs:
+          de:
+            "Zeitstrahl mit den Epochen Urgeschichte, Antike, Mittelalter und Neuzeit. Hervorgehoben ist der Zeitraum von 570
+            bis 750. Eingetragen: 622 Auszug nach Medina, 632 Tod Mohammeds, 711 Araber in Spanien, 732 Schlacht bei Poitiers.
+            Davor schon eingetragen: Völkerwanderung ab 375, Rom bis 476."
+          en:
+            "Timeline with the epochs prehistory, ancient times, Middle Ages and modern times. The span from 570 to 750 is highlighted.
+            Marked: 622 move to Medina, 632 death of Mohammed, 711 Arab armies in Spain, 732 Battle of Poitiers. Marked before:
+            Migration Period from 375, Rome until 476."
+  - type: section
+    id: arabien
+    title:
+      de: Arabien um 570
+      en: Arabia about 570
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Arabien:** Hier lebten die Menschen in vielen Gruppen, den Stämmen. Karawanen brachten Waren durch die Wüste, und deshalb wurde Mekka zu einem wichtigen Handelsort. Außerdem stand dort ein Heiligtum, die Kaaba. Viele Menschen pilgerten dorthin und verehrten dort verschiedene Götter.
+
+            **Mohammed:** Er wurde um 570 in Mekka geboren und arbeitete später als Kaufmann.
+          en: |
+            **Arabia:** People here lived in many groups, the tribes. Caravans brought goods through the desert, and so Mecca became an important trading town. There was also a shrine there, the Kaaba. Many people made pilgrimages to it and worshipped various gods there.
+
+            **Mohammed:** He was born in Mecca around 570 and later worked as a merchant.
+  - type: section
+    id: offenbarung
+    title:
+      de: Der Koran
+      en: The Koran
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Die Offenbarung:** Muslime glauben, dass Mohammed ab etwa 610 Worte Gottes empfing. Sie wurden im **Koran** gesammelt. Für Muslime ist er das Wort Gottes. Mohammed ist für sie ein Mensch und ein Prophet: Er gab Gottes Worte weiter. Er ist nicht Gottes Sohn.
+
+            **Der Name:** Das Wort „Islam“ bedeutet „Hingabe“ an Gott. Wer sich Gott hingibt, ist ein **Muslim**.
+
+            **Ein Blick in den Koran:** Was glauben Muslime über Gott? Darauf antwortet die folgende **Sure**, ein Abschnitt des Korans. Die Tabelle darunter klärt, wer den Text wann und warum weitergab.
+          en: |
+            **The revelation:** Muslims believe that from about 610 Mohammed received words of God. They were collected in the **Koran**. For Muslims it is the word of God. For them Mohammed is a human being and a prophet: he passed on the words of God. He is not the son of God.
+
+            **The name:** The word “Islam” means “surrender” to God. Someone who surrenders to God is a **Muslim**.
+
+            **A look into the Koran:** What do Muslims believe about God? The following **sura**, a section of the Koran, answers this. The table below it explains who passed the text on, when and why.
+      - type: figure
+        image: images/blauer-koran-kufisch.jpg
+        alt:
+          de: Ein Blatt aus Pergament, blau gefärbt, mit goldener arabischer Schrift in breiten Zeilen.
+          en: A leaf of parchment, dyed blue, with golden Arabic writing in wide lines.
+        caption:
+          de:
+            Ein Blatt aus einer Koranhandschrift in kufischer Schrift, Nordafrika, spätes 9. bis frühes 10. Jahrhundert. So
+            wurde der Koran überliefert. Der Text von Sure 112 steht nicht auf diesem Blatt. Denver Art Museum.
+          en:
+            A leaf from a Koran manuscript in Kufic script, North Africa, late 9th to early 10th century. This is how the Koran
+            was handed down. The text of sura 112 is not on this leaf. Denver Art Museum.
+        source: https://commons.wikimedia.org/wiki/File:North_Africa_-_Qur%27an_leaf_in_Kufic_script_-_Google_Art_Project.jpg
+        author: unbekannt
+        licence: gemeinfrei
+      - type: note
+        title:
+          de: Überrest oder Tradition?
+          en: Remnant or tradition?
+        blocks:
+          - type: text
+            text:
+              de:
+                Ein **Überrest** ist etwas, das nicht für spätere Leser gemacht wurde, zum Beispiel ein Brief aus dem Alltag.
+                **Tradition** ist etwas, das man absichtlich weitergegeben hat, zum Beispiel eine Chronik. Diese Frage stellst du bei jeder Quelle.
+              en:
+                A **remnant** is something that was not made for later readers, for example a letter from daily life. **Tradition**
+                is something that was passed on on purpose, for example a chronicle. You ask this question about every source.
+      - type: quote
+        text:
+          de:
+            "Sprich: Er ist Gott, der Eine, Gott, der Ewige. Er hat nicht gezeugt und ist nicht gezeugt worden. Und keiner ist
+            ihm gleich."
+          en: "Say: He is God, the One, God, the Eternal. He has not begotten and has not been begotten. And none is like Him."
+        origin:
+          author:
+            de: Koran
+            en: Koran
+          work:
+            de: Sure 112
+            en: Sura 112
+          year:
+            de: 7. Jahrhundert
+            en: 7th century
+        source:
+          de: Koran, Sure 112 (eigene Übersetzung nach dem arabischen Text, vollständig)
+          en: Koran, sura 112 (own translation after the Arabic text, complete)
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Sure 112
+          en: Source card for sura 112
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: "Eine kurze Sure, also ein Abschnitt des Korans. Gemeint ist: Gott hat kein Kind und keine Eltern."
+              en: "A short sura, that is, a section of the Koran. The meaning is: God has no child and no parents."
+          - - de: Wer?
+              en: Who?
+            - de: Nach dem Glauben der Muslime Gottes Worte, die Mohammed empfing.
+              en: According to Muslim belief, the words of God that Mohammed received.
+          - - de: Wann?
+              en: When?
+            - de: Im 7. Jahrhundert, aufgeschrieben und gesammelt in den Jahrzehnten nach Mohammeds Tod.
+              en: In the 7th century, written down and collected in the decades after Mohammed’s death.
+          - - de: Für wen?
+              en: For whom?
+            - de: Für die Gemeinde der Muslime, zum Hören, Beten und Lernen.
+              en: For the community of Muslims, to listen to, pray and learn.
+          - - de: Warum?
+              en: Why?
+            - de: "Sie sagt kurz, was Muslime über Gott glauben: Er ist einer."
+              en: "It says in a few words what Muslims believe about God: He is one."
+          - - de: Überrest oder Tradition?
+              en: Remnant or tradition?
+            - de: "Tradition: ein überlieferter Text. Die ältesten erhaltenen Handschriften stammen aus dem 7. und 8. Jahrhundert."
+              en: "Tradition: a handed-down text. The oldest surviving manuscripts date from the 7th and 8th centuries."
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+      - type: definition
+        term:
+          de: Koran
+          en: Koran
+        explanation:
+          de: Das heilige Buch des Islam. Für Muslime ist es das Wort Gottes.
+          en: The holy book of Islam. For Muslims it is the word of God.
+      - type: definition
+        term:
+          de: Sure
+          en: Sura
+        explanation:
+          de: Ein Abschnitt des Korans.
+          en: A section of the Koran.
+      - type: definition
+        term:
+          de: Ramadan
+          en: Ramadan
+        explanation:
+          de: Der Fastenmonat der Muslime.
+          en: The month of fasting of the Muslims.
+      - type: definition
+        term:
+          de: Muslim
+          en: Muslim
+        explanation:
+          de: Ein Mensch, der dem Islam angehört.
+          en: A person who belongs to Islam.
+  - type: section
+    id: medina
+    title:
+      de: Auszug nach Medina
+      en: The move to Medina
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Streit in Mekka:** Mohammed predigte, dass es nur einen Gott gibt. Manche Menschen überzeugte seine Botschaft: von dem einen Gott und von Gerechtigkeit für Arme und Waisen. Viele mächtige Männer in Mekka waren dagegen. Sie fürchteten um ihr Ansehen und ihren Einfluss, denn die Götter an der Kaaba zogen Pilger und Händler an. Deshalb wurden Mohammed und seine Anhänger bedrängt.
+
+            **Die Hidschra:** Weil sie in Mekka nicht sicher waren, zogen sie 622 nach Medina. Dieser Auszug heißt **Hidschra**. In Medina konnten die Muslime erstmals eine eigene Gemeinschaft mit eigener Ordnung aufbauen, und darum zählen sie ihre Jahre ab 622. 630 kehrte Mohammed als Anführer nach Mekka zurück. 632 starb er in Medina.
+
+            **Die fünf Säulen:** Fünf Pflichten prägen bis heute das Leben der Muslime, die **fünf Säulen**: das Glaubensbekenntnis (es gibt nur einen Gott, und Mohammed ist sein Gesandter), das Gebet fünfmal am Tag, das Almosen für Arme, das Fasten im Monat Ramadan und die Pilgerfahrt nach Mekka.
+          en: |
+            **Conflict in Mecca:** Mohammed preached that there is only one God. Some people were convinced by his message of the one God and of justice for the poor and for orphans. Many powerful men in Mecca were against it. They feared for their reputation and influence, because the gods at the Kaaba drew pilgrims and traders. That is why Mohammed and his followers were put under pressure.
+
+            **The Hijra:** Because they were not safe in Mecca, they moved to Medina in 622. This move is called the **Hijra**. In Medina the Muslims could for the first time build a community of their own with its own rules, and so they count their years from 622. In 630 Mohammed came back to Mecca as a leader. In 632 he died in Medina.
+
+            **The five pillars:** To this day five duties shape the life of Muslims, the **five pillars**: the declaration of faith (there is only one God, and Mohammed is his messenger), prayer five times a day, giving alms to the poor, fasting in the month of Ramadan and the pilgrimage to Mecca.
+      - type: definition
+        term:
+          de: Hidschra
+          en: Hijra
+        explanation:
+          de: Der Auszug Mohammeds und seiner Anhänger von Mekka nach Medina im Jahr 622. Mit ihm beginnt die islamische Zeitrechnung.
+          en: The move of Mohammed and his followers from Mecca to Medina in 622. The Islamic calendar begins with it.
+      - type: definition
+        term:
+          de: Fünf Säulen
+          en: Five pillars
+        explanation:
+          de: "Die fünf wichtigsten Pflichten im Islam: Glaubensbekenntnis, Gebet, Almosen, Fasten, Pilgerfahrt."
+          en: "The five most important duties in Islam: declaration of faith, prayer, alms, fasting, pilgrimage."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: sure112-deutung
+        text:
+          de: "Sure 112 sagt: „Er hat nicht gezeugt und ist nicht gezeugt worden.“ Gegen welche Vorstellung richtet sich der Satz?"
+          en: "Sura 112 says: “He has not begotten and has not been begotten.” Against which idea is the sentence directed?"
+        explanation:
+          de: "Die Sure betont: Gott ist einer und keiner ist ihm gleich."
+          en: "The sura stresses: God is one and none is like him."
+        options:
+          - text:
+              de: Gegen die Vorstellung, dass Gott einen Sohn hat.
+              en: Against the idea that God has a son.
+            correct: true
+            info:
+              de: Für Muslime ist Gott einzig. Er hat keine Kinder und keine Eltern.
+              en: For Muslims God is unique. He has no children and no parents.
+          - text:
+              de: Gegen die Vorstellung, dass Gott Mohammed berief.
+              en: Against the idea that God called Mohammed.
+            correct: false
+            info:
+              de: Das ist für Muslime der Kern ihres Glaubens.
+              en: For Muslims this is the core of their faith.
+          - text:
+              de: Gegen die Vorstellung, dass Gott in Mekka wohnt.
+              en: Against the idea that God lives in Mecca.
+            correct: false
+            info:
+              de: Davon spricht der Text nicht.
+              en: The text does not speak of this.
+          - text:
+              de: Gegen die Vorstellung, dass Menschen beten sollen.
+              en: Against the idea that people should pray.
+            correct: false
+            info:
+              de: Das Gebet ist eine Säule des Islam.
+              en: Prayer is a pillar of Islam.
+      - type: single-choice
+        id: koran-was
+        text:
+          de: "Was ist der Koran nach dem Glauben der Muslime?"
+          en: "What is the Koran according to Muslim belief?"
+        explanation:
+          de: "Für Muslime ist der Koran das Wort Gottes, nicht das Werk eines Menschen."
+          en: "For Muslims the Koran is the word of God, not the work of a human being."
+        options:
+          - text:
+              de: "Die Worte Mohammeds, mit denen er seinen Anhängern das Leben erklärte"
+              en: "The words of Mohammed, with which he explained life to his followers"
+            correct: false
+            info:
+              de: "Für Muslime stammen die Worte im Koran von Gott, nicht von Mohammed."
+              en: "For Muslims the words in the Koran come from God, not from Mohammed."
+          - text:
+              de: "Ein Bericht seiner Anhänger über Mohammeds Leben in Mekka und Medina"
+              en: "An account by his followers of Mohammed’s life in Mecca and Medina"
+            correct: false
+            info:
+              de: "Der Koran ist keine Lebensbeschreibung."
+              en: "The Koran is not a biography."
+          - text:
+              de: "Das Wort Gottes, das Mohammed empfing und das dann gesammelt wurde"
+              en: "The word of God that Mohammed received and that was then collected"
+            correct: true
+            info:
+              de: "Weil er für sie Gottes Wort ist, behandeln Muslime den Koran mit großer Achtung."
+              en: "Because for them it is God’s word, Muslims treat the Koran with great respect."
+          - text:
+              de: "Eine Sammlung von Gesetzen, die Herrscher für ihr Reich verfasst haben"
+              en: "A collection of laws that rulers wrote for their empire"
+            correct: false
+            info:
+              de: "Der Koran gilt nicht als Werk eines Herrschers."
+              en: "The Koran is not regarded as the work of a ruler."
+      - type: matching
+        id: saeulen
+        text:
+          de: "Ordne jede der fünf Säulen ihrer Bedeutung zu."
+          en: "Match each of the five pillars to its meaning."
+        explanation:
+          de: "Die fünf Säulen verbinden Muslime. Die erste, das Glaubensbekenntnis, sagt: Es gibt nur einen Gott, und Mohammed ist sein Gesandter."
+          en: "The five pillars connect Muslims. The first, the declaration of faith, says: there is only one God, and Mohammed is his messenger."
+        pairs:
+          - left:
+              de: "Glaubensbekenntnis"
+              en: "Declaration of faith"
+            right:
+              de: "Aussprechen, dass Gott einer und Mohammed sein Gesandter ist"
+              en: "Saying that God is one and Mohammed is his messenger"
+          - left:
+              de: "Gebet"
+              en: "Prayer"
+            right:
+              de: "Sich fünfmal am Tag an Gott wenden"
+              en: "Turning to God five times a day"
+          - left:
+              de: "Fasten"
+              en: "Fasting"
+            right:
+              de: "Im Ramadan tagsüber auf Essen und Trinken verzichten"
+              en: "Going without food and drink during the day in Ramadan"
+          - left:
+              de: "Almosen"
+              en: "Alms"
+            right:
+              de: "Einen Teil des Besitzes an Bedürftige abgeben"
+              en: "Giving part of one’s wealth to people in need"
+          - left:
+              de: "Pilgerfahrt"
+              en: "Pilgrimage"
+            right:
+              de: "Einmal im Leben zur Kaaba reisen, wenn man kann"
+              en: "Travelling to the Kaaba once in a lifetime, if one can"
+        distractors:
+          - de: "Jede Woche einen Tag lang nicht arbeiten"
+            en: "Not working for one day every week"
+          - de: "Einmal im Leben nach Medina umziehen"
+            en: "Moving to Medina once in a lifetime"
+      - type: single-choice
+        id: hidschra-grund
+        text:
+          de: "Die islamische Zeitrechnung beginnt mit dem Jahr 622. Warum gerade mit diesem Jahr?"
+          en: "The Islamic calendar begins with the year 622. Why with this year?"
+        explanation:
+          de: "Mit der Hidschra begann diese Gemeinschaft in Medina, deshalb beginnt mit ihr auch die Zeitrechnung."
+          en: "This community began in Medina with the Hijra, so the calendar begins with it, too."
+        options:
+          - text:
+              de: "In diesem Jahr kehrte Mohammed als Anführer in seine Stadt Mekka zurück."
+              en: "In this year Mohammed returned as a leader to his city of Mecca."
+            correct: false
+            info:
+              de: "Das geschah erst 630."
+              en: "That happened only in 630."
+          - text:
+              de: "In Medina konnten die Muslime erstmals eine eigene Gemeinschaft aufbauen."
+              en: "In Medina the Muslims could for the first time build their own community."
+            correct: true
+            info:
+              de: "Dort lebten sie als Gemeinschaft mit eigener Ordnung."
+              en: "There they lived as a community with its own rules."
+          - text:
+              de: "In diesem Jahr empfing Mohammed nach dem Glauben erstmals Worte Gottes."
+              en: "In this year, as Muslims believe, Mohammed first received words of God."
+            correct: false
+            info:
+              de: "Das war nach dem Glauben der Muslime schon um 610."
+              en: "According to Muslim belief that was already around 610."
+          - text:
+              de: "In diesem Jahr starb Mohammed, und die ersten Kalifen übernahmen die Führung."
+              en: "In this year Mohammed died and the first caliphs took over the leadership."
+            correct: false
+            info:
+              de: "Mohammed starb erst 632."
+              en: "Mohammed died only in 632."
+      - type: true-false
+        id: mohammed-gottes-sohn
+        text:
+          de: Muslime nennen Mohammed den Sohn Gottes.
+          en: Muslims call Mohammed the son of God.
+        explanation:
+          de:
+            Falsch. Muslime glauben an einen einzigen Gott. Mohammed ist für sie ein Mensch und ein Prophet, der letzte in einer
+            Reihe von Propheten.
+          en:
+            False. Muslims believe in one single God. For them Mohammed is a human being and a prophet, the last in a line of
+            prophets.
+        answer: false
+      - type: open-task
+        id: mekka-streit
+        task:
+          de: "Beschreibe in eigenen Worten, wie die Lage in Mekka war, als Mohammed predigte, und was die Menschen dazu brachte, für oder gegen ihn zu sein."
+          en: "Describe in your own words what the situation in Mecca was like when Mohammed preached, and what made people support him or oppose him."
+        points:
+          - text:
+              de: "Ich habe beschrieben, dass Mekka ein Handelsort mit der Kaaba war, zu der viele Menschen pilgerten."
+              en: "I have described that Mecca was a trading town with the Kaaba, to which many people made pilgrimages."
+            source: /drei-religionen/mohammed-und-der-islam/#arabien
+          - text:
+              de: "Ich habe erklärt, dass Mohammeds Botschaft vom einen Gott und von Gerechtigkeit für Arme und Waisen Anhänger überzeugte."
+              en: "I have explained that Mohammed’s message of the one God and of justice for the poor and orphans convinced followers."
+            source: /drei-religionen/mohammed-und-der-islam/#medina
+          - text:
+              de: "Ich habe erklärt, dass mächtige Männer gegen ihn waren, weil sie um Ansehen und Einfluss fürchteten."
+              en: "I have explained that powerful men opposed him because they feared for their reputation and influence."
+            source: /drei-religionen/mohammed-und-der-islam/#medina
+          - text:
+              de: "Ich habe genannt, dass Mohammed und seine Anhänger deshalb nach Medina zogen."
+              en: "I have said that this is why Mohammed and his followers moved to Medina."
+            source: /drei-religionen/mohammed-und-der-islam/#medina
+        solution:
+          de: |
+            Mekka war ein wichtiger Handelsort. Viele Menschen pilgerten zur Kaaba und verehrten dort verschiedene Götter. Mohammed predigte, dass es nur einen Gott gibt und dass man zu Armen und Waisen gerecht sein soll. Diese Botschaft überzeugte manche, und sie wurden seine Anhänger. Viele mächtige Männer waren dagegen, weil sie um ihr Ansehen und ihren Einfluss fürchteten. Sie bedrängten die Muslime. Deshalb zogen Mohammed und seine Anhänger 622 nach Medina.
+          en: |
+            Mecca was an important trading town. Many people made pilgrimages to the Kaaba and worshipped various gods there. Mohammed preached that there is only one God and that people should be just to the poor and to orphans. This message convinced some, and they became his followers. Many powerful men were against him because they feared for their reputation and influence. They put the Muslims under pressure. That is why Mohammed and his followers moved to Medina in 622.

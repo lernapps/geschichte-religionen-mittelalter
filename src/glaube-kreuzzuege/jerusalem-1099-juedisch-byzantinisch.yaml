@@ -1,0 +1,310 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Jerusalem 1099: Jüdische und byzantinische Sicht"
+  en: "Jerusalem 1099: Jewish and Byzantine views"
+description:
+  de: "Zwei weitere Sichten auf die Kreuzzüge: Juden in Jerusalem und im Rheinland und die Kaiserfamilie von Byzanz."
+  en: "Two more views of the Crusades: Jews in Jerusalem and the Rhineland, and the imperial family of Byzantium."
+competencies:
+  - kreuzzuege
+scope:
+  de:
+    "Weitere Sichten auf die Kreuzzüge: jüdisch (Gewalt 1096 im Rheinland, Freikauf nach 1099 laut Geniza-Briefen) und byzantinisch
+    (Anna Komnena). Quellenkärtchen, Vergleich von vier Sichten, Multiperspektivität. Nicht hier: Folgen der Kreuzzüge."
+  en:
+    "Further views of the Crusades: Jewish (violence in 1096 in the Rhineland, buying back after 1099 according to Geniza
+    letters) and Byzantine (Anna Komnena). Source cards, comparison of four views, multiple perspectives. Not here: consequences
+    of the Crusades."
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Zwei weitere Stimmen
+      en: Two more voices
+    blocks:
+      - type: text
+        text:
+          de: "Auf der letzten Seite hast du einen christlichen und einen muslimischen Bericht gelesen. Die Kreuzzüge trafen aber auch Juden und die Menschen in Byzanz. Weil ihre Lage anders war, erzählen sie anderes. Danach kannst du vier Sichten auf die Kreuzzüge vergleichen."
+          en: "On the last page you read a Christian and a Muslim report. But the Crusades also affected Jews and the people in Byzantium. Because their situation was different, they tell other things. Afterwards you can compare four views of the Crusades."
+  - type: section
+    id: juedisch
+    title:
+      de: Eine jüdische Sicht
+      en: A Jewish view
+    blocks:
+      - type: text
+        text:
+          de: |-
+            **1096 im Rheinland:** Jüdische Familien lebten seit Langem in Städten wie Speyer, Worms und Mainz. 1096 überfielen Gruppen von Kreuzfahrern ihre Gemeinden und töteten viele Jüdinnen und Juden. Jüdische Chroniken erzählen davon.
+
+            Die Täter sahen in den Juden Feinde des christlichen Glaubens, und viele wollten ihren Besitz rauben. Nichts davon rechtfertigt die Morde. Auch der Aufruf des Papstes verlangte diese Gewalt nicht. Einige Bischöfe und Nachbarn versuchten, die Bedrohten zu schützen.
+
+            **1099 in Jerusalem:** Auch hier wurden Juden getötet oder gefangen genommen. Jüdische Gemeinden in Ägypten wollten die Gefangenen retten, denn Gefangene freizukaufen gilt im Judentum als wichtige Pflicht. Deshalb sammelten sie Geld und kauften Gefangene und Torarollen frei. Das zeigen Briefe aus der Kairoer Geniza, einer Sammlung alter jüdischer Texte.
+          en: |-
+            **1096 in the Rhineland:** Jewish families had long lived in towns such as Speyer, Worms and Mainz. In 1096 groups of Crusaders attacked their communities and killed many Jews. Jewish chronicles tell of this.
+
+            The attackers saw the Jews as enemies of the Christian faith, and many wanted to rob their property. None of this justifies the murders. Nor did the pope’s call demand this violence. Some bishops and neighbours tried to protect those in danger.
+
+            **1099 in Jerusalem:** Here, too, Jews were killed or taken prisoner. Jewish communities in Egypt wanted to save the prisoners, because buying prisoners free is an important duty in Judaism. So they raised money and bought back prisoners and Torah scrolls. Letters from the Cairo Geniza, a collection of old Jewish texts, show this.
+      - type: figure
+        image: images/kairoer-geniza-brief.jpg
+        alt:
+          de: Ein Blatt mit dicht beschriebenen Zeilen in hebräischer Schrift, mit Rissen und Flecken.
+          en: A sheet densely covered with lines in Hebrew script, with tears and stains.
+        caption:
+          de:
+            Beispiel eines Briefes aus der Kairoer Geniza, geschrieben von Abraham, dem Sohn des Maimonides, im frühen 13. Jahrhundert.
+            Er stammt nicht von 1099, zeigt aber, wie solche Briefe aussehen.
+          en:
+            Example of a letter from the Cairo Geniza, written by Abraham, the son of Maimonides, in the early 13th century.
+            It is not from 1099, but shows what such letters look like.
+        source: https://commons.wikimedia.org/wiki/File:Cairo_Genizah_Fragment.jpg
+        author: Abraham ben Maimonides (Schreiber)
+        licence: gemeinfrei
+      - type: quote
+        text:
+          de:
+            "Die jüdische Gemeinde in Askalon schreibt: Wir haben Gefangene aus Jerusalem freigekauft, auch Torarollen. Wir
+            bitten euch, uns Geld zu schicken, damit wir weitere freikaufen können."
+          en:
+            "The Jewish community in Ascalon writes: We have bought back prisoners from Jerusalem, and also Torah scrolls. We
+            ask you to send us money so that we can buy back more."
+        origin:
+          author:
+            de: Briefe der Kairoer Geniza, jüdische Gemeinden
+            en: Letters from the Cairo Geniza, Jewish communities
+          work:
+            de: Briefe nach 1099 (Nacherzählung des Sinnes, nicht wörtlich)
+            en: Letters after 1099 (retelling of the sense, not word for word)
+          year:
+            de: "1099"
+            en: "1099"
+        source:
+          de: Nacherzählung nach Briefen der Kairoer Geniza; keine wörtliche Übersetzung
+          en: Retelling after letters from the Cairo Geniza; not a word-for-word translation
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: "Quellenkärtchen zu den Geniza-Briefen: Wer schrieb sie, wann und warum?"
+          en: "Source card for the Geniza letters: who wrote them, when and why?"
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Briefe über den Freikauf von Gefangenen nach der Eroberung Jerusalems.
+              en: Letters about buying back prisoners after the capture of Jerusalem.
+          - - de: Wer?
+              en: Who?
+            - de: Mitglieder jüdischer Gemeinden in Ägypten und Palästina.
+              en: Members of Jewish communities in Egypt and Palestine.
+          - - de: Wann?
+              en: When?
+            - de: Kurz nach 1099.
+              en: Soon after 1099.
+          - - de: Für wen?
+              en: For whom?
+            - de: Für andere jüdische Gemeinden, die helfen konnten.
+              en: For other Jewish communities who could help.
+          - - de: Warum?
+              en: Why?
+            - de: Sie wollten Geld sammeln und Gefangene retten.
+              en: They wanted to raise money and save prisoners.
+          - - de: Überrest oder Tradition?
+              en: Remnant or tradition?
+            - de: "Überrest: Briefe, nicht für die Nachwelt geschrieben, sondern für den Alltag."
+              en: "Remnant: letters, not written for later times but for daily life."
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+  - type: section
+    id: byzanz
+    title:
+      de: Eine byzantinische Sicht
+      en: A Byzantine view
+    blocks:
+      - type: text
+        text:
+          de: "Der Kaiser von Byzanz hatte um Hilfe gebeten, um verlorenes Land zurückzugewinnen. Doch die Heere aus dem Westen hatten eigene Ziele. Deshalb misstrauten beide Seiten einander. Davon erzählt Anna Komnena, die Tochter von Kaiser Alexios. Sie schrieb das Leben ihres Vaters auf."
+          en: "The emperor of Byzantium had asked for help in order to win back lost land. But the armies from the West had goals of their own. So the two sides distrusted each other. Anna Komnena, the daughter of Emperor Alexios, tells of this. She wrote down the life of her father."
+      - type: quote
+        text:
+          de: "Der Kaiser hatte um Hilfstruppen gebeten. Doch es kamen ganze Heere, und ihre Anführer trauten ihm nicht. Er ließ sie schwören: Was wir erobern, geben wir dem Reich zurück. Anna erzählt, dass das nicht allen gefiel."
+          en: "The emperor had asked for auxiliary troops. But whole armies came, and their leaders did not trust him. He made them swear: What we conquer, we will give back to the empire. Anna tells that this did not please everyone."
+        origin:
+          author:
+            de: Anna Komnena
+            en: Anna Komnena
+          work:
+            de: Alexias (Nacherzählung, nicht wörtlich)
+            en: Alexiad (retelling, not word for word)
+          year:
+            de: um 1148
+            en: about 1148
+        source:
+          de: Nacherzählung nach Anna Komnena, Alexias
+          en: Retelling after Anna Komnena, Alexiad
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: "Quellenkärtchen zu Anna Komnena: Wer schrieb den Bericht, wann und warum?"
+          en: "Source card for Anna Komnena: who wrote the report, when and why?"
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Geschichtswerk über das Leben von Kaiser Alexios und die Ankunft der Kreuzfahrer.
+              en: A historical work on the life of Emperor Alexios and the arrival of the Crusaders.
+          - - de: Wer?
+              en: Who?
+            - de: Anna Komnena, Tochter des Kaisers, Gelehrte.
+              en: Anna Komnena, the emperor’s daughter, a scholar.
+          - - de: Wann?
+              en: When?
+            - de: Um 1148, etwa 50 Jahre danach.
+              en: About 1148, some 50 years later.
+          - - de: Für wen?
+              en: For whom?
+            - de: Für gebildete Leser in Byzanz.
+              en: For educated readers in Byzantium.
+          - - de: Warum?
+              en: Why?
+            - de: Sie wollte ihren Vater loben und erklären, warum die Heere aus dem Westen Probleme machten.
+              en: She wanted to praise her father and explain why the armies from the West caused problems.
+          - - de: Überrest oder Tradition?
+              en: Remnant or tradition?
+            - de: "Tradition: ein Werk, das absichtlich geschrieben wurde."
+              en: "Tradition: a work that was written on purpose."
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+      - type: definition
+        term:
+          de: Multiperspektivität
+          en: Multiple perspectives
+        explanation:
+          de: Ein Ereignis aus mehreren Sichten betrachten, um es besser zu verstehen.
+          en: Looking at an event from several viewpoints in order to understand it better.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: vier-sichten
+        text:
+          de: Welche Sicht steht hinter welchem Satz?
+          en: Which view stands behind which sentence?
+        explanation:
+          de: Jeder Satz passt zu dem, was eine Gruppe erlebte und wollte.
+          en: Each sentence fits what one group experienced and wanted.
+        pairs:
+          - left:
+              de: Gott selbst hat so über die Stadt geurteilt.
+              en: God himself has passed this judgement on the city.
+            right:
+              de: Christlicher Priester im Heer
+              en: Christian priest in the army
+          - left:
+              de: Wären wir einig gewesen, hätten wir die Stadt gehalten.
+              en: Had we been united, we would have held the city.
+            right:
+              de: Muslimischer Geschichtsschreiber
+              en: Muslim historian
+          - left:
+              de: Schickt Geld, damit noch mehr von uns frei werden.
+              en: Send money so that more of us can go free.
+            right:
+              de: Jüdische Gemeinde
+              en: Jewish community
+          - left:
+              de: Diese Heere machten meinem Vater neue Sorgen.
+              en: These armies gave my father new worries.
+            right:
+              de: Kaisertochter in Byzanz
+              en: Emperor’s daughter in Byzantium
+        distractors:
+          - de: Papst in Rom
+            en: Pope in Rome
+      - type: multiple-choice
+        id: multiperspektiv
+        text:
+          de: Was gewinnt man, wenn man mehrere Sichten vergleicht? Wähle alle richtigen aus.
+          en: What do you gain when you compare several views? Choose all that are right.
+        explanation:
+          de: Wer mehrere Quellen vergleicht, versteht ein Ereignis genauer.
+          en: Comparing several sources helps you understand an event more precisely.
+        options:
+          - text:
+              de: Man erhält die genaue Zahl der Toten, wenn man Angaben mittelt.
+              en: You get the exact number of dead by averaging the figures.
+            correct: false
+            info:
+              de: Ein Mittelwert macht unsichere Zahlen nicht sicher.
+              en: An average does not make uncertain numbers certain.
+          - text:
+              de: Man versteht, warum Gruppen dasselbe verschieden erzählen.
+              en: You understand why groups tell the same thing differently.
+            correct: true
+            info:
+              de: Verschiedene Gruppen erlebten dasselbe Ereignis ganz anders.
+              en: Different groups experienced the same event in very different ways.
+          - text:
+              de: Man erkennt, welche Gruppe damals richtig gehandelt hat.
+              en: You see which group acted rightly back then.
+            correct: false
+            info:
+              de: Es geht ums Verstehen, nicht um ein Urteil über Gruppen.
+              en: The aim is understanding, not a verdict on groups.
+          - text:
+              de: Man bemerkt eher, wo ein Bericht übertreibt oder etwas weglässt.
+              en: You notice more easily where a report exaggerates or leaves things out.
+            correct: true
+            info:
+              de: Was eine Quelle verschweigt, nennt oft eine andere.
+              en: What one source leaves out, another often mentions.
+      - type: matching
+        id: quellen-inhalt
+        text:
+          de: Welche Quelle erzählt was?
+          en: Which source tells what?
+        explanation:
+          de: Jede Quelle zeigt einen anderen Teil des Geschehens, weil jede Gruppe anderes erlebte.
+          en: Each source shows a different part of the events, because each group experienced something else.
+        pairs:
+          - left:
+              de: Briefe der Geniza
+              en: Geniza letters
+            right:
+              de: Freikauf von Menschen aus Jerusalem
+              en: Buying people from Jerusalem free
+          - left:
+              de: Anna Komnena
+              en: Anna Komnena
+            right:
+              de: Misstrauen zwischen dem Kaiser und den Heeren
+              en: Distrust between the emperor and the armies
+          - left:
+              de: Jüdische Chroniken
+              en: Jewish chronicles
+            right:
+              de: Überfälle auf Gemeinden im Rheinland
+              en: Attacks on communities in the Rhineland
+        distractors:
+          - de: Befehl des Papstes zur Gewalt gegen Juden
+            en: Order of the pope to use violence against Jews
+          - de: Tod vieler Menschen in der al-Aqsa-Moschee
+            en: Death of many people in the al-Aqsa mosque
+      - type: true-false
+        id: papst-1096
+        text:
+          de: Der Papst ordnete die Angriffe auf jüdische Gemeinden im Rheinland 1096 an.
+          en: The pope ordered the attacks on Jewish communities in the Rhineland in 1096.
+        explanation:
+          de: "Falsch. Der Aufruf von Clermont verlangte diese Gewalt nicht. Die Gruppen von Kreuzfahrern, die die Gemeinden überfielen, sind selbst für ihre Taten verantwortlich."
+          en: "False. The call at Clermont did not demand this violence. The groups of Crusaders who attacked the communities are themselves responsible for their deeds."
+        answer: false

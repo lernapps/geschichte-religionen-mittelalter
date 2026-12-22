@@ -1,0 +1,275 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Voneinander lernen: Christen und Muslime"
+  en: "Learning from each other: Christians and Muslims"
+description:
+  de:
+    Wie Christen und Muslime im Mittelalter nicht nur kämpften, sondern auch Wissen, Waren und Wörter austauschten, zum
+    Beispiel in Toledo und Sizilien.
+  en:
+    How Christians and Muslims in the Middle Ages did not only fight but also exchanged knowledge, goods and words, for
+    example in Toledo and Sicily.
+competencies:
+  - kulturkontakt
+scope:
+  de:
+    "Kulturkontakt von Christen und Muslimen: Toledo nach 1085, Sizilien unter Normannen, Wörter aus dem Arabischen, indisch-arabische
+    Ziffern; Juden als Übersetzer. Gegenwartsbezug: Wörter und Dinge aus dem Arabischen. Nicht hier: Kreuzzüge, Konstantinopel."
+  en:
+    "Cultural contact of Christians and Muslims: Toledo after 1085, Sicily under the Normans, words from Arabic, Indian-Arabic
+    numerals; Jews as translators. Link to the present: words and things from Arabic. Not here: the Crusades, Constantinople."
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Mehr als Krieg
+      en: More than war
+    blocks:
+      - type: text
+        text:
+          de: "Wer von den Kreuzzügen hört, denkt oft nur an Krieg. Christen, Muslime und Juden lebten aber auch nebeneinander, handelten miteinander und lernten voneinander. Das nennt man **Kulturkontakt**. Auf dieser Seite siehst du Beispiele. Die Tabelle beantwortet die Frage: Welche Wörter bei uns stammen aus dem Arabischen?"
+          en: "People who hear about the Crusades often think only of war. But Christians, Muslims and Jews also lived side by side, traded with each other and learned from each other. This is called **cultural contact**. On this page you see examples. The table answers the question: which of our words come from Arabic?"
+      - type: definition
+        term:
+          de: Kulturkontakt
+          en: Cultural contact
+        explanation:
+          de: Die Begegnung von Menschen verschiedener Kulturen, bei der sie Dinge, Wissen oder Wörter austauschen.
+          en: The encounter of people of different cultures in which they exchange things, knowledge or words.
+      - type: table
+        caption:
+          de: Wörter aus dem Arabischen
+          en: Words from Arabic
+        rowHeaders: true
+        rows:
+          - - de: Zucker
+              en: Sugar
+            - de: sukkar
+              en: sukkar
+          - - de: Algebra
+              en: Algebra
+            - de: al-dschabr, „das Einrenken“, ein Rechenverfahren
+              en: al-jabr, “the restoring”, a method of calculating
+          - - de: Ziffer
+              en: Cipher
+            - de: sifr, „null“
+              en: sifr, “zero”
+          - - de: Admiral
+              en: Admiral
+            - de: amir al-bahr, „Herrscher über das Meer“
+              en: amir al-bahr, “ruler of the sea”
+          - - de: Laute
+              en: Lute
+            - de: al-ud, ein Saiteninstrument
+              en: al-ud, a stringed instrument
+          - - de: "Kaffee (kam erst nach dem Mittelalter)"
+              en: "Coffee (came only after the Middle Ages)"
+            - de: qahwa
+              en: qahwa
+        header:
+          - de: Wort bei uns
+            en: Word in English or German
+          - de: Aus dem Arabischen
+            en: From Arabic
+  - type: section
+    id: orte
+    title:
+      de: Orte des Austauschs
+      en: Places of exchange
+    blocks:
+      - type: text
+        text:
+          de: |-
+            **Toledo in Spanien:** 1085 eroberten Christen die Stadt von muslimischen Herrschern. Dort lagen viele arabische Bücher. Gelehrte aus Europa wollten ihr Wissen kennenlernen, konnten aber oft kein Arabisch. Deshalb übersetzten sie die Bücher ins Lateinische, oft zusammen mit Juden und mozarabischen Christen. Das waren Christen, die unter muslimischer Herrschaft Arabisch gelernt hatten. So kam Wissen über Medizin, Mathematik und Sterne nach Europa. Später las man diese Bücher an europäischen Schulen.
+
+            **Alte Bücher auf Umwegen:** Auch viele Bücher der Antike, etwa von Aristoteles, kamen so zurück. Arabische Gelehrte hatten sie vorher ins Arabische übersetzt, oft zusammen mit syrischen Christen.
+
+            **Sizilien:** Auf der Insel herrschten erst Araber, später Normannen, Eroberer aus dem Norden Frankreichs. Deshalb lebten dort Menschen mit verschiedenen Sprachen und Religionen. König Roger II. wollte ihr Wissen nutzen. An seinem Hof in Palermo arbeiteten Christen, Muslime und Juden zusammen. Der arabische Gelehrte al-Idrisi zeichnete für ihn eine Weltkarte.
+
+            **Zahlen:** Die Ziffern, mit denen wir rechnen, kamen aus Indien über die arabische Welt nach Europa. Der Italiener Fibonacci lernte sie bei Kaufleuten in Nordafrika kennen. Neu war vor allem ein Zeichen für die Null. Die römischen Zahlen, die man vorher benutzte, hatten keine. Weil man mit den neuen Ziffern leichter rechnet, stellte er sie 1202 in einem Buch vor.
+          en: |-
+            **Toledo in Spain:** In 1085 Christians captured the city from Muslim rulers. Many Arabic books lay there. Scholars from Europe wanted to get to know their knowledge but often knew no Arabic. So they translated the books into Latin, often together with Jews and Mozarab Christians. These were Christians who had learned Arabic under Muslim rule. In this way knowledge of medicine, mathematics and the stars came to Europe. Later these books were read at European schools.
+
+            **Old books by a roundabout way:** Many books of antiquity, for example by Aristotle, also came back this way. Arab scholars had earlier translated them into Arabic, often together with Syriac Christians.
+
+            **Sicily:** On the island first Arabs ruled, later Normans, conquerors from the north of France. That is why people with different languages and religions lived there. King Roger II wanted to use their knowledge. At his court in Palermo Christians, Muslims and Jews worked together. The Arab scholar al-Idrisi drew a world map for him.
+
+            **Numbers:** The numerals we calculate with came from India via the Arab world to Europe. The Italian Fibonacci got to know them from merchants in North Africa. What was new above all was a sign for zero. The Roman numerals used before had none. Because calculating with the new numerals is easier, he introduced them in a book in 1202.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: orte-austausch
+        text:
+          de: Welcher Ort gehört zu welchem Beispiel für Austausch?
+          en: Which place belongs to which example of exchange?
+        explanation:
+          de: "In jedem Ort lief der Austausch anders: durch Übersetzen, durch Zusammenarbeit am Hof und durch Lernen bei Kaufleuten."
+          en: "Exchange worked differently in each place: through translating, through working together at court and through learning from merchants."
+        pairs:
+          - left:
+              de: Toledo
+              en: Toledo
+            right:
+              de: Arabische Bücher wurden ins Lateinische übersetzt
+              en: Arabic books were translated into Latin
+          - left:
+              de: Palermo
+              en: Palermo
+            right:
+              de: Christen, Muslime und Juden arbeiteten am Hof zusammen
+              en: Christians, Muslims and Jews worked together at court
+          - left:
+              de: Nordafrika
+              en: North Africa
+            right:
+              de: Fibonacci lernte dort die neuen Ziffern kennen
+              en: Fibonacci got to know the new numerals there
+      - type: multiple-choice
+        id: toledo-beispiele
+        text:
+          de: Welche Beispiele zeigen Austausch zwischen Christen und Muslimen? Wähle alle richtigen aus.
+          en: Which examples show exchange between Christians and Muslims? Choose all that are right.
+        explanation:
+          de: Menschen tauschten sich im Handel, in der Wissenschaft, in der Sprache und am Hof aus.
+          en: People exchanged things and ideas in trade, science, language and at court.
+        options:
+          - text:
+              de: Die Kreuzfahrer brachten die neuen Ziffern aus Jerusalem mit.
+              en: The Crusaders brought the new numerals back from Jerusalem.
+            correct: false
+            info:
+              de: Die Ziffern wurden durch Kaufleute und Bücher bekannt, etwa bei Fibonacci.
+              en: The numerals became known through merchants and books, for example with Fibonacci.
+          - text:
+              de: In Toledo übersetzte man arabische Bücher ins Lateinische.
+              en: In Toledo Arabic books were translated into Latin.
+            correct: true
+            info:
+              de: So kam Wissen nach Europa.
+              en: This is how knowledge came to Europe.
+          - text:
+              de: In Palermo arbeitete jede Religion für sich an einem eigenen Hof.
+              en: In Palermo each religion worked on its own at a court of its own.
+            correct: false
+            info:
+              de: Am Hof Rogers II. arbeiteten sie zusammen.
+              en: At the court of Roger II they worked together.
+          - text:
+              de: Fibonacci lernte bei Kaufleuten in Nordafrika neue Ziffern kennen.
+              en: Fibonacci learned new numerals from merchants in North Africa.
+            correct: true
+            info:
+              de: Er stellte sie in einem Buch vor.
+              en: He introduced them in a book.
+          - text:
+              de: Al-Idrisi zeichnete für einen christlichen König eine Weltkarte.
+              en: Al-Idrisi drew a world map for a Christian king.
+            correct: true
+            info:
+              de: Er arbeitete am Hof Rogers II. in Palermo.
+              en: He worked at the court of Roger II in Palermo.
+      - type: single-choice
+        id: toledo-wissen
+        text:
+          de: Welches Wissen gelangte durch die Übersetzungen in Toledo nach Europa?
+          en: Which knowledge reached Europe through the translations in Toledo?
+        explanation:
+          de: In Toledo wurden arabische Bücher übersetzt. So wanderte ihr Wissen weiter.
+          en: Arabic books were translated in Toledo. In this way their knowledge travelled on.
+        options:
+          - text:
+              de: Wissen über Medizin, Mathematik und die Sterne am Himmel.
+              en: Knowledge of medicine, mathematics and the stars in the sky.
+            correct: true
+            info:
+              de: Viele Werke kamen über arabische Übersetzungen.
+              en: Many works came through Arabic translations.
+          - text:
+              de: Wissen über Schiffbau, Kompass und die Seewege nach Asien.
+              en: Knowledge of shipbuilding, the compass and sea routes to Asia.
+            correct: false
+            info:
+              de: Darum ging es bei den Übersetzungen in Toledo nicht.
+              en: That was not what the translations in Toledo were about.
+          - text:
+              de: Wissen über Kirchenrecht und das Leben christlicher Heiliger.
+              en: Knowledge of church law and the lives of Christian saints.
+            correct: false
+            info:
+              de: Dafür brauchte man keine arabischen Bücher.
+              en: No Arabic books were needed for that.
+          - text:
+              de: Wissen über Burgenbau, Waffen und das Kämpfen zu Pferd.
+              en: Knowledge of castle building, weapons and fighting on horseback.
+            correct: false
+            info:
+              de: Die Übersetzer arbeiteten an gelehrten Büchern.
+              en: The translators worked on scholarly books.
+      - type: single-choice
+        id: ziffern-neu
+        text:
+          de: Was war an den Ziffern neu, die Fibonacci 1202 in Europa bekannt machte?
+          en: What was new about the numerals that Fibonacci made known in Europe in 1202?
+        explanation:
+          de: Die neuen Ziffern kamen aus Indien über die arabische Welt und hatten ein Zeichen für die Null.
+          en: The new numerals came from India via the Arab world and had a sign for zero.
+        options:
+          - text:
+              de: Es waren die römischen Zahlen in einer kürzeren Schreibweise.
+              en: They were Roman numerals in a shorter way of writing.
+            correct: false
+            info:
+              de: Römische Zahlen hatten keine Null.
+              en: Roman numerals had no zero.
+          - text:
+              de: Sie stammten aus Griechenland und waren über Byzanz gekommen.
+              en: They came from Greece and had arrived via Byzantium.
+            correct: false
+            info:
+              de: Die neuen Ziffern kamen aus Indien.
+              en: The new numerals came from India.
+          - text:
+              de: Sie stammten aus Indien und hatten ein Zeichen für die Null.
+              en: They came from India and had a sign for zero.
+            correct: true
+            info:
+              de: Mit der Null lässt sich viel leichter rechnen.
+              en: With a zero calculating is much easier.
+          - text:
+              de: Sie stammten aus Toledo und waren für Kaufleute erfunden worden.
+              en: They came from Toledo and had been invented for merchants.
+            correct: false
+            info:
+              de: Sie waren viel älter und kamen aus Indien.
+              en: They were much older and came from India.
+      - type: ordering
+        id: wissen-weg
+        text:
+          de: Wie kam antikes Wissen nach Europa? Bringe die Schritte in die richtige Reihenfolge, den frühesten zuerst.
+          en: How did ancient knowledge come to Europe? Put the steps in the right order, the earliest first.
+        explanation:
+          de: "Das Wissen wanderte von den Griechen über die arabische Welt nach Europa. Jedes Mal half eine Übersetzung."
+          en: "The knowledge travelled from the Greeks via the Arab world to Europe. Each time a translation helped."
+        items:
+          - de: Griechische Gelehrte schreiben Bücher
+            en: Greek scholars write books
+          - de: Arabische Gelehrte übersetzen sie ins Arabische
+            en: Arab scholars translate them into Arabic
+          - de: In Toledo übersetzt man sie ins Lateinische
+            en: In Toledo they are translated into Latin
+          - de: Die Bücher werden an europäischen Schulen gelesen
+            en: The books are read at European schools
+  - type: section
+    id: heute
+    title:
+      de: Wörter und Dinge bei uns
+      en: Words and things around us
+    blocks:
+      - type: text
+        text:
+          de: "Welche Spuren des Austauschs findest du heute? Sammle Wörter und Dinge, die aus dem Arabischen oder über die arabische Welt zu uns kamen: im Supermarkt, in der Küche, im Mathe-Heft. Schreibe sie auf und frage nach, wie sie zu uns kamen. So merkst du: Austausch gab es nicht nur im Mittelalter, er geht bis heute weiter."
+          en: "Which traces of exchange can you find today? Collect words and things that came to us from Arabic or through the Arab world: in the supermarket, in the kitchen, in the maths book. Write them down and ask how they came to us. You will notice that exchange did not only happen in the Middle Ages; it goes on today."

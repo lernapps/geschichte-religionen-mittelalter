@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Glaube, Kreuzzüge und Begegnung
+  en: Faith, Crusades and encounter
+summary:
+  de: "Welche Rolle Glaube und Kirche spielten, warum es zu den Kreuzzügen kam und wie verschiedene Menschen sie erlebten, was Christen und Muslime voneinander lernten und warum viele 1453 für einen Wendepunkt halten."
+  en: "What role faith and the church played, why the Crusades happened and how different people experienced them, what Christians and Muslims learned from each other and why many see 1453 as a turning point."
+pages:
+  - glaube-und-kirche
+  - kreuzzuege-ursachen-verlauf
+  - jerusalem-1099-christlich-muslimisch
+  - jerusalem-1099-juedisch-byzantinisch
+  - kreuzzuege-folgen
+  - kulturkontakt
+  - konstantinopel-1453

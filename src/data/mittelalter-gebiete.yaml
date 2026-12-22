@@ -1,0 +1,115 @@
+# Gebiete der Karte Mittelmeerwelt im Mittelalter: eigene grobe Zeichnung nach Längen- und Breitengraden, nach Fachliteratur
+# (keine Schulatlanten abgezeichnet). Küsten der Grundkarte: Natural Earth (gemeinfrei). Die Grenzen sind stark vereinfacht.
+# Reihenfolge = Zeichenreihenfolge: spätere Gebiete (islamische Welt) überdecken frühere (Byzanz, lateinisches Europa).
+- id: lat600
+  name:
+    de: Lateinisches Europa
+    en: Latin Europe
+  kuerzel: L
+  muster: 2
+  pfad: M0.0 -15.7L300.0 -15.7L300.0 248.1L264.0 229.2L170.4 229.2L132.0 274.8L108.0 303.0L66.0 314.0L0.0 314.0Z
+  x: 192
+  y: 109.9
+- id: byz600
+  name:
+    de: Byzanz
+    en: Byzantium
+  kuerzel: B
+  muster: 4
+  pfad:
+    M360.0 222.9L366.0 215.1L408.0 215.1L486.0 216.7L564.0 216.7L624.0 222.9L648.0 243.3L648.0 266.9L612.0 277.9L588.0 288.9L570.0 295.2L554.4 303.0L554.4 336.0L396.0 336.0L360.0 336.0ZM278.4 276.3L321.6 276.3L321.6 307.7L278.4 307.7ZM228.0 230.8L250.8 230.8L250.8 270.0L228.0 270.0ZM315.6 246.5L355.2
+    246.5L355.2 282.6L315.6 282.6ZM554.4 303.0L564.0 306.1L564.0 392.5L546.0 431.8L540.0 533.8L267.6 533.8L267.6 408.2L192.0 345.4L192.0 293.6L267.6 293.6L267.6 336.0L554.4 336.0Z
+  x: 492
+  y: 263.8
+- id: isl632
+  name:
+    de: Islamische Welt
+    en: Islamic world
+  kuerzel: I
+  muster: 3
+  pfad: M552.0 416.0L708.0 416.0L852.0 416.0L852.0 565.2L552.0 565.2Z
+  x: 672
+  y: 471.0
+- id: isl650
+  name:
+    de: Islamische Welt
+    en: Islamic world
+  kuerzel: I
+  muster: 3
+  pfad: M549.6 336.0L554.4 303.0L570.0 295.2L588.0 288.9L612.0 277.9L648.0 266.9L660.0 235.5L852.0 235.5L852.0 565.2L432.0 565.2L432.0 384.6L549.6 384.6Z
+  x: 612
+  y: 439.6
+- id: isl750
+  name:
+    de: Islamische Welt
+    en: Islamic world
+  kuerzel: I
+  muster: 3
+  pfad: M-12.0 215.1L170.4 215.1L170.4 274.8L246.0 292.0L267.6 293.6L267.6 336.0L554.4 336.0L554.4 303.0L570.0 295.2L588.0 288.9L612.0 277.9L648.0 266.9L660.0 235.5L852.0 235.5L1002.0 235.5L1002.0 565.2L-12.0 565.2Z
+  x: 348
+  y: 439.6
+- id: lat1100
+  name:
+    de: Lateinisches Europa
+    en: Latin Europe
+  kuerzel: L
+  muster: 2
+  pfad: M0.0 -15.7L420.0 -15.7L420.0 141.3L360.0 164.8L360.0 180.5L300.0 180.5L300.0 248.1L264.0 229.2L170.4 229.2L120.0 229.2L120.0 248.1L96.0 270.0L0.0 270.0ZM278.4 276.3L321.6 276.3L321.6 307.7L278.4 307.7ZM315.6 246.5L355.2 246.5L355.2 282.6L315.6 282.6Z
+  x: 192
+  y: 109.9
+- id: byz1100
+  name:
+    de: Byzanz
+    en: Byzantium
+  kuerzel: B
+  muster: 4
+  pfad: M360.0 222.9L366.0 196.2L486.0 188.4L486.0 216.7L504.0 230.8L504.0 251.2L504.0 274.8L492.0 306.1L408.0 336.0L360.0 336.0Z
+  x: 444
+  y: 260.6
+- id: isl1100
+  name:
+    de: Islamische Welt
+    en: Islamic world
+  kuerzel: I
+  muster: 3
+  pfad: M0.0 270.0L-12.0 565.2L1002.0 565.2L1002.0 235.5L852.0 235.5L660.0 235.5L648.0 266.9L612.0 248.1L504.0 248.1L504.0 274.8L492.0 306.1L570.0 306.1L558.0 336.0L558.0 392.5L542.4 392.5L432.0 384.6L267.6 336.0L267.6 293.6L246.0 292.0L170.4 274.8L170.4 229.2L120.0 229.2L120.0 248.1L96.0 270.0Z
+  x: 348
+  y: 439.6
+- id: kreuz1100
+  name:
+    de: Kreuzfahrerstaaten
+    en: Crusader states
+  kuerzel: K
+  muster: 2
+  pfad: M550.8 387.8L559.2 387.8L561.6 353.2L564.0 321.8L568.8 301.4L558.0 301.4L552.0 345.4ZM590.4 288.9L604.8 288.9L604.8 301.4L590.4 301.4Z
+  x: 571.2
+  y: 348.5
+- id: lat1453
+  name:
+    de: Lateinisches Europa
+    en: Latin Europe
+  kuerzel: L
+  muster: 2
+  pfad:
+    M0.0 -15.7L420.0 -15.7L420.0 141.3L384.0 172.7L360.0 172.7L300.0 180.5L300.0 248.1L264.0 229.2L170.4 229.2L132.0 274.8L108.0 292.0L75.6 292.0L66.0 314.0L0.0 314.0ZM278.4 276.3L321.6 276.3L321.6 307.7L278.4 307.7ZM315.6 246.5L355.2 246.5L355.2 282.6L315.6 282.6ZM228.0 230.8L250.8 230.8L250.8 270.0L228.0
+    270.0Z
+  x: 192
+  y: 109.9
+- id: isl1453
+  name:
+    de: Islamische Welt
+    en: Islamic world
+  kuerzel: I
+  muster: 3
+  pfad: M-12.0 565.2L1002.0 565.2L1002.0 235.5L852.0 235.5L660.0 235.5L648.0 235.5L624.0 219.8L564.0 216.7L486.0 216.7L486.0 188.4L408.0 188.4L366.0 215.1L360.0 227.6L360.0 314.0L396.0 336.0L267.6 336.0L267.6 293.6L246.0 292.0L66.0 315.6L-12.0 315.6ZM75.6 307.7L108.0 304.6L108.0 292.0L75.6 292.0Z
+  x: 348
+  y: 439.6
+- id: byz1453
+  name:
+    de: Byzanz
+    en: Byzantium
+  kuerzel: B
+  muster: 4
+  pfad: M471.6 227.6L489.6 227.6L489.6 238.6L471.6 238.6Z
+  x: 480
+  y: 232.4

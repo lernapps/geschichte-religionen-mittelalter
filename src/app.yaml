@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: geschichte/mittelalter
+title:
+  de: Juden, Christen und Muslime im Mittelalter
+  en: Jews, Christians and Muslims in the Middle Ages
+intro:
+  de:
+    Judentum, Christentum und Islam prägten die mittelalterliche Welt. Sie stritten miteinander und lernten voneinander.
+    Hier lernst du, wie der Islam entstand, was die drei Religionen verbindet, wie die Mittelmeerwelt in drei Teile zerfiel
+    und was bei den Kreuzzügen geschah. Jede Religion wird mit ihren eigenen Worten und Quellen beschrieben. Texte aus alten
+    Quellen sind eigene Übersetzungen oder Nacherzählungen und als solche gekennzeichnet. Die Karte der Mittelmeerwelt in
+    drei Farben begleitet dich bis 1453.
+  en:
+    Judaism, Christianity and Islam shaped the medieval world. They quarrelled with each other and learned from each other.
+    Here you learn how Islam began, what connects the three religions, how the Mediterranean world split into three parts
+    and what happened in the Crusades. Each religion is described in its own words and sources. Texts from old sources are
+    our own translations or retellings and are marked as such. The map of the Mediterranean world in three colours accompanies
+    you until 1453.
+languages:
+  - de
+  - en
+chapters:
+  - drei-religionen
+  - glaube-kreuzzuege
+sources:
+  - title:
+      de: "Lernlandkarte Geschichte: Mittelalter"
+      en: "Learning map History: Middle Ages"
+    url: https://lernapps.net/apps/map/geschichte/
+  - title:
+      de: "Küsten der Karte: Natural Earth (gemeinfrei)"
+      en: "Coastlines of the map: Natural Earth (public domain)"
+    url: https://www.naturalearthdata.com/
+scope:
+  text:
+    de:
+      Die App erklärt, wie der Islam entstand und sich ausbreitete, was Judentum, Christentum und Islam verbindet und trennt,
+      wie die Mittelmeerwelt in drei Teile zerfiel, welche Rolle Glaube und Kirche spielten, wie die Kreuzzüge aus mehreren
+      Sichten aussehen, was Christen und Muslime voneinander lernten und was der Fall Konstantinopels 1453 bedeutet. Jede
+      Religion wird mit ihren eigenen Worten und Quellen beschrieben, ohne Wertung.
+    en:
+      The app explains how Islam began and spread, what connects and separates Judaism, Christianity and Islam, how the
+      Mediterranean world split into three parts, what role faith and the church played, how the Crusades look from several
+      views, what Christians and Muslims learned from each other and what the fall of Constantinople in 1453 means. Each religion
+      is described in its own words and sources, without judgement.
+  out:
+    - de: Klosterleben und Juden in der mittelalterlichen Stadt (anderer Explainer)
+      en: Monastic life and Jews in the medieval town (another explainer)
+    - de: Streit zwischen Kaiser und Papst (anderer Explainer)
+      en: Dispute between emperor and pope (another explainer)
+    - de: Entdeckungsfahrten und die Folgen nach 1453
+      en: Voyages of discovery and consequences after 1453

@@ -1,0 +1,389 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Synagoge, Kirche und Moschee
+  en: Synagogue, church and mosque
+description:
+  de: "Die Gotteshäuser der drei Religionen: wie sie aussehen, was darin geschieht und wo du sie in deiner Stadt findest."
+  en:
+    "The houses of worship of the three religions: what they look like, what happens in them and where you find them in
+    your town."
+competencies:
+  - drei-religionen
+scope:
+  de:
+    "Gotteshäuser von Judentum, Christentum und Islam: Aussehen, Zeichen, Gegenstände, besondere Tage. Gegenwartsbezug:
+    Gotteshäuser in der eigenen Stadt. Nicht hier: Geschichte der Religionen, Kreuzzüge."
+  en:
+    "Houses of worship of Judaism, Christianity and Islam: appearance, signs, objects, special days. Link to the present:
+    houses of worship in one’s own town. Not here: history of the religions, the Crusades."
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Besuch in Gedanken
+      en: A visit in your mind
+    blocks:
+      - type: text
+        text:
+          de: |
+            Stell dir vor, du gehst nacheinander in eine Synagoge, eine Kirche und eine Moschee. Was siehst du dort, und woran erkennst du, wozu jedes Haus dient? Die drei Fotos helfen dir dabei. Danach kannst du die Häuser unterscheiden.
+
+            **Zu den Fotos:** Die Fotos sind von heute. Manches wurde später erneuert.
+          en: |
+            Imagine you go in turn into a synagogue, a church and a mosque. What do you see there, and how can you tell what each house is for? The three photos help you. Afterwards you can tell the houses apart.
+
+            **About the photos:** The photos are from today. Some parts were renewed later.
+      - type: figure
+        image: images/synagoge-worms-innen.jpg
+        alt:
+          de: "Innenraum einer Synagoge: Gewölbe, in der Mitte ein erhöhtes Lesepult, an der Wand ein verzierter Schrein."
+          en: "Interior of a synagogue: vaults, in the middle a raised reading desk, on the wall a decorated ark."
+        caption:
+          de: "Die Alte Synagoge in Worms, gegründet 1034, mit Toraschrein und Lesepult. Foto: Ramessos."
+          en: "The Old Synagogue in Worms, founded in 1034, with Torah ark and reading desk. Photo: Ramessos."
+        source: https://commons.wikimedia.org/wiki/File:WormsSynagogeInnen.jpg
+        author: Ramessos
+        licence: gemeinfrei
+      - type: figure
+        image: images/speyerer-dom-aussen.jpg
+        alt:
+          de: "Außenansicht einer großen Kirche: ein langes Gebäude mit Rundbögen und vier Türmen, darauf ein Kreuz."
+          en: "Outside view of a large church: a long building with round arches and four towers, with a cross on top."
+        caption:
+          de: "Der Dom in Speyer, begonnen um 1030, eine Kirche der Kaiser. Foto: Michielverbeek."
+          en: "The cathedral in Speyer, begun around 1030, a church of the emperors. Photo: Michielverbeek."
+        source: https://commons.wikimedia.org/wiki/File:Speyer,_Speyerer_Dom_KDm_IMG_2147_2022-05-23_17.10.jpg
+        author: Michielverbeek
+        licence: CC-BY-SA-4.0
+      - type: figure
+        image: images/cordoba-mihrab.jpg
+        alt:
+          de: "Gebetsnische in einer Moschee: ein hoher Bogen mit goldenen Mustern und Schrift in der Wand."
+          en: "Prayer niche in a mosque: a tall arch with golden patterns and writing in the wall."
+        caption:
+          de: "Der Mihrab, die Gebetsnische, in der Moschee von Córdoba, um 965. Foto: Ingo Mehling."
+          en: "The mihrab, the prayer niche, in the mosque of Córdoba, about 965. Photo: Ingo Mehling."
+        source: https://commons.wikimedia.org/wiki/File:Mezquita_de_Cordoba_Mihrab.jpg
+        author: Ingo Mehling
+        licence: CC-BY-SA-4.0
+  - type: section
+    id: innen
+    title:
+      de: Was drinnen geschieht
+      en: What happens inside
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Synagoge:** Hier versammeln sich Jüdinnen und Juden zum Gebet und zum Lernen. Im Toraschrein liegen die Torarollen mit dem Text der fünf Bücher Mose. Weil die Tora den Juden heilig ist, werden die Rollen dort besonders aufbewahrt. Am Sabbat wird daraus gelesen. Der Sabbat dauert von Freitagabend bis Samstagabend.
+
+            **Kirche:** Hier feiern Christen den Gottesdienst, vor allem am Sonntag. Im Mittelpunkt steht der Altar. Dort wird das Abendmahl gefeiert, zur Erinnerung an das letzte Mahl Jesu. Es gibt eine Kanzel für die Predigt und oft Bilder und Kreuze.
+
+            **Moschee:** Hier beten Muslime, besonders beim gemeinsamen Gebet am Freitag. Weil sie rein vor Gott treten wollen, ziehen sie vorher die Schuhe aus und waschen sich. Eine Nische in der Wand, der Mihrab, zeigt die Richtung nach Mekka. Vom Minarett ruft der Muezzin zum Gebet. Bilder von Gott gibt es nicht, weil Muslime Gott nicht darstellen. Stattdessen schmücken Schrift und Muster die Wände.
+
+            **Das Wort „Allah“:** Es ist das arabische Wort für Gott. Auch arabisch sprechende Christen und Juden verwenden es.
+          en: |
+            **Synagogue:** Here Jews gather for prayer and for learning. The Torah ark holds the Torah scrolls with the text of the five books of Moses. Because the Torah is holy to Jews, the scrolls are kept there with special care. On the Sabbath they are read from. The Sabbath lasts from Friday evening to Saturday evening.
+
+            **Church:** Here Christians hold their service, above all on Sunday. The altar is at the centre. Communion is celebrated there, in memory of the last meal of Jesus. There is a pulpit for the sermon and often pictures and crosses.
+
+            **Mosque:** Here Muslims pray, especially at the shared prayer on Friday. Because they want to come before God clean, they first take off their shoes and wash. A niche in the wall, the mihrab, shows the direction of Mecca. From the minaret the muezzin calls to prayer. There are no pictures of God, because Muslims do not depict God. Instead, writing and patterns decorate the walls.
+
+            **The word “Allah”:** It is the Arabic word for God. Arabic-speaking Christians and Jews use it, too.
+      - type: definition
+        term:
+          de: Synagoge
+          en: Synagogue
+        explanation:
+          de: Das Haus, in dem Jüdinnen und Juden beten und lernen.
+          en: The house where Jews pray and study.
+      - type: definition
+        term:
+          de: Mihrab
+          en: Mihrab
+        explanation:
+          de: Die Nische in der Wand einer Moschee. Sie zeigt die Richtung nach Mekka.
+          en: The niche in the wall of a mosque. It shows the direction of Mecca.
+      - type: definition
+        term:
+          de: Moschee
+          en: Mosque
+        explanation:
+          de: Das Haus, in dem Muslime beten.
+          en: The house where Muslims pray.
+      - type: definition
+        term:
+          de: Tora
+          en: Torah
+        explanation:
+          de: Die fünf Bücher Mose. Das wichtigste heilige Buch des Judentums.
+          en: The five books of Moses. The most important holy book of Judaism.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: foto-1
+        text:
+          de: Welches Gotteshaus zeigt dieses Foto?
+          en: Which house of worship does this photo show?
+        material:
+          - type: figure
+            image: images/synagoge-worms-innen.jpg
+            alt:
+              de: Gewölbter Innenraum mit einem erhöhten Lesepult in der Mitte und einem verzierten Schrein an der Wand.
+              en: Vaulted interior with a raised reading desk in the middle and a decorated ark on the wall.
+            caption:
+              de: "Innenraum eines Gotteshauses. Foto: Ramessos."
+              en: "Interior of a house of worship. Photo: Ramessos."
+            source: https://commons.wikimedia.org/wiki/File:WormsSynagogeInnen.jpg
+            author: Ramessos
+            licence: gemeinfrei
+        explanation:
+          de: Der Schrein mit den Torarollen macht den Raum zur Synagoge.
+          en: The ark with the Torah scrolls makes the room a synagogue.
+        options:
+          - text:
+              de: Eine Moschee
+              en: A mosque
+            correct: false
+            info:
+              de: In einer Moschee gibt es eine Gebetsnische, aber keine Torarollen.
+              en: In a mosque there is a prayer niche, but no Torah scrolls.
+          - text:
+              de: Ein Rathaus
+              en: A town hall
+            correct: false
+            info:
+              de: Das Haus dient dem Gebet und dem Lernen, nicht der Stadtverwaltung.
+              en: The house serves prayer and learning, not town administration.
+          - text:
+              de: Eine Synagoge
+              en: A synagogue
+            correct: true
+            info:
+              de: In der Synagoge steht der Toraschrein vorn, davor das Lesepult.
+              en: In the synagogue the Torah ark stands at the front with the reading desk before it.
+          - text:
+              de: Eine Kirche
+              en: A church
+            correct: false
+            info:
+              de: Eine Kirche hat einen Altar als Mittelpunkt, keinen Schrein für Schriftrollen.
+              en: A church has an altar at its centre, not an ark for scrolls.
+      - type: single-choice
+        id: foto-2
+        text:
+          de: Welche Besonderheit dieses Gotteshauses zeigt das Foto?
+          en: Which feature of this house of worship does the photo show?
+        material:
+          - type: figure
+            image: images/cordoba-mihrab.jpg
+            alt:
+              de: Ein hoher, reich verzierter Bogen in einer Wand, mit goldenen Mustern und Schrift.
+              en: A tall richly decorated arch in a wall, with golden patterns and writing.
+            caption:
+              de: "Ein Teil eines Gotteshauses. Foto: Ingo Mehling."
+              en: "Part of a house of worship. Photo: Ingo Mehling."
+            source: https://commons.wikimedia.org/wiki/File:Mezquita_de_Cordoba_Mihrab.jpg
+            author: Ingo Mehling
+            licence: CC-BY-SA-4.0
+        explanation:
+          de: Der Mihrab ist das Zeichen der Moschee, an dem sich alle Betenden ausrichten.
+          en: The mihrab is the sign of the mosque on which all who pray align themselves.
+        options:
+          - text:
+              de: Die Kanzel einer Kirche
+              en: The pulpit of a church
+            correct: false
+            info:
+              de: Von der Kanzel wird gepredigt. Sie ist keine Nische mit Bogen.
+              en: The sermon is preached from the pulpit. It is not an arched niche.
+          - text:
+              de: Den Mihrab, die Gebetsnische einer Moschee
+              en: The mihrab, the prayer niche of a mosque
+            correct: true
+            info:
+              de: Der Mihrab zeigt die Gebetsrichtung nach Mekka.
+              en: The mihrab shows the direction of prayer to Mecca.
+          - text:
+              de: Den Altar einer Kirche
+              en: The altar of a church
+            correct: false
+            info:
+              de: Ein Altar ist ein Tisch, keine Nische in der Wand.
+              en: An altar is a table, not a niche in the wall.
+          - text:
+              de: Den Toraschrein einer Synagoge
+              en: The Torah ark of a synagogue
+            correct: false
+            info:
+              de: Der Toraschrein bewahrt die Torarollen auf.
+              en: The Torah ark keeps the Torah scrolls.
+      - type: matching
+        id: gegenstaende
+        text:
+          de: "Wozu dient was in einem Gotteshaus? Ordne zu."
+          en: "What is each thing in a house of worship used for? Match them."
+        explanation:
+          de: "Jeder Ort und Gegenstand hat eine Aufgabe: beim Lesen, beim Abendmahl, bei der Predigt oder beim Ruf zum Gebet."
+          en: "Each place or object has a task: for reading, for communion, for the sermon or for the call to prayer."
+        pairs:
+          - left:
+              de: "Toraschrein"
+              en: "Torah ark"
+            right:
+              de: "Hier werden die Rollen mit den fünf Büchern Mose aufbewahrt"
+              en: "The scrolls with the five books of Moses are kept here"
+          - left:
+              de: "Altar"
+              en: "Altar"
+            right:
+              de: "Hier wird das Abendmahl gefeiert"
+              en: "Communion is celebrated here"
+          - left:
+              de: "Kanzel"
+              en: "Pulpit"
+            right:
+              de: "Von hier aus wird gepredigt"
+              en: "The sermon is preached from here"
+          - left:
+              de: "Minarett"
+              en: "Minaret"
+            right:
+              de: "Von hier ruft der Muezzin zum Gebet"
+              en: "The muezzin calls to prayer from here"
+        distractors:
+          - de: "Hier wäscht man sich vor dem Gebet"
+            en: "People wash here before prayer"
+          - de: "Diese Nische zeigt die Gebetsrichtung"
+            en: "This niche shows the direction of prayer"
+      - type: matching
+        id: ruhetage
+        text:
+          de: Welcher Tag ist der besondere Tag der Gemeinschaft in welcher Religion?
+          en: Which day is the special day of the community in which religion?
+        explanation:
+          de: Jede Religion hat ihren eigenen besonderen Tag, an dem sich die Gemeinde versammelt.
+          en: Each religion has its own special day, on which the community gathers.
+        pairs:
+          - left:
+              de: Judentum
+              en: Judaism
+            right:
+              de: Samstag, der Sabbat
+              en: Saturday, the Sabbath
+          - left:
+              de: Christentum
+              en: Christianity
+            right:
+              de: Sonntag
+              en: Sunday
+          - left:
+              de: Islam
+              en: Islam
+            right:
+              de: Freitag, das gemeinsame Gebet
+              en: Friday, the shared prayer
+      - type: single-choice
+        id: mihrab-richtung
+        text:
+          de: Wohin zeigt der Mihrab in einer Moschee?
+          en: Where does the mihrab in a mosque point?
+        explanation:
+          de: Der Mihrab hilft, dass alle in dieselbe Richtung beten.
+          en: The mihrab helps everyone to pray in the same direction.
+        options:
+          - text:
+              de: Nach Mekka
+              en: Towards Mecca
+            correct: true
+            info:
+              de: Muslime beten in Richtung Mekka. Der Mihrab zeigt sie ihnen.
+              en: Muslims pray in the direction of Mecca. The mihrab shows it.
+          - text:
+              de: Nach Jerusalem
+              en: Towards Jerusalem
+            correct: false
+            info:
+              de: Zu Beginn des Islam betete man auch Richtung Jerusalem. Später wurde Mekka die Richtung.
+              en: At the beginning of Islam people also prayed towards Jerusalem. Later Mecca became the direction.
+          - text:
+              de: Nach Medina
+              en: Towards Medina
+            correct: false
+            info:
+              de: Medina ist wichtig, aber die Gebetsrichtung ist Mekka.
+              en: Medina is important, but the direction of prayer is Mecca.
+          - text:
+              de: Nach Osten
+              en: Towards the east
+            correct: false
+            info:
+              de: "Die Richtung hängt vom Ort ab: Sie zeigt nach Mekka."
+              en: "The direction depends on the place: it points to Mecca."
+      - type: true-false
+        id: allah-gott
+        text:
+          de: Das arabische Wort „Allah“ heißt einfach „Gott“. Auch arabische Christen und Juden verwenden es.
+          en: The Arabic word “Allah” simply means “God”. Arabic-speaking Christians and Jews use it, too.
+        explanation:
+          de: Richtig. „Allah“ ist das arabische Wort für Gott. Auch arabische Bibeln verwenden es.
+          en: Right. “Allah” is the Arabic word for God. Arabic Bibles use it as well.
+        answer: true
+  - type: section
+    id: heute
+    title:
+      de: Bei dir in der Stadt
+      en: In your town
+    blocks:
+      - type: text
+        text:
+          de: "Gibt es bei dir in der Nähe eine Synagoge, eine Kirche oder eine Moschee? Sieh dir das Haus zuerst von außen an und suche nach Zeichen, die verraten, wozu es dient, zum Beispiel ein Kreuz oder ein Minarett. Schrein und Gebetsnische findest du erst drinnen. Wenn du hineingehen willst, frage Erwachsene oder das Gotteshaus nach einem Besuch. Viele Gemeinden laden Gäste ein, zum Beispiel am Tag der offenen Moschee. Störe dort die Betenden nicht, auch nicht durch leises Umhergehen, und fasse heilige Gegenstände nicht ohne Erlaubnis an."
+          en: "Is there a synagogue, a church or a mosque near you? First look at the building from the outside and look for signs that show what it is for, for example a cross or a minaret. You will only find the ark and the prayer niche inside. If you want to go in, ask adults or ask at the house of worship about a visit. Many communities invite guests, for example on the open day of mosques. Do not disturb people at prayer there, not even by walking around quietly, and do not touch holy objects without permission."
+      - type: multiple-choice
+        id: heute-gotteshaus
+        text:
+          de: "Du willst ein Gotteshaus in deiner Stadt besuchen. Was gehört zu einem respektvollen Besuch? Wähle alle richtigen aus."
+          en: "You want to visit a house of worship in your town. What is part of a respectful visit? Choose all that are right."
+        explanation:
+          de: "Respekt heißt: nachfragen, die Betenden nicht stören und sich an die Regeln des Hauses halten."
+          en: "Respect means: asking, not disturbing people at prayer and following the rules of the house."
+        options:
+          - text:
+              de: "Während des Gebets leise umhergehen, um alles genau anzusehen"
+              en: "Walking around quietly during prayer to look at everything closely"
+            correct: false
+            info:
+              de: "Auch leises Umhergehen kann die Betenden stören."
+              en: "Even walking around quietly can disturb people at prayer."
+          - text:
+              de: "Vorher nachfragen, an welchen Tagen Besucher willkommen sind"
+              en: "Asking beforehand on which days visitors are welcome"
+            correct: true
+            info:
+              de: "So stört man kein Gebet und weiß, was erlaubt ist."
+              en: "This way you do not disturb a prayer and you know what is allowed."
+          - text:
+              de: "In einer Moschee vor dem Gebetsraum die Schuhe ausziehen"
+              en: "Taking off your shoes before the prayer room of a mosque"
+            correct: true
+            info:
+              de: "Das zeigt Achtung vor dem Gebetsraum."
+              en: "This shows respect for the prayer room."
+          - text:
+              de: "Heilige Gegenstände vorsichtig anfassen, um sie kennenzulernen"
+              en: "Touching holy objects carefully to get to know them"
+            correct: false
+            info:
+              de: "Heilige Gegenstände fasst man nicht ohne Erlaubnis an."
+              en: "Holy objects are not touched without permission."
+          - text:
+              de: "Während eines Gottesdienstes auf dem Platz bleiben und zuhören"
+              en: "Staying in your seat and listening during a service"
+            correct: true
+            info:
+              de: "Das zeigt Respekt vor den Betenden."
+              en: "This shows respect for the people praying."

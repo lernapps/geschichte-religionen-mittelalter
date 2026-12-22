@@ -1,0 +1,396 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Judentum, Christentum und Islam
+  en: Judaism, Christianity and Islam
+description:
+  de: Gemeinsame Wurzeln und Unterschiede der drei Religionen, mit einer Vergleichstabelle.
+  en: Common roots and differences of the three religions, with a comparison table.
+competencies:
+  - drei-religionen
+scope:
+  de:
+    "Gemeinsame Wurzeln (ein Gott, Abraham, Mose, Jerusalem) und Unterschiede (Jesus, heilige Bücher, Feste) von Judentum,
+    Christentum und Islam. Jede Religion in ihren eigenen Worten und Quellen. Nicht hier: Gotteshäuser im Einzelnen (nächste
+    Seite), Kreuzzüge."
+  en:
+    "Common roots (one God, Abraham, Moses, Jerusalem) and differences (Jesus, holy books, festivals) of Judaism, Christianity
+    and Islam. Each religion in its own words and sources. Not here: houses of worship in detail (next page), the Crusades."
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Worum es geht
+      en: What this is about
+    blocks:
+      - type: text
+        text:
+          de: "Judentum, Christentum und Islam sind drei Religionen mit einer gemeinsamen Geschichte: Das Christentum entstand im Judentum, und der Islam kennt viele Gestalten aus beiden. Deshalb ähneln sie sich in manchem und unterscheiden sich trotzdem deutlich. Nach der Seite kannst du Gemeinsames und Unterschiede nennen. Die Tabelle beantwortet die Frage: Woran glauben Juden, Christen und Muslime, welches Buch ist ihnen heilig und wann feiern sie?"
+          en: "Judaism, Christianity and Islam are three religions with a shared history: Christianity arose within Judaism, and Islam knows many figures from both. That is why they are alike in some ways and still clearly differ. After the page you can name what they share and how they differ. The table answers this question: What do Jews, Christians and Muslims believe, which book is holy to them and when do they celebrate?"
+      - type: table
+        caption:
+          de: Die drei Religionen im Überblick
+          en: The three religions at a glance
+        rowHeaders: true
+        rows:
+          - - de: Judentum
+              en: Judaism
+            - de: |
+                Glaube: Juden glauben an den einen Gott, der sich dem Volk Israel zeigte. Sie erzählen von Abraham und Mose.
+
+                Heilige Schrift: der Tanach, die Hebräische Bibel. Christen haben diese Bücher als Altes Testament übernommen. Sein wichtigster Teil ist die Tora, die fünf Bücher Mose. Dazu kommt der Talmud, in dem Gelehrte die Gebote auslegen.
+
+                Gotteshaus: Synagoge. Ruhetag: der Sabbat. Feste: Pessach, Rosch ha-Schana, Jom Kippur.
+              en: |
+                Belief: Jews believe in the one God who revealed himself to the people of Israel. They tell of Abraham and Moses.
+
+                Holy scripture: the Tanakh, the Hebrew Bible. Christians took over these books as the Old Testament. Its most important part is the Torah, the five books of Moses. There is also the Talmud, in which scholars interpret the commandments.
+
+                House of worship: synagogue. Day of rest: the Sabbath. Festivals: Passover, Rosh Hashanah, Yom Kippur.
+          - - de: Christentum
+              en: Christianity
+            - de: |
+                Glaube: Christen glauben an den einen Gott und an Jesus von Nazaret als Christus und Sohn Gottes. „Christus“ heißt „der Gesalbte“, der von Gott gesandte Retter.
+
+                Heilige Schrift: die Bibel mit Altem und Neuem Testament.
+
+                Gotteshaus: Kirche. Besonderer Tag: Sonntag. Feste: Weihnachten, Ostern, Pfingsten.
+              en: |
+                Belief: Christians believe in the one God and in Jesus of Nazareth as Christ and Son of God. “Christ” means “the anointed one”, the saviour sent by God.
+
+                Holy scripture: the Bible with Old and New Testament.
+
+                House of worship: church. Special day: Sunday. Festivals: Christmas, Easter, Pentecost.
+          - - de: Islam
+              en: Islam
+            - de: |
+                Glaube: Muslime glauben an den einen Gott und an Mohammed als seinen Propheten.
+
+                Heilige Schrift: der Koran.
+
+                Gotteshaus: Moschee. Besonderer Tag: Freitag, das gemeinsame Gebet. Feste: Fest des Fastenbrechens, Opferfest.
+              en: |
+                Belief: Muslims believe in the one God and in Mohammed as his prophet.
+
+                Holy scripture: the Koran.
+
+                House of worship: mosque. Special day: Friday, the shared prayer. Festivals: Festival of Breaking the Fast, Festival of Sacrifice.
+        header:
+          - de: Religion
+            en: Religion
+          - de: Überblick
+            en: Overview
+  - type: section
+    id: wurzeln
+    title:
+      de: Gemeinsame Wurzeln
+      en: Common roots
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Was alle drei verbindet:** Juden, Christen und Muslime glauben an einen einzigen Gott. Alle erzählen von **Abraham** (arabisch Ibrahim) als Vorbild des Glaubens. Mose und viele Propheten kommen in allen drei heiligen Büchern vor. Auch Jerusalem ist allen heilig.
+
+            **Zwei Quellen:** Was verlangt Gott von den Menschen? Darauf antworten zwei Texte in eigener Übersetzung, einer aus der Tora und einer aus dem Neuen Testament. Die Tabelle unter jedem Text klärt, wer ihn wann für wen und warum weitergegeben hat.
+          en: |
+            **What all three share:** Jews, Christians and Muslims believe in one God only. All of them tell of **Abraham** (Arabic Ibrahim) as a model of faith. Moses and many prophets appear in all three holy books. Jerusalem is holy to all of them, too.
+
+            **Two sources:** What does God ask of people? Two texts in our own translation answer this, one from the Torah and one from the New Testament. The table below each text explains who passed it on, when, for whom and why.
+      - type: quote
+        text:
+          de:
+            "Höre, Israel: Der Herr ist unser Gott, der Herr allein. Du sollst den Herrn, deinen Gott, lieben mit deinem ganzen
+            Herzen."
+          en: "Hear, Israel: The Lord is our God, the Lord alone. You shall love the Lord your God with all your heart."
+        origin:
+          author:
+            de: Tora, 5. Buch Mose
+            en: Torah, Deuteronomy
+          work:
+            de: Kapitel 6, Verse 4 bis 5
+            en: Chapter 6, verses 4 to 5
+          year:
+            de: Texte aus dem ersten Jahrtausend v. Chr., später gesammelt
+            en: texts from the first millennium BC, collected later
+        source:
+          de: Tora, 5. Buch Mose 6 (eigene Übersetzung nach dem Hebräischen, Verse 4 und 5 zusammengefasst)
+          en: Torah, Deuteronomy 6 (own translation after the Hebrew, verses 4 and 5 condensed)
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zum „Schma Israel“
+          en: Source card for the “Shema Israel”
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Ein Text aus der Tora, der als „Schma Israel“ im jüdischen Gebet gesprochen wird.
+              en: A text from the Torah that is recited as the “Shema Israel” in Jewish prayer.
+          - - de: Wer?
+              en: Who?
+            - de: Überliefert als Worte der Tora, nach jüdischem Glauben von Mose.
+              en: Handed down as words of the Torah, according to Jewish belief from Moses.
+          - - de: Wann?
+              en: When?
+            - de: Alt, in der Hebräischen Bibel gesammelt.
+              en: Old, collected in the Hebrew Bible.
+          - - de: Für wen?
+              en: For whom?
+            - de: Für das Volk Israel.
+              en: For the people of Israel.
+          - - de: Warum?
+              en: Why?
+            - de: Es sagt, dass Gott einer ist und geliebt werden soll.
+              en: It says that God is one and shall be loved.
+          - - de: Überrest oder Tradition?
+              en: Remnant or tradition?
+            - de: "Tradition: ein absichtlich überlieferter Text."
+              en: "Tradition: a text handed down on purpose."
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+      - type: quote
+        text:
+          de:
+            "Du sollst den Herrn, deinen Gott, lieben von ganzem Herzen. Das ist das wichtigste Gebot. Das zweite ist ihm gleich:
+            Du sollst deinen Nächsten lieben wie dich selbst."
+          en:
+            "You shall love the Lord your God with all your heart. This is the most important commandment. The second is like
+            it: You shall love your neighbour as yourself."
+        origin:
+          author:
+            de: Jesus von Nazaret, überliefert im Matthäusevangelium
+            en: Jesus of Nazareth, handed down in the Gospel of Matthew
+          work:
+            de: Kapitel 22, Verse 37 bis 39
+            en: Chapter 22, verses 37 to 39
+          year:
+            de: 1. Jahrhundert
+            en: 1st century
+        source:
+          de: Matthäusevangelium 22 (eigene Übersetzung nach dem Griechischen, zusammengefasst)
+          en: Gospel of Matthew 22 (own translation after the Greek, condensed)
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zum Doppelgebot der Liebe
+          en: Source card for the double commandment of love
+        rowHeaders: true
+        rows:
+          - - de: Was?
+              en: What?
+            - de: "Das Doppelgebot der Liebe, zwei Gebote in einem: Gott lieben und den Nächsten lieben. Es ist ein Wort Jesu aus dem Matthäusevangelium."
+              en: "The double commandment of love, two commandments in one: love God and love your neighbour. It is a saying of Jesus from the Gospel of Matthew."
+          - - de: Wer?
+              en: Who?
+            - de: "Jesus von Nazaret, aufgeschrieben von einem Evangelisten, dem Verfasser eines Evangeliums, also eines Berichts über Jesus."
+              en: "Jesus of Nazareth, written down by an evangelist, the author of a gospel, that is, an account of Jesus."
+          - - de: Wann?
+              en: When?
+            - de: Im 1. Jahrhundert aufgeschrieben.
+              en: Written down in the 1st century.
+          - - de: Für wen?
+              en: For whom?
+            - de: Für die frühen christlichen Gemeinden.
+              en: For the early Christian communities.
+          - - de: Warum?
+              en: Why?
+            - de: Es fasst zusammen, was für Christen am wichtigsten ist.
+              en: It sums up what matters most to Christians.
+          - - de: Überrest oder Tradition?
+              en: Remnant or tradition?
+            - de: "Tradition: ein absichtlich aufgeschriebener Text."
+              en: "Tradition: a text written down on purpose."
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+      - type: note
+        title:
+          de: Merke
+          en: Remember
+        blocks:
+          - type: text
+            text:
+              de: "Beide Texte sind Quellen: Sie sagen, was Juden und Christen glauben, aber nicht, wer „recht hat“. Sie ähneln sich, weil Jesus Jude war. Deshalb greift er das Gebot, Gott zu lieben, aus der Tora auf."
+              en: "Both texts are sources: they say what Jews and Christians believe, but not who is “right”. They are alike because Jesus was a Jew. That is why he takes up the commandment to love God from the Torah."
+  - type: section
+    id: unterschiede
+    title:
+      de: Wo sie sich unterscheiden
+      en: Where they differ
+    blocks:
+      - type: text
+        text:
+          de: |
+            Trotz der gemeinsamen Wurzeln glauben die drei Religionen Verschiedenes über Jesus. Für Christen ist er der Sohn Gottes, der Christus. Für Juden ist er ein Mensch, aber nicht der erwartete Retter. Für Muslime ist er ein großer Prophet, aber nicht Gottes Sohn. Verschieden sind auch die heiligen Bücher, die Feste und die Wege, den Glauben zu leben.
+          en: |
+            Despite their common roots, the three religions believe different things about Jesus. For Christians he is the Son of God, the Christ. For Jews he is a human being, but not the expected saviour. For Muslims he is a great prophet, but not the Son of God. The holy books, the festivals and the ways of living the faith differ, too.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: buecher
+        text:
+          de: Ordne jeder Religion ihr heiliges Buch zu.
+          en: Match each religion to its holy book.
+        explanation:
+          de: Jede Religion hat ihr eigenes heiliges Buch, doch alle drei kennen Abraham und Mose.
+          en: Each religion has its own holy book, but all three know Abraham and Moses.
+        pairs:
+          - left:
+              de: Judentum
+              en: Judaism
+            right:
+              de: Tora und Tanach
+              en: Torah and Tanakh
+          - left:
+              de: Christentum
+              en: Christianity
+            right:
+              de: Bibel mit Neuem Testament
+              en: Bible with the New Testament
+          - left:
+              de: Islam
+              en: Islam
+            right:
+              de: Koran
+              en: Koran
+      - type: single-choice
+        id: abraham-gestalt
+        text:
+          de: Welche Gestalt ist Juden, Christen und Muslimen gemeinsam als Vorbild im Glauben wichtig?
+          en: Which figure is important to Jews, Christians and Muslims alike as a model of faith?
+        explanation:
+          de: Weil alle drei von Abraham erzählen, spricht man manchmal von den „abrahamitischen“ Religionen.
+          en: Because all three tell of Abraham, people sometimes speak of the “Abrahamic” religions.
+        options:
+          - text:
+              de: Mohammed
+              en: Mohammed
+            correct: false
+            info:
+              de: Mohammed ist ein Prophet nur im Islam.
+              en: Mohammed is a prophet only in Islam.
+          - text:
+              de: Abraham
+              en: Abraham
+            correct: true
+            info:
+              de: Von Abraham erzählen alle drei Religionen.
+              en: All three religions tell of Abraham.
+          - text:
+              de: Jesus
+              en: Jesus
+            correct: false
+            info:
+              de: Für Juden ist Jesus kein Vorbild des Glaubens.
+              en: For Jews Jesus is not a model of faith.
+      - type: multiple-choice
+        id: gemeinsam
+        text:
+          de: Was haben Judentum, Christentum und Islam gemeinsam? Wähle alle richtigen aus.
+          en: What do Judaism, Christianity and Islam have in common? Choose all that are right.
+        explanation:
+          de:
+            Gemeinsam sind der eine Gott, wichtige Gestalten und heilige Orte. Verschieden sind Bücher, Feste und der Glaube
+            über Jesus.
+          en: The one God, important figures and holy places are shared. Books, festivals and the belief about Jesus differ.
+        options:
+          - text:
+              de: Jerusalem ist ein heiliger Ort.
+              en: Jerusalem is a holy place.
+            correct: true
+            info:
+              de: Für jede Religion hat Jerusalem eine eigene Bedeutung.
+              en: For each religion Jerusalem has a meaning of its own.
+          - text:
+              de: Alle drei feiern am Sonntag den Ruhetag.
+              en: All three keep the day of rest on Sunday.
+            correct: false
+            info:
+              de: "Der Ruhetag ist verschieden: Sabbat, Freitagsgebet, Sonntag."
+              en: "The day of rest differs: Sabbath, Friday prayer, Sunday."
+          - text:
+              de: Der Glaube an einen einzigen Gott
+              en: Belief in one single God
+            correct: true
+            info:
+              de: Alle drei sind Religionen mit einem einzigen Gott.
+              en: All three are religions with one single God.
+          - text:
+              de: Abraham und Mose sind wichtige Gestalten.
+              en: Abraham and Moses are important figures.
+            correct: true
+            info:
+              de: Beide kommen in den heiligen Büchern aller drei vor.
+              en: Both appear in the holy books of all three.
+      - type: matching
+        id: jesus-sichten
+        text:
+          de: Welche Sicht auf Jesus hat welche Religion?
+          en: Which view of Jesus belongs to which religion?
+        explanation:
+          de: Jesus ist im Christentum und im Islam wichtig, aber jede Religion sieht ihn anders.
+          en: Jesus matters in Christianity and in Islam, but each religion sees him differently.
+        pairs:
+          - left:
+              de: Judentum
+              en: Judaism
+            right:
+              de: Ein Mensch, aber nicht der erwartete Retter
+              en: A human being, but not the expected saviour
+          - left:
+              de: Christentum
+              en: Christianity
+            right:
+              de: Der Sohn Gottes, der Christus
+              en: The Son of God, the Christ
+          - left:
+              de: Islam
+              en: Islam
+            right:
+              de: Ein großer Prophet, aber nicht Gottes Sohn
+              en: A great prophet, but not the Son of God
+      - type: single-choice
+        id: gebot-liebe
+        text:
+          de: Die Tora und Jesus nennen beide das Gebot, Gott zu lieben. Was zeigt das?
+          en: The Torah and Jesus both name the commandment to love God. What does this show?
+        explanation:
+          de: Die Religionen haben gemeinsame Wurzeln, aber auch eigene Wege.
+          en: The religions have common roots, but also ways of their own.
+        options:
+          - text:
+              de: Muslime haben das Gebot zuerst aufgeschrieben.
+              en: Muslims were the first to write the commandment down.
+            correct: false
+            info:
+              de: Der Islam entstand erst viel später.
+              en: Islam arose much later.
+          - text:
+              de: Jesus griff ein Gebot aus der Tora auf.
+              en: Jesus took up a commandment from the Torah.
+            correct: true
+            info:
+              de: Das Christentum entstand im Judentum und kennt dessen Gebote.
+              en: Christianity arose within Judaism and knows its commandments.
+          - text:
+              de: Die Tora übernahm das Gebot aus dem Neuen Testament.
+              en: The Torah took the commandment over from the New Testament.
+            correct: false
+            info:
+              de: Die Tora ist viel älter als das Neue Testament.
+              en: The Torah is much older than the New Testament.
+          - text:
+              de: Juden und Christen haben dieselbe heilige Schrift.
+              en: Jews and Christians have the same holy scripture.
+            correct: false
+            info:
+              de: Die Christen haben zusätzlich das Neue Testament.
+              en: Christians also have the New Testament.

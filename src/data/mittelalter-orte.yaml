@@ -1,0 +1,126 @@
+- id: damaskus
+  name:
+    de: Damaskus
+    en: Damascus
+  x: 567.6
+  y: 353.2
+- id: bagdad
+  name:
+    de: Bagdad
+    en: Baghdad
+  x: 664.8
+  y: 356.4
+- id: kairo
+  name:
+    de: Kairo (Fustat)
+    en: Cairo (Fustat)
+  x: 507.6
+  y: 408.2
+- id: kordoba
+  name:
+    de: Córdoba
+    en: Córdoba
+  x: 74.4
+  y: 284.2
+- id: toledo
+  name:
+    de: Toledo
+    en: Toledo
+  x: 84.0
+  y: 252.8
+- id: palermo
+  name:
+    de: Palermo
+    en: Palermo
+  x: 292.8
+  y: 281.0
+- id: jerusalem
+  name:
+    de: Jerusalem
+    en: Jerusalem
+  x: 554.4
+  y: 379.9
+- id: konstantinopel
+  name:
+    de: Konstantinopel
+    en: Constantinople
+  x: 479.8
+  y: 235.5
+- id: rom
+  name:
+    de: Rom
+    en: Rome
+  x: 282.0
+  y: 221.4
+- id: antiochia
+  name:
+    de: Antiochia
+    en: Antioch
+  x: 566.4
+  y: 310.9
+- id: edessa
+  name:
+    de: Edessa
+    en: Edessa
+  x: 597.6
+  y: 295.2
+- id: akkon
+  name:
+    de: Akkon
+    en: Acre
+  x: 553.2
+  y: 362.7
+- id: clermont
+  name:
+    de: Clermont
+    en: Clermont
+  x: 169.2
+  y: 160.1
+- id: venedig
+  name:
+    de: Venedig
+    en: Venice
+  x: 279.6
+  y: 166.4
+- id: nikaia
+  name:
+    de: Nikaia
+    en: Nicaea
+  x: 488.4
+  y: 244.9
+- id: kairouan
+  name:
+    de: Kairouan
+    en: Kairouan
+  x: 253.2
+  y: 318.7
+- id: poitiers
+  name:
+    de: Poitiers
+    en: Poitiers
+  x: 135.6
+  y: 147.6
+- id: aachen
+  name:
+    de: Aachen
+    en: Aachen
+  x: 205.2
+  y: 81.6
+- id: tripolis
+  name:
+    de: Tripolis
+    en: Tripoli
+  x: 561.6
+  y: 339.1
+- id: ravenna
+  name:
+    de: Ravenna
+    en: Ravenna
+  x: 278.4
+  y: 182.1
+- id: adrianopel
+  name:
+    de: Adrianopel
+    en: Adrianople
+  x: 451.2
+  y: 224.5
