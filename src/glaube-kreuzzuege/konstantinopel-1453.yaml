@@ -27,12 +27,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            Schalte die Karte zwischen „Um 1100“ und „1453“ um. Was ist aus Byzanz geworden? Danach kannst du erklären, warum
-            das Jahr 1453 oft als Wendepunkt gilt. Du siehst auch, dass das nicht alle gleich beurteilen.
-          en:
-            Switch the map between “About 1100” and “1453”. What has become of Byzantium? Afterwards you can explain why the
-            year 1453 is often seen as a turning point. You will also see that not everyone judges this in the same way.
+          de: "Byzanz hatte einst den Papst um Hilfe gebeten. Die Karte beantwortet die Frage: Wie groß war das Reich um 1100 und wie groß 1453? Schalte zwischen „Um 1100“ und „1453“ um."
+          en: "Byzantium had once asked the pope for help. The map answers the question: how large was the empire about 1100 and how large in 1453? Switch between “About 1100” and “1453”."
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -73,12 +69,8 @@ blocks:
                 - rom
                 - adrianopel
               satz:
-                de:
-                  "1453: Byzanz besteht fast nur noch aus der Stadt Konstantinopel, die Morea fällt erst 1460. Gefärbt ist nach
-                  Herrschaft, nicht nach dem Glauben der Menschen."
-                en:
-                  "1453: Byzantium consists almost only of the city of Constantinople; the Morea falls only in 1460. The colours
-                  show rule, not the faith of the people."
+                de: "1453: Byzanz besteht fast nur noch aus der Stadt Konstantinopel. Die Morea, eine Halbinsel im Süden Griechenlands, fällt erst 1460. Gefärbt ist nach Herrschaft, nicht nach dem Glauben der Menschen."
+                en: "1453: Byzantium consists almost only of the city of Constantinople. The Morea, a peninsula in the south of Greece, falls only in 1460. The colours show rule, not the faith of the people."
           texte:
             staende:
               de: Stand der Karte
@@ -116,14 +108,22 @@ blocks:
     blocks:
       - type: text
         text:
-          de: |
-            Die **Osmanen** waren ein türkisches Herrscherhaus, das in Kleinasien groß geworden war. Ihr Sultan Mehmed II. wollte Konstantinopel erobern. Die Stadt hatte hohe Mauern, aber nur wenige Verteidiger. Vom 6. April an belagerten die Osmanen sie, mit großen Kanonen. Am 29. Mai 1453 drangen sie in die Stadt ein. Der letzte Kaiser, Konstantin XI., fiel im Kampf. Die Soldaten plünderten die Stadt drei Tage lang, und viele Menschen wurden versklavt.
+          de: |-
+            **Die Angreifer:** Die **Osmanen** waren muslimische Türken, die in Kleinasien mächtig geworden waren. Benannt sind sie nach ihrem Herrscherhaus, also der Familie, in der die Herrschaft vererbt wurde. Ihr Herrscher hieß Sultan. Sultan Mehmed II. wollte Konstantinopel erobern. Die berühmte Stadt lag mitten zwischen seinen Ländern in Asien und Europa, und er wollte sie zu seiner Hauptstadt machen.
 
-            Danach wurde Konstantinopel die Hauptstadt der Osmanen, das heutige Istanbul. Die Hagia Sophia, die große Kirche, wurde zur Moschee. Die orthodoxe Kirche blieb aber bestehen. Viele Griechen blieben in der Stadt, einige zogen nach Italien.
-          en: |
-            The **Ottomans** were a Turkish ruling house that had grown great in Asia Minor. Their sultan Mehmed II wanted to conquer Constantinople. The city had high walls but only a few defenders. From 6 April the Ottomans besieged it with large cannons. On 29 May 1453 they entered the city. The last emperor, Constantine XI, fell in the fighting. The soldiers plundered the city for three days, and many people were enslaved.
+            **Die Verteidiger:** Die Menschen in der Stadt wollten ihre Heimat und ihren Glauben schützen. Die Mauern waren hoch, aber es gab nur wenige Verteidiger, weil von Byzanz kaum mehr als die Stadt übrig war.
 
-            Afterwards Constantinople became the capital of the Ottomans, today’s Istanbul. The Hagia Sophia, the great church, became a mosque. The Orthodox church remained, however. Many Greeks stayed in the city, some moved to Italy.
+            **Die Eroberung:** Am 6. April begann die Belagerung mit großen Kanonen. Am 29. Mai 1453 drangen die Osmanen in die Stadt ein. Der letzte Kaiser, Konstantin XI., fiel im Kampf. Die Soldaten plünderten die Stadt drei Tage lang und versklavten viele Menschen.
+
+            **Danach:** Konstantinopel wurde die Hauptstadt der Osmanen, das heutige Istanbul. Die Hagia Sophia, die große Kirche, wurde zur Moschee. Die orthodoxe Kirche blieb trotzdem bestehen. Viele Griechen blieben in der Stadt, einige zogen nach Italien.
+          en: |-
+            **The attackers:** The **Ottomans** were Muslim Turks who had become powerful in Asia Minor. They are named after their ruling house, that is, the family in which rule was handed down. Their ruler was called sultan. Sultan Mehmed II wanted to conquer Constantinople. The famous city lay right between his lands in Asia and Europe, and he wanted to make it his capital.
+
+            **The defenders:** The people in the city wanted to protect their home and their faith. The walls were high, but there were only a few defenders because little more than the city was left of Byzantium.
+
+            **The conquest:** On 6 April the siege began, with large cannons. On 29 May 1453 the Ottomans entered the city. The last emperor, Constantine XI, fell in the fighting. The soldiers plundered the city for three days and enslaved many people.
+
+            **Afterwards:** Constantinople became the capital of the Ottomans, today’s Istanbul. The Hagia Sophia, the great church, became a mosque. The Orthodox church remained all the same. Many Greeks stayed in the city, some moved to Italy.
       - type: figure
         image: images/hagia-sophia-aussen.jpg
         alt:
@@ -144,8 +144,8 @@ blocks:
           de: Osmanen
           en: Ottomans
         explanation:
-          de: Ein türkisches Herrscherhaus. Es gründete das Osmanische Reich, das 1453 Konstantinopel eroberte.
-          en: A Turkish ruling house. It founded the Ottoman Empire, which conquered Constantinople in 1453.
+          de: "Ein muslimisches türkisches Herrscherhaus. Es gründete das Osmanische Reich, das 1453 Konstantinopel eroberte."
+          en: "A Muslim Turkish ruling house. It founded the Ottoman Empire, which conquered Constantinople in 1453."
   - type: section
     id: wendepunkt
     title:
@@ -154,34 +154,26 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            "Viele Bücher sehen 1453 als Wendepunkt. Mit dem Ende von Byzanz endete das alte Römische Reich im Osten. Manche
-            sagen, hier ende das Mittelalter. Andere sagen: Der Weg nach Asien wurde schwerer, darum suchten Europäer später neue
-            Seewege. Das ist aber umstritten. Die Osmanen handelten weiter mit Venedig und Genua. Historiker streiten darüber,
-            wie groß die Folgen waren."
-          en:
-            Many books see 1453 as a turning point. With the end of Byzantium the old Roman Empire in the East ended. Some say
-            that the Middle Ages end here. Others say the way to Asia became harder, so later Europeans looked for new sea routes.
-            But this is disputed. The Ottomans went on trading with Venice and Genoa. Historians argue about how large the consequences
-            were.
+          de: "Viele Bücher nennen 1453 einen Wendepunkt, weil damals mit Byzanz das alte Römische Reich im Osten endete. Manche sagen sogar, hier ende das Mittelalter. Ein weiteres Argument: Weil der Weg nach Asien nun schwerer war, suchten Europäer später neue Seewege. Das ist aber umstritten, denn die Osmanen handelten weiter mit Venedig und Genua."
+          en: "Many books call 1453 a turning point because with Byzantium the old Roman Empire in the East ended then. Some even say that the Middle Ages end here. Another argument: because the way to Asia was now harder, Europeans later looked for new sea routes. But this is disputed, since the Ottomans went on trading with Venice and Genoa."
       - type: text
         text:
-          de: |
-            **Stimmen aus der Stadt (alle erfunden, gestützt auf Quellen)**
+          de: |-
+            **Wie erlebten Menschen die Eroberung? Drei Stimmen (alle erfunden, gestützt auf Quellen)**
 
-            **Anna** (Bäckerin in Konstantinopel, erfunden): Unsere Mauern waren hoch. Wir haben gebetet und gehofft, dass der Westen hilft. Er kam nicht rechtzeitig.
+            **Anna** (Bäckerin in Konstantinopel, erfunden): Unsere Mauern waren hoch. Wir haben gebetet und gehofft, dass der Westen uns hilft. Die Hilfe kam nicht rechtzeitig.
 
             **Hasan** (Soldat im Heer des Sultans, erfunden): Wir haben die Stadt erobert, die so lange als uneinnehmbar galt. Der Sultan versprach, die Christen dürften ihren Glauben behalten.
 
-            **Giovanni** (Kaufmann aus Genua, erfunden): Für mein Geschäft ist es nicht nur schlecht. Ich handle weiter, aber ich muss mich mit den neuen Herren verständigen.
-          en: |
-            **Voices from the city (all invented, based on sources)**
+            **Giovanni** (Kaufmann aus Genua, erfunden): Für mein Geschäft ist es nicht nur schlecht. Ich will weiter handeln, also muss ich mich mit den neuen Herren verständigen.
+          en: |-
+            **How did people experience the conquest? Three voices (all invented, based on sources)**
 
-            **Anna** (a baker in Constantinople, invented): Our walls were high. We prayed and hoped that the West would help. It did not come in time.
+            **Anna** (a baker in Constantinople, invented): Our walls were high. We prayed and hoped that the West would help us. The help did not come in time.
 
             **Hasan** (a soldier in the sultan’s army, invented): We have conquered the city that was thought impregnable for so long. The sultan promised that the Christians could keep their faith.
 
-            **Giovanni** (a merchant from Genoa, invented): For my business it is not all bad. I go on trading, but I have to come to terms with the new masters.
+            **Giovanni** (a merchant from Genoa, invented): For my business it is not all bad. I want to go on trading, so I have to come to terms with the new masters.
   - type: section
     id: uebung
     title:
@@ -194,60 +186,65 @@ blocks:
           de: Welche Person sagt was? Ordne jede Aussage der erfundenen Person zu.
           en: Which person says what? Match each statement to the invented person.
         explanation:
-          de: "Jede Person spricht aus ihrer Lage: Verteidigerin, Eroberer, Händler."
-          en: "Each person speaks from their situation: defender, conqueror, merchant."
+          de: "Jede Person spricht aus ihrer Lage: Anna hoffte auf Hilfe, Hasan gehört zu den Eroberern, Giovanni will
+            Handel treiben."
+          en: "Each person speaks from their situation: Anna hoped for help, Hasan belongs to the conquerors, Giovanni
+            wants to trade."
         pairs:
           - left:
-              de: Wir haben gehofft, dass der Westen hilft.
-              en: We hoped that the West would help.
+              de: Die Mauern sollten uns schützen, doch wir warteten vergeblich auf Hilfe.
+              en: The walls were meant to protect us, but we waited in vain for help.
             right:
               de: Anna, die Bäckerin
               en: Anna, the baker
           - left:
-              de: Die Christen dürfen ihren Glauben behalten.
-              en: The Christians may keep their faith.
+              de: Lange konnte niemand die Stadt nehmen. Nun gehört sie unserem Herrn.
+              en: For a long time nobody could take the city. Now it belongs to our lord.
             right:
               de: Hasan, der Soldat
               en: Hasan, the soldier
           - left:
-              de: Ich handle weiter, aber mit neuen Herren.
-              en: I go on trading, but with new masters.
+              de: Die Herren haben gewechselt. Wenn ich klug verhandle, kann ich bleiben.
+              en: The masters have changed. If I negotiate wisely, I can stay.
             right:
               de: Giovanni, der Kaufmann
               en: Giovanni, the merchant
+        distractors:
+          - de: Konstantin, der Kaiser
+            en: Constantine, the emperor
       - type: single-choice
         id: nach-1453
         text:
           de: Was blieb in Konstantinopel nach der Eroberung 1453 bestehen?
           en: What continued to exist in Constantinople after the conquest in 1453?
         explanation:
-          de: Die Stadt kam an die Osmanen, die orthodoxe Kirche blieb.
-          en: The city passed to the Ottomans, the Orthodox church remained.
+          de: Die Stadt gehörte nun den Osmanen, doch die orthodoxe Kirche durfte bleiben.
+          en: The city now belonged to the Ottomans, but the Orthodox church was allowed to stay.
         options:
           - text:
-              de: Die orthodoxe Kirche mit ihrem Patriarchen.
-              en: The Orthodox church with its patriarch.
+              de: Die orthodoxe Kirche mit dem Patriarchen an der Spitze.
+              en: The Orthodox church with the patriarch at its head.
             correct: true
             info:
               de: Sie durfte unter osmanischer Herrschaft weiterbestehen.
               en: It was allowed to go on under Ottoman rule.
           - text:
-              de: Das Kaisertum unter einem byzantinischen Statthalter.
-              en: The imperial office under a Byzantine governor.
+              de: Das Kaisertum, nun unter einem Statthalter des Sultans.
+              en: The imperial office, now under a governor of the sultan.
             correct: false
             info:
               de: Der letzte Kaiser fiel, das Kaisertum endete.
               en: The last emperor fell and the imperial office ended.
           - text:
-              de: Die lateinische Kirche des Papstes.
-              en: The Latin church of the pope.
+              de: Die Hagia Sophia als wichtigste Kirche der Christen.
+              en: The Hagia Sophia as the most important church of the Christians.
             correct: false
             info:
-              de: Die Stadt gehörte nicht zum Westen.
-              en: The city did not belong to the West.
+              de: Sie wurde zur Moschee.
+              en: It became a mosque.
           - text:
-              de: Die Herrschaft Venedigs über die Stadt.
-              en: The rule of Venice over the city.
+              de: Die Herrschaft der Kaufleute aus Venedig über die Stadt.
+              en: The rule of the merchants from Venice over the city.
             correct: false
             info:
               de: Venedig hatte dort Händler, herrschte aber nicht.
@@ -285,8 +282,8 @@ blocks:
               de: Das ist umstritten, aber ein häufiges Argument.
               en: This is disputed, but a common argument.
           - text:
-              de: Die Osmanen sperrten danach alle Handelswege nach Asien für immer.
-              en: Afterwards the Ottomans closed all trade routes to Asia for ever.
+              de: "Die Osmanen beendeten danach den Handel zwischen Europa und Asien."
+              en: "Afterwards the Ottomans ended all trade between Europe and Asia."
             correct: false
             info:
               de: Der Handel mit Venedig und Genua ging weiter.
@@ -294,12 +291,12 @@ blocks:
       - type: true-false
         id: hagia-sophia
         text:
-          de: Nach 1453 wurde die Hagia Sophia eine Moschee, und die orthodoxe Kirche in der Stadt blieb bestehen.
-          en: After 1453 the Hagia Sophia became a mosque, and the Orthodox church in the city remained.
+          de: Nach 1453 verließen die Griechen Konstantinopel, und die Stadt verlor ihre Bedeutung.
+          en: After 1453 the Greeks left Constantinople, and the city lost its importance.
         explanation:
-          de: "Richtig. Beides stimmt: Die große Kirche wurde Moschee, und die orthodoxe Kirche durfte weiterbestehen."
-          en: "Right. Both are true: the great church became a mosque, and the Orthodox church was allowed to go on."
-        answer: true
+          de: Falsch. Viele Griechen blieben, und die Stadt wurde die Hauptstadt der Osmanen.
+          en: False. Many Greeks stayed, and the city became the capital of the Ottomans.
+        answer: false
       - type: ordering
         id: belagerung-ablauf
         text:
@@ -317,6 +314,31 @@ blocks:
             en: The last emperor falls in the fighting
           - de: Die Hagia Sophia wird Moschee
             en: The Hagia Sophia becomes a mosque
+      - type: open-task
+        id: lage-1453-beschreiben
+        task:
+          de: Beschreibe in eigenen Worten, wie die Lage in Konstantinopel 1453 war und was die Menschen dazu brachte, die Stadt anzugreifen oder zu verteidigen.
+          en: Describe in your own words what the situation in Constantinople was like in 1453 and what made people attack or defend the city.
+        points:
+          - text:
+              de: Ich habe beschrieben, dass von Byzanz kaum mehr als die Stadt übrig war.
+              en: I have described that little more than the city was left of Byzantium.
+            source: /glaube-kreuzzuege/konstantinopel-1453/#ereignis
+          - text:
+              de: Ich habe gesagt, warum Mehmed II. die Stadt erobern wollte.
+              en: I have said why Mehmed II wanted to conquer the city.
+            source: /glaube-kreuzzuege/konstantinopel-1453/#ereignis
+          - text:
+              de: Ich habe gesagt, was die Menschen in der Stadt schützen wollten.
+              en: I have said what the people in the city wanted to protect.
+            source: /glaube-kreuzzuege/konstantinopel-1453/#ereignis
+          - text:
+              de: Ich habe die Gründe mit Wörtern wie „weil“ oder „deshalb“ verbunden.
+              en: I have linked the reasons with words such as “because” or “so”.
+            kind: form
+        solution:
+          de: 1453 war von Byzanz fast nur noch die Stadt Konstantinopel übrig. Deshalb gab es nur wenige Verteidiger, obwohl die Mauern hoch waren. Sultan Mehmed II. griff an, weil die berühmte Stadt mitten zwischen seinen Ländern lag und er sie zu seiner Hauptstadt machen wollte. Die Menschen in der Stadt verteidigten sie, weil sie ihre Heimat und ihren Glauben schützen wollten.
+          en: In 1453 almost only the city of Constantinople was left of Byzantium. So there were only a few defenders, although the walls were high. Sultan Mehmed II attacked because the famous city lay right between his lands and he wanted to make it his capital. The people in the city defended it because they wanted to protect their home and their faith.
   - type: section
     id: urteil
     title:
@@ -325,51 +347,58 @@ blocks:
     blocks:
       - type: text
         text:
-          de: |
+          de: |-
             **Leitfrage: Waren Christen und Muslime im Mittelalter nur Gegner?**
 
-            Eine Antwort könnte lauten: **Nein. Sie kämpften oft gegeneinander, aber sie handelten, schlossen Verträge und lernten voneinander.** Prüfe die Belege.
-          en: |
+            Eine Antwort könnte lauten: **Nein. Sie kämpften oft gegeneinander, aber sie handelten auch miteinander, schlossen Verträge und lernten voneinander.** Ob das stimmt, prüfst du jetzt an Belegen.
+          en: |-
             **Key question: Were Christians and Muslims in the Middle Ages only enemies?**
 
-            An answer could be: **No. They often fought each other, but they traded, made treaties and learned from each other.** Check the evidence.
+            An answer could be: **No. They often fought each other, but they also traded with each other, made treaties and learned from each other.** Now check the evidence to see whether this is true.
       - type: multiple-choice
         id: urteil2-belege
         text:
           de: Welche Belege stützen die Antwort „Nein, nicht nur Gegner“? Wähle alle richtigen aus.
           en: Which pieces of evidence support the answer “No, not only enemies”? Choose all that are right.
         explanation:
-          de: Belege für „nicht nur Gegner“ sind Vertrag, Übersetzung und Zusammenarbeit.
-          en: Evidence for “not only enemies” is treaty, translation and cooperation.
+          de: Ein Vertrag, Übersetzungen und Zusammenarbeit zeigen, dass Christen und Muslime nicht nur Gegner waren.
+          en: A treaty, translations and cooperation show that Christians and Muslims were not only enemies.
         options:
           - text:
-              de: 1229 erhielt Friedrich II. Jerusalem durch einen Vertrag.
-              en: In 1229 Frederick II got Jerusalem by treaty.
+              de: 1291 eroberten die Muslime Akkon und beendeten die Kreuzfahrerherrschaft.
+              en: In 1291 the Muslims captured Acre and ended Crusader rule.
+            correct: false
+            info:
+              de: Das zeigt Krieg, also die Gegnerschaft.
+              en: This shows war, that is, enmity.
+          - text:
+              de: 1229 einigten sich Friedrich II. und al-Kamil über Jerusalem.
+              en: In 1229 Frederick II and al-Kamil came to an agreement on Jerusalem.
             correct: true
             info:
               de: Das zeigt Verhandlungen statt Krieg.
               en: This shows negotiation instead of war.
           - text:
-              de: In Toledo wurden arabische Bücher übersetzt.
-              en: In Toledo Arabic books were translated.
+              de: 1099 töteten Kreuzfahrer bei der Eroberung Jerusalems viele Menschen.
+              en: In 1099 Crusaders killed many people when they captured Jerusalem.
+            correct: false
+            info:
+              de: Das zeigt Gewalt. Es belegt nur den Teil „oft gegeneinander“.
+              en: This shows violence. It supports only the part “often against each other”.
+          - text:
+              de: In Toledo übersetzte man arabische Bücher ins Lateinische.
+              en: In Toledo Arabic books were translated into Latin.
             correct: true
             info:
               de: Das zeigt Lernen voneinander.
               en: This shows learning from each other.
           - text:
-              de: Am Hof in Palermo arbeiteten Christen, Muslime und Juden.
-              en: At the court in Palermo Christians, Muslims and Jews worked.
+              de: Am Hof in Palermo arbeiteten Christen, Muslime und Juden zusammen.
+              en: At the court in Palermo Christians, Muslims and Jews worked together.
             correct: true
             info:
               de: Das zeigt Zusammenarbeit.
               en: This shows cooperation.
-          - text:
-              de: 1099 töteten Kreuzfahrer viele Menschen in Jerusalem.
-              en: In 1099 Crusaders killed many people in Jerusalem.
-            correct: false
-            info:
-              de: Das zeigt Gewalt. Es belegt die Antwort nicht, sondern den ersten Teil „oft gegeneinander“.
-              en: This shows violence. It does not support the answer but the part “often against each other”.
       - type: single-choice
         id: urteil2-widerspruch
         text:
@@ -384,30 +413,30 @@ blocks:
           en: "Treaties and exchange show: there was not only war."
         options:
           - text:
-              de: Der Vertrag von 1229 zwischen Friedrich II. und al-Kamil
-              en: The treaty of 1229 between Frederick II and al-Kamil
+              de: 1095 rief der Papst die Ritter auf, nicht mehr untereinander zu kämpfen.
+              en: In 1095 the pope called on the knights to stop fighting each other.
+            correct: false
+            info:
+              de: Er rief zugleich zum Kampf im Osten auf.
+              en: At the same time he called for fighting in the East.
+          - text:
+              de: 1099 schilderten Christen und Muslime die Eroberung Jerusalems.
+              en: Christians and Muslims described the capture of Jerusalem in 1099.
+            correct: false
+            info:
+              de: Beide Berichte erzählen von Gewalt.
+              en: Both reports tell of violence.
+          - text:
+              de: 1229 einigten sich Friedrich II. und al-Kamil über Jerusalem.
+              en: In 1229 Frederick II and al-Kamil came to an agreement on Jerusalem.
             correct: true
             info:
               de: Hier einigten sich beide Seiten ohne Schlacht.
               en: Here both sides agreed without a battle.
           - text:
-              de: Der Bericht Raimunds von Aguilers über 1099
-              en: The report of Raymond of Aguilers on 1099
+              de: 1204 griffen Kreuzfahrer das christliche Konstantinopel an.
+              en: In 1204 Crusaders attacked the Christian city of Constantinople.
             correct: false
             info:
-              de: Er berichtet von Gewalt und stützt eher den Satz.
-              en: He reports violence and rather supports the sentence.
-          - text:
-              de: Der Bericht Ibn al-Athirs über 1099
-              en: The report of Ibn al-Athir on 1099
-            correct: false
-            info:
-              de: Er berichtet von Gewalt und stützt eher den Satz.
-              en: He reports violence and rather supports the sentence.
-          - text:
-              de: Der Aufruf des Papstes in Clermont 1095
-              en: The call of the pope at Clermont in 1095
-            correct: false
-            info:
-              de: Der Aufruf rief zum Kampf auf.
-              en: The call urged people to fight.
+              de: Das war Gewalt unter Christen.
+              en: This was violence among Christians.

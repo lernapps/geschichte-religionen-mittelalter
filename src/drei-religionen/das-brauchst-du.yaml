@@ -31,11 +31,15 @@ blocks:
           de: |
             Kannst du das schon? **Ich kann erklären, wie die Völkerwanderung zum Ende des Weströmischen Reiches 476 beitrug und warum sich der Übergang zum Mittelalter nicht an einem Jahr festmachen lässt.** Und: **Ich kann beschreiben, wie die Christen im Römischen Reich erst verfolgt wurden und das Christentum dann Staatsreligion wurde.**
 
-            Kurz gesagt: Germanische Gruppen zogen in das Römische Reich und gründeten eigene Reiche. 476 endete das Weströmische Reich. Das Oströmische Reich mit der Hauptstadt Konstantinopel blieb bestehen. Die Christen wurden im Römischen Reich lange verfolgt. Später wurde das Christentum zur Staatsreligion. So war das Reich am Ende der Antike christlich geprägt.
+            **Die Völkerwanderung:** Germanische Gruppen zogen in das Römische Reich, weil sie Sicherheit und Land suchten. Manche flohen dabei vor den Hunnen. Im Westen gründeten sie eigene Reiche, und 476 endete das Weströmische Reich. Das Oströmische Reich mit der Hauptstadt Konstantinopel blieb trotzdem bestehen.
+
+            **Die Christen:** Sie wurden im Römischen Reich lange verfolgt, unter anderem weil sie dem Kaiser nicht wie einem Gott opfern wollten. Später wurde das Christentum zur Staatsreligion. Deshalb war das Reich am Ende der Antike christlich geprägt.
           en: |
             Can you do this already? **I can explain how the Migration Period helped bring about the end of the Western Roman Empire in 476, and why the change to the Middle Ages cannot be pinned to a single year.** And: **I can describe how Christians in the Roman Empire were first persecuted and how Christianity then became the state religion.**
 
-            In short: Germanic groups moved into the Roman Empire and founded kingdoms of their own. In 476 the Western Roman Empire ended. The Eastern Roman Empire with its capital Constantinople stayed on. Christians were persecuted in the Roman Empire for a long time. Later Christianity became the state religion. So the empire was shaped by Christianity at the end of ancient times.
+            **The Migration Period:** Germanic groups moved into the Roman Empire because they were looking for safety and land. Some of them were fleeing from the Huns. In the West they founded kingdoms of their own, and in 476 the Western Roman Empire ended. The Eastern Roman Empire with its capital Constantinople stayed on all the same.
+
+            **The Christians:** They were persecuted in the Roman Empire for a long time, partly because they would not sacrifice to the emperor as to a god. Later Christianity became the state religion. That is why the empire was shaped by Christianity at the end of ancient times.
       - type: self-test
         question:
           de: Was ist das Oströmische Reich?
@@ -53,8 +57,8 @@ blocks:
               en: A Germanic kingdom in Italy.
             correct: false
             info:
-              de: Germanische Reiche entstanden im Westen. Das Oströmische Reich war römisch geblieben.
-              en: Germanic kingdoms arose in the West. The Eastern Roman Empire had stayed Roman.
+              de: Germanische Reiche entstanden im Westen. Das Oströmische Reich dagegen blieb ein römisches Reich.
+              en: Germanic kingdoms arose in the West. The Eastern Roman Empire, however, remained a Roman empire.
         right:
           de: Richtig. Genau diesen Teil nennen wir Byzanz.
           en: Right. This part is what we call Byzantium.

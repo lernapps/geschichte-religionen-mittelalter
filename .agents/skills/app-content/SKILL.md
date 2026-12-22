@@ -39,7 +39,10 @@ Warum? Überrest oder Tradition?). Alle Texte sind `{ de, en }`.
 
 ## Terminology
 
-Du-Form, einfache Sprache. Jede Religion in ihren eigenen Worten: „Muslime glauben“, „nach dem Glauben der Muslime“, keine
+Du-Form, einfache Sprache nach Wolf Schneider; Verständlichkeit und Konsistenz gehen vor Kürze. Zusammenhänge
+ausschreiben (weil, deshalb, trotzdem) und die Motive der Beteiligten zeigen, ein Gedanke je Absatz, vor Tabelle, Karte und
+Schaubild ein Satz, welche Frage sie beantworten. „Darstellung“ nur neben einer Quelle. Motive der Täter von Gewalt sachlich,
+nie verständnisvoll, Opfer zuerst. Keine internen Notizen („ungeprüft“) im Kindertext. Jede Religion in ihren eigenen Worten: „Muslime glauben“, „nach dem Glauben der Muslime“, keine
 Wertung einer Religion. „Kreuzzug“, „Kreuzfahrer“ (nicht „Befreier“ oder „Eroberer“ als Wertung), „lateinisches Europa“,
 „Byzanz“ (Oströmisches Reich). Jahreszahlen „753 v. Chr.“, „800“, „um 1450“. Fachwörter beim ersten Vorkommen auf jeder Seite
 erklärt; ein Glossarbegriff (`definition`) steht nur einmal in der App. `ordering`: keine Zahl in den Optionen.
@@ -50,6 +53,10 @@ Verwendet werden `single-choice`, `multiple-choice`, `true-false`, `number` (Jah
 (Abläufe ohne Zahl), `matching` (Quelle und Sicht, Wort und Herkunft, Stimmen) und `matching` mit `pairsFrom: material`
 (`gotteshaus-erkennen` in `synagoge-kirche-moschee.yaml`, `wege-erkennen` in `kreuzzuege-ursachen-verlauf.yaml`). Beispiel für
 Quellenvergleich: `quelle-sicht` in `jerusalem-1099-christlich-muslimisch.yaml`.
+
+`open-task` (offene Aufgabe mit Musterantwort, „Beschreibe in eigenen Worten, wie die Lage … war und was die Menschen dazu
+brachte, …“) steht dort, wo Gruppen mit eigenen Interessen handeln: `mekka-streit` in `mohammed-und-der-islam.yaml`,
+`eroberte-staedte` in `dreiteilung.yaml`, je eine in `kreuzzuege-ursachen-verlauf.yaml` und `konstantinopel-1453.yaml`.
 
 ## Figures
 

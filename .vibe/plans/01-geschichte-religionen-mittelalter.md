@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { checks-pass: 3 }
 ---
 
 # Plan: geschichte-religionen-mittelalter, first version

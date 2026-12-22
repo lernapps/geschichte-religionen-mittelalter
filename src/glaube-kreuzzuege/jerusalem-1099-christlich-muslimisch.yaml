@@ -25,14 +25,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            "Im Juli 1099 nahmen die Kreuzfahrer Jerusalem ein. Dieses Ereignis erzählten später Menschen aus ganz verschiedenen
-            Gruppen. Hier liest du zwei Berichte. Auf der nächsten Seite kommen zwei weitere dazu. Du lernst: Wer etwas erzählt,
-            erzählt es aus seiner Sicht. Die Karte zeigt, wo Jerusalem liegt."
-          en:
-            "In July 1099 the Crusaders took Jerusalem. People from very different groups told about this event later. Here
-            you read two reports. On the next page two more follow. You learn: whoever tells something tells it from their point
-            of view. The map shows where Jerusalem lies."
+          de: "Im Juli 1099 eroberten die Kreuzfahrer Jerusalem. Menschen aus ganz verschiedenen Gruppen haben davon erzählt. Jeder erzählte aus seiner Sicht, weil er zu einer Seite gehörte und für bestimmte Leser schrieb. Deshalb vergleichst du hier zwei Berichte. Auf der nächsten Seite folgen zwei weitere Sichten. Die Karte beantwortet die Frage: Wer herrschte um 750 und um 1100 in Jerusalem und in der Nachbarschaft?"
+          en: "In July 1099 the Crusaders captured Jerusalem. People from very different groups have told about it. Each told it from their own point of view because they belonged to one side and wrote for certain readers. That is why you compare two reports here. Two more views follow on the next page. The map answers the question: who ruled Jerusalem and its neighbourhood about 750 and about 1100?"
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -121,12 +115,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            Raimund von Aguilers war Priester im Heer der Kreuzfahrer. Er schrieb seinen Bericht kurz nach 1099. Der nächste
-            Text beschreibt Gewalt. Hier ist eine Nacherzählung seiner Worte.
-          en:
-            Raymond of Aguilers was a priest in the army of the Crusaders. He wrote his report soon after 1099. The next text
-            describes violence. Here is a retelling of his words.
+          de: "Bei der Eroberung töteten die Kreuzfahrer viele Muslime und Juden. Raimund von Aguilers, Priester in ihrem Heer, deutete die Gewalt als Gottes Urteil. Die Kreuzfahrer glaubten nämlich, mit ihrem Zug Gottes Willen zu erfüllen. Raimund schrieb seinen Bericht kurz nach 1099. Achtung: Der nächste Text beschreibt Gewalt. Er ist eine Nacherzählung von Raimunds Worten."
+          en: "During the capture the Crusaders killed many Muslims and Jews. Raymond of Aguilers, a priest in their army, interpreted the violence as God’s judgement. For the Crusaders believed that their expedition fulfilled God’s will. Raymond wrote his report soon after 1099. Note: the next text describes violence. It is a retelling of Raymond’s words."
       - type: quote
         text:
           de:
@@ -152,8 +142,8 @@ blocks:
         licence: CC0-1.0
       - type: table
         caption:
-          de: Quellenkärtchen zu Raimund von Aguilers
-          en: Source card for Raymond of Aguilers
+          de: "Quellenkärtchen zu Raimund von Aguilers: Wer schrieb den Bericht, wann und warum?"
+          en: "Source card for Raymond of Aguilers: who wrote the report, when and why?"
         rowHeaders: true
         rows:
           - - de: Was?
@@ -177,7 +167,7 @@ blocks:
             - de: Er wollte wohl den Sieg als Willen Gottes zeigen und den Kreuzzug rechtfertigen.
               en: He probably wanted to show the victory as God’s will and to justify the Crusade.
           - - de: Überrest oder Tradition?
-              en: Remains or tradition?
+              en: Remnant or tradition?
             - de: "Tradition: eine absichtlich geschriebene Chronik. Das Bild vom Blut ist wohl übertrieben."
               en: "Tradition: a chronicle written on purpose. The picture of the blood is probably exaggerated."
         header:
@@ -193,23 +183,18 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            Ibn al-Athir war ein arabischer Geschichtsschreiber aus Mosul. Er schrieb gut hundert Jahre nach den Ereignissen.
-            Er war also kein Augenzeuge.
-          en:
-            Ibn al-Athir was an Arab historian from Mosul. He wrote more than a hundred years after the events. So he was not
-            an eyewitness.
+          de: |-
+            Viele Menschen wurden getötet. Für die Muslime war die Eroberung eine schwere Niederlage, denn auch ihnen ist Jerusalem heilig. Davon erzählt Ibn al-Athir, ein arabischer Geschichtsschreiber aus Mosul. Er war kein Augenzeuge, denn er schrieb etwa 130 Jahre nach den Ereignissen.
+
+            Ibn al-Athir nennt die al-Aqsa-Moschee. Sie steht auf dem Tempelberg, also dort, wo Raimunds „Bezirk des alten Tempels“ liegt.
+          en: |-
+            Many people were killed. For the Muslims the capture was a heavy defeat, because Jerusalem is holy to them too. Ibn al-Athir, an Arab historian from Mosul, tells of it. He was not an eyewitness, as he wrote about 130 years after the events.
+
+            Ibn al-Athir names the al-Aqsa mosque. It stands on the Temple Mount, that is, where Raymond’s “area of the old Temple” lies.
       - type: quote
         text:
-          de:
-            Die Franken eroberten die Stadt. (Muslime nannten damals alle Kreuzfahrer „Franken“.) Eine Woche lang töteten sie
-            Muslime. In der al-Aqsa-Moschee, so schreibt er, hätten sie nach seiner Angabe mehr als 70 000 Menschen umgebracht,
-            auch Gelehrte und Fromme. Die Frommen hätten gebetet, und viele hätten Zuflucht gesucht. Dann hätten die Franken die
-            Schätze genommen.
-          en:
-            The Franks captured the city. (Muslims at the time called all Crusaders “Franks”.) For a week they killed Muslims.
-            In the al-Aqsa mosque, he writes, they killed, by his account, more than 70,000 people, including scholars and pious
-            men. The pious had been praying, and many had sought refuge. Then the Franks took the treasures.
+          de: "Die Franken eroberten die Stadt. (Muslime nannten damals alle Kreuzfahrer „Franken“.) Eine Woche lang töteten sie Muslime. In der al-Aqsa-Moschee hätten sie nach seiner Angabe mehr als 70 000 Menschen umgebracht, auch Gelehrte und Fromme. Viele hätten dort gebetet und Zuflucht gesucht. Dann hätten die Franken die Schätze genommen."
+          en: "The Franks captured the city. (Muslims at the time called all Crusaders “Franks”.) For a week they killed Muslims. In the al-Aqsa mosque, by his account, they killed more than 70,000 people, including scholars and pious men. Many had been praying and seeking refuge there. Then the Franks took the treasures."
         origin:
           author:
             de: Ibn al-Athir
@@ -226,8 +211,8 @@ blocks:
         licence: CC0-1.0
       - type: table
         caption:
-          de: Quellenkärtchen zu Ibn al-Athir
-          en: Source card for Ibn al-Athir
+          de: "Quellenkärtchen zu Ibn al-Athir: Wer schrieb den Bericht, wann und warum?"
+          en: "Source card for Ibn al-Athir: who wrote the report, when and why?"
         rowHeaders: true
         rows:
           - - de: Was?
@@ -251,7 +236,7 @@ blocks:
             - de: Er wollte vermutlich zeigen, wie die Muslime verloren, weil sie uneins waren, und zum Widerstand ermutigen.
               en: He probably wanted to show how the Muslims lost because they were disunited, and to encourage resistance.
           - - de: Überrest oder Tradition?
-              en: Remains or tradition?
+              en: Remnant or tradition?
             - de: "Tradition: ein später verfasstes Geschichtswerk. Seine hohe Opferzahl halten Historiker für übertrieben."
               en: "Tradition: a history written later. Historians think his high number of victims is exaggerated."
         header:
@@ -266,12 +251,8 @@ blocks:
         blocks:
           - type: text
             text:
-              de:
-                "Beide Berichte sind Quellen. Beide erzählen von Gewalt. Sie sagen aber nicht dasselbe über den Sinn: Der eine
-                sieht Gottes Urteil, der andere eine Niederlage der Muslime. Wer schreibt, schreibt für seine Leser."
-              en:
-                "Both reports are sources. Both tell of violence. But they do not say the same about its meaning: one sees God’s
-                judgement, the other a defeat of the Muslims. Whoever writes, writes for their readers."
+              de: "Beide Quellen berichten von Gewalt. Sie deuten sie aber verschieden: Raimund sieht darin Gottes Urteil, Ibn al-Athir eine Niederlage der Muslime. Das liegt auch daran, dass jeder für Leser seiner eigenen Seite schreibt."
+              en: "Both sources report violence. But they explain it differently: Raymond sees God’s judgement in it, Ibn al-Athir a defeat of the Muslims. One reason is that each writes for readers on his own side."
   - type: section
     id: uebung
     title:
@@ -284,8 +265,8 @@ blocks:
           de: Ordne jede Beschreibung dem passenden Bericht zu.
           en: Match each description to the fitting report.
         explanation:
-          de: Autor, Zeit und Ort des Schreibens gehören zur Quelle.
-          en: Author, time and place of writing are part of the source.
+          de: "Um eine Quelle zu verstehen, fragt man, wer sie wann und wo geschrieben hat."
+          en: "To understand a source, you ask who wrote it, when and where."
         pairs:
           - left:
               de: Schrieb als Priester im Heer und war bei der Eroberung dabei
@@ -294,8 +275,8 @@ blocks:
               de: Raimund von Aguilers
               en: Raymond of Aguilers
           - left:
-              de: Schrieb gut hundert Jahre später in Mosul
-              en: Wrote more than a hundred years later in Mosul
+              de: "Schrieb etwa 130 Jahre später in Mosul"
+              en: "Wrote about 130 years later in Mosul"
             right:
               de: Ibn al-Athir
               en: Ibn al-Athir
@@ -308,23 +289,23 @@ blocks:
           de: Wer war ein Augenzeuge der Eroberung Jerusalems?
           en: Who was an eyewitness of the capture of Jerusalem?
         explanation:
-          de: Ein Augenzeuge war dabei. Das macht seinen Bericht nahe, aber nicht neutral.
-          en: An eyewitness was there. This makes the report close, but not neutral.
+          de: Ein Augenzeuge war selbst dabei. Deshalb ist sein Bericht nah am Geschehen, aber trotzdem nicht neutral.
+          en: An eyewitness was there in person. So the report is close to the events, but still not neutral.
         options:
           - text:
               de: Ibn al-Athir
               en: Ibn al-Athir
             correct: false
             info:
-              de: Er schrieb gut hundert Jahre später.
-              en: He wrote more than a hundred years later.
+              de: Er schrieb etwa 130 Jahre später.
+              en: He wrote about 130 years later.
           - text:
-              de: Papst Urban II.
-              en: Pope Urban II
+              de: Anna Komnena
+              en: Anna Komnena
             correct: false
             info:
-              de: Er starb 1099 in Rom, kurz nach der Eroberung, und war nicht in Jerusalem.
-              en: He died in Rome in 1099, soon after the capture, and was not in Jerusalem.
+              de: Sie lebte in Byzanz und war nicht in Jerusalem.
+              en: She lived in Byzantium and was not in Jerusalem.
           - text:
               de: Raimund von Aguilers
               en: Raymond of Aguilers
@@ -332,80 +313,94 @@ blocks:
             info:
               de: Er war Priester im Kreuzfahrerheer und schrieb kurz danach.
               en: He was a priest in the Crusader army and wrote soon after.
+          - text:
+              de: Papst Urban II.
+              en: Pope Urban II
+            correct: false
+            info:
+              de: Er starb 1099 in Rom und war nicht in Jerusalem.
+              en: He died in Rome in 1099 and was not in Jerusalem.
       - type: multiple-choice
         id: berichte-unterschiede
         text:
           de: Warum unterscheiden sich die beiden Berichte? Wähle alle richtigen aus.
           en: Why do the two reports differ? Choose all that are right.
         explanation:
-          de: Autor, Zeit und Leser prägen einen Bericht. Darum vergleicht man mehrere Quellen.
-          en: Author, time and readers shape a report. That is why several sources are compared.
+          de: Wer schreibt, wann und für wen, prägt den Bericht. Deshalb vergleicht man mehrere Quellen.
+          en: Who writes, when and for whom shapes a report. That is why several sources are compared.
         options:
           - text:
-              de: Sie wollten verschiedene Leser erreichen.
-              en: They wanted to reach different readers.
+              de: Der eine berichtet von Gewalt, der andere verschweigt die Toten.
+              en: One reports violence, the other says nothing about the dead.
+            correct: false
+            info:
+              de: Beide Berichte erzählen von Gewalt.
+              en: Both reports tell of violence.
+          - text:
+              de: Die Verfasser schrieben für Leser ihrer jeweils eigenen Seite.
+              en: The authors each wrote for readers on their own side.
             correct: true
             info:
               de: Die Absicht prägt, was erzählt wird.
               en: The intention shapes what is told.
           - text:
-              de: Einer schrieb auf Latein, der andere auf Arabisch, darum erzählen sie anders.
-              en: One wrote in Latin, the other in Arabic, so they tell it differently.
+              de: Die Verfasser beschreiben zwei verschiedene Eroberungen der Stadt.
+              en: The authors describe two different captures of the city.
             correct: false
             info:
-              de: Die Sprache allein erklärt den Unterschied nicht.
-              en: The language alone does not explain the difference.
+              de: Beide berichten von der Eroberung 1099.
+              en: Both report on the capture of 1099.
           - text:
-              de: Die Autoren gehörten zu verschiedenen Religionen und Gruppen.
+              de: Die Verfasser gehörten zu verschiedenen Religionen und Gruppen.
               en: The authors belonged to different religions and groups.
             correct: true
             info:
               de: Wer zu einer Seite gehört, sieht oft mit ihren Augen.
               en: Whoever belongs to one side often sees through its eyes.
           - text:
-              de: Sie schrieben zu verschiedenen Zeiten.
-              en: They wrote at different times.
+              de: Der eine schrieb bald danach, der andere erst viel später.
+              en: One wrote soon after, the other only much later.
             correct: true
             info:
-              de: Einer schrieb kurz danach, der andere erst viel später.
-              en: One wrote soon after, the other much later.
+              de: Raimund schrieb kurz danach, Ibn al-Athir etwa 130 Jahre später.
+              en: Raymond wrote soon after, Ibn al-Athir about 130 years later.
       - type: single-choice
         id: zahl-skepsis
         text:
           de: Ibn al-Athir nennt eine sehr hohe Zahl von Toten. Was macht Historiker bei dieser Zahl vorsichtig?
           en: Ibn al-Athir names a very high number of dead. What makes historians careful about this number?
         explanation:
-          de: "Historiker prüfen Zahlen: Wer schrieb sie, wann und warum?"
+          de: "Historiker prüfen Zahlen und fragen: Wer schrieb sie, wann und warum?"
           en: "Historians check numbers: who wrote them, when and why?"
         options:
           - text:
-              de: Zahlen aus dem Mittelalter sind immer vollständig erfunden.
-              en: Numbers from the Middle Ages are always completely invented.
+              de: Er schrieb als Augenzeuge und stand noch unter dem Schreck.
+              en: He wrote as an eyewitness and was still in shock.
             correct: false
             info:
-              de: Viele Zahlen sind Schätzungen, aber nicht alle sind erfunden.
-              en: Many numbers are estimates, but not all are invented.
+              de: Er war kein Augenzeuge.
+              en: He was not an eyewitness.
           - text:
-              de: Die Zahl stammt aus dem Bericht Raimunds von Aguilers.
-              en: The number comes from the report of Raymond of Aguilers.
-            correct: false
-            info:
-              de: Raimund nennt kein solches Bild für die Muslime.
-              en: Raymond gives no such figure for the Muslims.
-          - text:
-              de: Er schrieb mehr als hundert Jahre später und wollte Muslime ermutigen.
-              en: He wrote more than a hundred years later and wanted to encourage Muslims.
+              de: Er schrieb lange danach und wollte die Muslime ermutigen.
+              en: He wrote long afterwards and wanted to encourage the Muslims.
             correct: true
             info:
               de: Zeitabstand und Absicht können Zahlen verändern.
               en: Time gap and intention can change numbers.
           - text:
-              de: Er war selbst in Jerusalem gewesen und zählte ungenau.
-              en: He had been in Jerusalem himself and counted inaccurately.
+              de: Er übernahm die Zahl aus Raimunds christlichem Bericht.
+              en: He took the number from Raymond’s Christian report.
             correct: false
             info:
-              de: Er war kein Augenzeuge.
-              en: He was not an eyewitness.
+              de: Raimund nennt keine solche Zahl.
+              en: Raymond gives no such number.
+          - text:
+              de: Er schrieb auf Arabisch, wo man Zahlen nur ungefähr angab.
+              en: He wrote in Arabic, where numbers were only given roughly.
+            correct: false
+            info:
+              de: Die Sprache macht eine Zahl nicht ungenau.
+              en: A language does not make a number inaccurate.
       - type: ordering
         id: berichte-zeit
         text:

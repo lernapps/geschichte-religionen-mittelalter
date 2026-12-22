@@ -23,12 +23,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            Auf der letzten Seite starb Mohammed 632. Wie ging es weiter? Schalte die Karte zwischen den drei Ständen um und
-            sieh, was sich ändert. Ein dicker Rand zeigt, was neu ist. Danach kannst du beschreiben, wie sich der Islam ausbreitete.
-          en:
-            On the last page Mohammed died in 632. What happened next? Switch the map between the three stages and see what
-            changes. A thick border shows what is new. Afterwards you can describe how Islam spread.
+          de: "Mohammed starb 632. Seine Anhänger hielten an ihrem Glauben fest. Außerdem gründeten sie ein großes Reich. Die Karte beantwortet die Frage, wie weit die Herrschaft der Muslime zu drei Zeiten reichte. Schalte zwischen den Ständen um. Ein dicker Rand zeigt, was neu ist. Die Karte nennt auch Byzanz, das Oströmische Reich, und das lateinische Europa: die Gebiete, in denen die Kirche Latein sprach. Nach der Seite kannst du beschreiben, wie und warum sich der Islam ausbreitete."
+          en: "Mohammed died in 632. His followers held on to their faith. They also built a large empire. The map answers the question of how far Muslim rule reached at three points in time. Switch between the stages. A thick border shows what is new. The map also names Byzantium, the Eastern Roman Empire, and Latin Europe: the areas where the church spoke Latin. After this page you can describe how and why Islam spread."
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -129,13 +125,17 @@ blocks:
       - type: text
         text:
           de: |
-            Nach Mohammeds Tod führten **Kalifen** die Muslime. „Kalif“ heißt „Nachfolger“. Die Kalifen waren politische und religiöse Führer.
+            **Die Kalifen:** Nach Mohammeds Tod brauchte die Gemeinde neue Führer. Das wurden die **Kalifen**. „Kalif“ heißt „Nachfolger“. Sie führten die Muslime im Glauben und regierten sie zugleich.
 
-            Die Heere der Araber zogen schnell nach Norden, Westen und Osten. Sie besiegten Truppen von Byzanz und des Perserreiches. 636 fiel Syrien, kurz danach Ägypten. Bis 698 war Nordafrika erobert, auch die Stadt Karthago. 711 setzten Heere nach Spanien über. 732 stoppten Franken die Heere bei Poitiers in Frankreich. Zuerst war Medina der Sitz der Kalifen, dann Damaskus, ab 762 Bagdad.
+            **Die Eroberungen:** Unter den Kalifen zogen die Heere der Araber nach Norden, Westen und Osten. Viele Krieger wollten die Herrschaft der Muslime ausbreiten, viele hofften auch auf Beute und Land. Dabei besiegten sie die Truppen von Byzanz, dem Oströmischen Reich, und des Perserreiches. 636 fiel Syrien, kurz danach Ägypten. Bis 698 war Nordafrika mit der Stadt Karthago erobert. 711 setzten Heere nach Spanien über, und erst 732 stoppten die Franken sie bei Poitiers in Frankreich.
+
+            **Der Sitz der Kalifen:** Er lag zuerst in Medina, dann in Damaskus und ab 762 in Bagdad.
           en: |
-            After Mohammed’s death **caliphs** led the Muslims. “Caliph” means “successor”. The caliphs were political and religious leaders.
+            **The caliphs:** After Mohammed’s death the community needed new leaders. These were the **caliphs**. “Caliph” means “successor”. They led the Muslims in faith and ruled them as well.
 
-            The Arab armies moved quickly to the north, west and east. They defeated troops of Byzantium and of the Persian Empire. In 636 Syria fell, soon after Egypt. By 698 North Africa had been conquered, including the city of Carthage. In 711 armies crossed over to Spain. In 732 the Franks stopped them at Poitiers in France. The seat of the caliphs was Medina at first, then Damascus, and Baghdad from 762.
+            **The conquests:** Under the caliphs the Arab armies moved north, west and east. Many warriors wanted to spread the rule of the Muslims, and many also hoped for booty and land. They defeated the troops of Byzantium, the Eastern Roman Empire, and of the Persian Empire. In 636 Syria fell, soon after Egypt. By 698 North Africa with the city of Carthage had been conquered. In 711 armies crossed over to Spain, and only in 732 did the Franks stop them at Poitiers in France.
+
+            **The seat of the caliphs:** It was in Medina at first, then in Damascus, and in Baghdad from 762.
       - type: definition
         term:
           de: Kalif
@@ -151,15 +151,14 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            Historikerinnen und Historiker nennen mehrere Gründe. Byzanz und Persien hatten lange gegeneinander Krieg geführt
-            und waren erschöpft. Die arabischen Reiterheere waren beweglich. Viele Menschen in den eroberten Städten erlebten
-            die neuen Herren als nicht schlimmer als die alten. Juden und Christen durften ihren Glauben behalten, sie zahlten
-            dafür eine Schutzsteuer und hatten Einschränkungen.
-          en:
-            Historians name several reasons. Byzantium and Persia had fought each other for a long time and were exhausted.
-            The Arab cavalry armies were mobile. Many people in the conquered cities found the new rulers no worse than the old
-            ones. Jews and Christians were allowed to keep their faith, if they paid a protection tax and accepted restrictions.
+          de: |
+            **Schwache Gegner:** Warum ging die Ausbreitung so schnell? Historikerinnen und Historiker nennen mehrere Gründe. Byzanz und Persien hatten lange gegeneinander Krieg geführt und waren deshalb erschöpft. Die arabischen Reiterheere waren dagegen beweglich.
+
+            **Die Menschen in den eroberten Städten:** Viele erlebten die neuen Herren als nicht schlimmer als die alten. Juden und Christen durften ihren Glauben behalten. Dafür mussten sie eine Schutzsteuer zahlen. Im Gegenzug sollten die neuen Herrscher ihr Leben und ihren Besitz schützen und sie ihren Glauben ausüben lassen. Sie hatten aber weniger Rechte als Muslime. Trotzdem konnten viele ihr Leben weiterführen, und auch deshalb fanden sie sich mit der neuen Herrschaft ab.
+          en: |
+            **Weak opponents:** Why did the spread happen so fast? Historians name several reasons. Byzantium and Persia had fought each other for a long time and were therefore exhausted. The Arab cavalry armies, by contrast, were mobile.
+
+            **The people in the conquered cities:** Many found the new rulers no worse than the old ones. Jews and Christians were allowed to keep their faith. In return they had to pay a protection tax. For this the new rulers were to protect their lives and property and let them practise their faith. But they had fewer rights than Muslims. Even so, many could carry on with their lives, and that is one reason why they came to terms with the new rule.
   - type: section
     id: uebung
     title:
@@ -169,40 +168,40 @@ blocks:
       - type: single-choice
         id: folge-syrien
         text:
-          de: Syrien und Ägypten wurden nach 636 arabisch. Was bedeutete das für Byzanz?
-          en: Syria and Egypt became Arab after 636. What did this mean for Byzantium?
+          de: "Syrien und Ägypten wurden nach 636 arabisch. Was bedeutete das für Byzanz?"
+          en: "Syria and Egypt became Arab after 636. What did this mean for Byzantium?"
         explanation:
-          de: Byzanz verlor den reichen Osten und Süden. Es blieb ein kleineres Reich um Konstantinopel.
-          en: Byzantium lost the rich East and South. It remained a smaller empire around Constantinople.
+          de: "Byzanz verlor den reichen Osten und Süden. Deshalb blieb nur ein kleineres Reich um Konstantinopel."
+          en: "Byzantium lost the rich East and South. So only a smaller empire around Constantinople remained."
         options:
           - text:
-              de: Es verlor reiche Provinzen im Osten und Süden an die Kalifen.
-              en: It lost rich provinces in the East and South to the caliphs.
+              de: "Es verlor arme Randgebiete und gewann dafür Land von den Persern dazu."
+              en: "It lost poor border areas and gained land from the Persians instead."
+            correct: false
+            info:
+              de: "Die verlorenen Gebiete waren reich, und auch Persien wurde von den Arabern besiegt."
+              en: "The lost areas were rich, and Persia was also defeated by the Arabs."
+          - text:
+              de: "Es behielt die Gebiete, musste aber die Kalifen als Oberherren anerkennen."
+              en: "It kept the areas but had to accept the caliphs as its overlords."
+            correct: false
+            info:
+              de: "Die Gebiete gingen ganz an die Kalifen."
+              en: "The areas passed entirely to the caliphs."
+          - text:
+              de: "Es verlor reiche Provinzen im Osten und Süden an das Reich der Kalifen."
+              en: "It lost rich provinces in the East and South to the empire of the caliphs."
             correct: true
             info:
-              de: Syrien und Ägypten waren wichtige und reiche Gebiete von Byzanz.
-              en: Syria and Egypt were important and rich areas of Byzantium.
+              de: "Syrien und Ägypten waren wichtige und reiche Gebiete von Byzanz."
+              en: "Syria and Egypt were important and rich areas of Byzantium."
           - text:
-              de: Es gab die Gebiete freiwillig an die Perser zurück.
-              en: It gave the areas back to the Persians of its own accord.
+              de: "Es verlor seine Hauptstadt, und der Kaiser zog deshalb nach Rom um."
+              en: "It lost its capital, so the emperor moved to Rome."
             correct: false
             info:
-              de: Auch das Perserreich wurde von den Arabern besiegt, es bekam nichts zurück.
-              en: The Persian Empire was also defeated by the Arabs and got nothing back.
-          - text:
-              de: Es musste die Gebiete mit dem Papst in Rom teilen.
-              en: It had to share the areas with the pope in Rome.
-            correct: false
-            info:
-              de: Der Papst herrschte dort nie. Die Gebiete gingen an die Kalifen.
-              en: The pope never ruled there. The areas went to the caliphs.
-          - text:
-              de: Es behielt die Gebiete, verlor aber seine Hauptstadt.
-              en: It kept the areas but lost its capital.
-            correct: false
-            info:
-              de: Konstantinopel blieb Hauptstadt, die Gebiete im Osten gingen verloren.
-              en: Constantinople remained the capital; the areas in the East were lost.
+              de: "Konstantinopel blieb die Hauptstadt."
+              en: "Constantinople remained the capital."
       - type: ordering
         id: eroberungen-reihenfolge
         text:
@@ -223,85 +222,110 @@ blocks:
       - type: multiple-choice
         id: gruende-schnell
         text:
-          de: Welche Gründe nennen Historikerinnen und Historiker für die schnelle Ausbreitung? Wähle alle richtigen aus.
-          en: Which reasons do historians give for the fast spread? Choose all that are right.
+          de: "Was machte die Eroberungen für die Heere der Araber leichter? Wähle alle richtigen aus."
+          en: "What made the conquests easier for the Arab armies? Choose all that are right."
         explanation:
-          de: "Mehrere Gründe wirkten zusammen: die Schwäche der Gegner, die Beweglichkeit der Heere und die Behandlung der Unterworfenen."
-          en:
-            "Several reasons worked together: the weakness of the opponents, the mobility of the armies and the treatment of
-            the conquered."
+          de: "Zwei Gründe wirkten zusammen: Die Gegner waren erschöpft, und die Heere der Araber waren beweglich."
+          en: "Two reasons worked together: the opponents were exhausted, and the Arab armies were mobile."
         options:
           - text:
-              de: Byzanz und Persien waren durch lange Kriege erschöpft.
-              en: Byzantium and Persia were exhausted by long wars.
+              de: "Byzanz und Persien waren durch lange Kriege erschöpft."
+              en: "Byzantium and Persia were exhausted by long wars."
             correct: true
             info:
-              de: Der lange Krieg zwischen den beiden Mächten hatte sie geschwächt.
-              en: The long war between the two powers had weakened them.
+              de: "Der lange Krieg zwischen den beiden Mächten hatte sie geschwächt."
+              en: "The long war between the two powers had weakened them."
           - text:
-              de: Die arabischen Reiterheere waren beweglich.
-              en: The Arab cavalry armies were mobile.
-            correct: true
-            info:
-              de: Schnelle Reiter konnten große Räume durchqueren.
-              en: Fast riders could cross large areas.
-          - text:
-              de: Juden und Christen durften ihren Glauben behalten, wenn sie eine Steuer zahlten.
-              en: Jews and Christians could keep their faith if they paid a tax.
-            correct: true
-            info:
-              de: Das machte die neue Herrschaft für viele Menschen erträglich.
-              en: This made the new rule bearable for many people.
-          - text:
-              de: Die Heere der Kalifen waren viel größer als die ihrer Gegner.
-              en: The armies of the caliphs were much larger than those of their opponents.
+              de: "Die Perser halfen den Arabern im Kampf gegen Byzanz."
+              en: "The Persians helped the Arabs fight against Byzantium."
             correct: false
             info:
-              de: Die Gegner waren nicht unterlegen an Zahl. Sie waren erschöpft und uneins.
-              en: The opponents were not smaller in number. They were exhausted and divided.
+              de: "Die Araber kämpften auch gegen die Perser."
+              en: "The Arabs fought against the Persians, too."
+          - text:
+              de: "Die arabischen Reiterheere waren sehr beweglich."
+              en: "The Arab cavalry armies were very mobile."
+            correct: true
+            info:
+              de: "Schnelle Reiter konnten große Räume durchqueren."
+              en: "Fast riders could cross large areas."
+          - text:
+              de: "Die Heere der Kalifen waren viel größer als alle anderen."
+              en: "The armies of the caliphs were far larger than all others."
+            correct: false
+            info:
+              de: "Sie waren nicht viel größer. Ihre Gegner waren aber erschöpft."
+              en: "They were not much larger. Their opponents, however, were exhausted."
       - type: single-choice
         id: abfinden
         text:
-          de: Viele Menschen in den eroberten Städten fanden sich mit den neuen Herren ab. Was erklärt das am besten?
-          en: Many people in the conquered cities came to terms with the new rulers. What explains this best?
+          de: "Viele Menschen in den eroberten Städten fanden sich mit den neuen Herren ab. Was erklärt das am besten?"
+          en: "Many people in the conquered cities came to terms with the new rulers. What explains this best?"
         explanation:
-          de: "Ein wichtiger Grund war die Regel für Juden und Christen: Glaube bleibt, Schutzsteuer wird gezahlt."
-          en: "An important reason was the rule for Jews and Christians: faith stays, protection tax is paid."
+          de: "Ein wichtiger Grund: Juden und Christen durften ihren Glauben behalten, wenn sie die Schutzsteuer zahlten."
+          en: "An important reason: Jews and Christians could keep their faith if they paid the protection tax."
         options:
           - text:
-              de: Die Kalifen ließen die alten Herrscher als Berater weiterregieren.
-              en: The caliphs let the old rulers go on governing as advisers.
+              de: "Die Kalifen ließen die alten Herrscher in den Städten weiterregieren."
+              en: "The caliphs let the old rulers go on governing in the cities."
             correct: false
             info:
-              de: Die Herrscher von Byzanz und Persien verloren ihre Macht.
-              en: The rulers of Byzantium and Persia lost their power.
+              de: "Die Herrscher von Byzanz und Persien verloren dort ihre Macht."
+              en: "The rulers of Byzantium and Persia lost their power there."
           - text:
-              de: Juden und Christen durften ihren Glauben behalten, wenn sie die Schutzsteuer zahlten.
-              en: Jews and Christians could keep their faith if they paid the protection tax.
+              de: "Die Kalifen schafften die Steuern für die Einwohner der Städte ab."
+              en: "The caliphs abolished taxes for the people living in the cities."
+            correct: false
+            info:
+              de: "Es gab Steuern, für Juden und Christen auch die Schutzsteuer."
+              en: "There were taxes, for Jews and Christians also the protection tax."
+          - text:
+              de: "Juden und Christen durften gegen eine Steuer ihren Glauben behalten."
+              en: "Jews and Christians could keep their faith in return for a tax."
             correct: true
             info:
-              de: Das Leben ging für viele weiter, mit Steuer und Einschränkungen.
-              en: For many, life went on, with a tax and restrictions.
+              de: "Deshalb konnten viele ihr Leben weiterführen."
+              en: "So many could carry on with their lives."
           - text:
-              de: Die Kalifen schafften alle Steuern für die eroberten Städte ab.
-              en: The caliphs abolished all taxes for the conquered cities.
+              de: "Die Einwohner durften die neuen Herrscher selbst wählen und absetzen."
+              en: "The inhabitants could choose and remove the new rulers themselves."
             correct: false
             info:
-              de: Es gab Steuern, auch die Schutzsteuer.
-              en: There were taxes, including the protection tax.
-          - text:
-              de: Die meisten Einwohner wurden sofort Muslime und waren zufrieden.
-              en: Most inhabitants became Muslims at once and were content.
-            correct: false
-            info:
-              de: Der Glaubenswechsel geschah erst nach und nach.
-              en: Changing faith happened only gradually.
+              de: "Die Kalifen wurden nicht von den eroberten Städten gewählt."
+              en: "The caliphs were not chosen by the conquered cities."
       - type: true-false
         id: schutzsteuer
         text:
-          de: Juden und Christen behielten unter den Kalifen in der Regel ihren Glauben, zahlten aber eine zusätzliche Steuer.
-          en: Under the caliphs Jews and Christians usually kept their faith but paid an additional tax.
+          de: "Wer die Schutzsteuer zahlte, hatte dieselben Rechte wie ein Muslim."
+          en: "Whoever paid the protection tax had the same rights as a Muslim."
         explanation:
-          de: Richtig. Das war die Regel der Schutzsteuer. Dazu gab es Einschränkungen.
-          en: Right. That was the rule of the protection tax. There were also restrictions.
-        answer: true
+          de: "Falsch. Juden und Christen wurden geschützt und durften ihren Glauben ausüben, hatten aber weniger Rechte als Muslime."
+          en: "False. Jews and Christians were protected and could practise their faith, but they had fewer rights than Muslims."
+        answer: false
+      - type: open-task
+        id: eroberte-staedte
+        task:
+          de: "Beschreibe in eigenen Worten, wie die Lage nach Mohammeds Tod war, was die Krieger zum Erobern brachte und warum viele Bewohner sich mit den neuen Herren abfanden."
+          en: "Describe in your own words what the situation was like after Mohammed’s death, what made the warriors conquer and why many inhabitants came to terms with the new rulers."
+        points:
+          - text:
+              de: "Ich habe genannt, dass Byzanz und Persien durch lange Kriege erschöpft waren."
+              en: "I have said that Byzantium and Persia were exhausted by long wars."
+            source: /drei-religionen/ausbreitung/#gruende
+          - text:
+              de: "Ich habe genannt, dass viele Krieger die Herrschaft der Muslime ausbreiten wollten und auf Beute und Land hofften."
+              en: "I have said that many warriors wanted to spread Muslim rule and hoped for booty and land."
+            source: /drei-religionen/ausbreitung/#ablauf
+          - text:
+              de: "Ich habe mit „weil“ oder „deshalb“ erklärt, warum sich viele Bewohner mit den neuen Herren abfanden."
+              en: "I have used “because” or “so” to explain why many inhabitants came to terms with the new rulers."
+            source: /drei-religionen/ausbreitung/#gruende
+          - text:
+              de: "Ich habe genannt, dass Juden und Christen eine Schutzsteuer zahlten und weniger Rechte als Muslime hatten."
+              en: "I have said that Jews and Christians paid a protection tax and had fewer rights than Muslims."
+            source: /drei-religionen/ausbreitung/#gruende
+        solution:
+          de: |
+            Nach Mohammeds Tod führten die Kalifen die Muslime. Ihre Heere eroberten weite Länder, weil viele Krieger die Herrschaft der Muslime ausbreiten wollten und auf Beute und Land hofften. Byzanz und Persien waren nach langen Kriegen erschöpft. Viele Bewohner fanden die neuen Herren nicht schlimmer als die alten. Juden und Christen durften ihren Glauben behalten und wurden geschützt. Dafür zahlten sie eine Schutzsteuer, und sie hatten weniger Rechte als Muslime. Deshalb konnten viele ihr Leben weiterführen und fanden sich mit der neuen Herrschaft ab.
+          en: |
+            After Mohammed’s death the caliphs led the Muslims. Their armies conquered wide lands, because many warriors wanted to spread Muslim rule and hoped for booty and land. Byzantium and Persia were exhausted after long wars. Many inhabitants found the new rulers no worse than the old ones. Jews and Christians were allowed to keep their faith and were protected. In return they paid a protection tax, and they had fewer rights than Muslims. So many could carry on with their lives and came to terms with the new rule.

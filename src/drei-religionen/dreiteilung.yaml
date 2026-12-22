@@ -28,14 +28,14 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            Zur Zeit der Römer war das Mittelmeer „unser Meer“, denn alle Länder ringsum gehörten zum Römischen Reich. Das änderte
-            sich. Schalte die Karte zwischen „Um 600“ und „Um 750“ um. Achte auf die drei Muster. Danach kannst du erklären, wie
-            die Mittelmeerwelt in drei Teile zerfiel. Diese Karte siehst du in diesem Explainer immer wieder.
-          en:
-            In Roman times the Mediterranean was “our sea”, because all the lands around it belonged to the Roman Empire. That
-            changed. Switch the map between “About 600” and “About 750”. Look at the three patterns. Afterwards you can explain
-            how the Mediterranean world split into three parts. You will see this map again and again in this explainer.
+          de: |
+            Zur Zeit der Römer hieß das Mittelmeer „unser Meer“, denn alle Länder ringsum gehörten zum Römischen Reich. Das änderte sich: Germanische Reiche entstanden im Westen, und später eroberten arabische Heere den Süden.
+
+            Die Karte beantwortet die Frage: Wer herrschte um 600 und um 750 rund um das Mittelmeer? Schalte zwischen „Um 600“ und „Um 750“ um und achte auf die Muster. Danach kannst du erklären, warum die Mittelmeerwelt in drei Teile zerfiel.
+          en: |
+            In Roman times the Mediterranean was called “our sea”, because all the lands around it belonged to the Roman Empire. That changed: Germanic kingdoms arose in the West, and later Arab armies conquered the South.
+
+            The map answers this question: Who ruled around the Mediterranean about 600 and about 750? Switch between “About 600” and “About 750” and look at the patterns. Afterwards you can explain why the Mediterranean world split into three parts.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -117,17 +117,17 @@ blocks:
       - type: text
         text:
           de: |
-            **Das lateinische Europa:** Nach 476 herrschten im Westen germanische Könige, später vor allem die Franken. Die Kirche in Rom, mit dem Papst an der Spitze, hielt die Menschen zusammen. Die Sprache der Kirche war Latein.
+            **Das lateinische Europa:** Nach 476 herrschten im Westen germanische Könige, später vor allem die Franken. So nennt man die Gebiete, in denen die Kirche Latein sprach. Weil es dort kein gemeinsames Reich mehr gab, verband vor allem die Kirche in Rom die Menschen, mit dem Papst an der Spitze.
 
-            **Byzanz:** Das Oströmische Reich mit der Hauptstadt Konstantinopel. Hier sprach man Griechisch. Der Kaiser regierte. Die Kirche dort nennt man später orthodox.
+            **Byzanz:** So nennt man das Oströmische Reich mit der Hauptstadt Konstantinopel, das nach 476 weiterbestand. Hier regierte ein Kaiser, und man sprach Griechisch. Die Kirche dort nennt man später orthodox.
 
-            **Die islamische Welt:** Seit dem 7. Jahrhundert herrschten die Kalifen, zuerst von Medina und Damaskus aus, später von Bagdad. Die Sprache des Korans ist Arabisch. Das Reich verband viele Völker.
+            **Die islamische Welt:** Seit dem 7. Jahrhundert herrschten hier die Kalifen, zuerst von Medina und Damaskus aus, später von Bagdad. In ihrem Reich lebten viele Völker. Arabisch, die Sprache des Korans und der Herrscher, verbreitete sich allmählich.
           en: |
-            **Latin Europe:** After 476 Germanic kings ruled in the West, later mostly the Franks. The church in Rome, with the pope at its head, held people together. The language of the church was Latin.
+            **Latin Europe:** After 476 Germanic kings ruled in the West, later mostly the Franks. This is the name for the areas where the church spoke Latin. Because there was no longer a common empire there, it was mainly the church in Rome, with the pope at its head, that joined people together.
 
-            **Byzantium:** The Eastern Roman Empire with its capital Constantinople. People spoke Greek here. The emperor ruled. The church there is later called Orthodox.
+            **Byzantium:** This is the name for the Eastern Roman Empire with its capital Constantinople, which stayed on after 476. An emperor ruled here, and people spoke Greek. The church there is later called Orthodox.
 
-            **The Islamic world:** From the 7th century the caliphs ruled, first from Medina and Damascus and later from Baghdad. The language of the Koran is Arabic. The empire joined many peoples.
+            **The Islamic world:** From the 7th century the caliphs ruled here, first from Medina and Damascus and later from Baghdad. Many peoples lived in their empire. Arabic, the language of the Koran and of the rulers, gradually spread.
       - type: definition
         term:
           de: Orthodoxe Kirche
@@ -149,12 +149,8 @@ blocks:
         blocks:
           - type: text
             text:
-              de:
-                Die Karte ist eine **Darstellung** von heute, stark vereinfacht. Grenzen waren damals nicht so klar. Menschen
-                verschiedener Religionen lebten oft im selben Land.
-              en:
-                The map is a **representation** made today, much simplified. Borders were not so clear back then. People of different
-                religions often lived in the same country.
+              de: Die Karte wurde heute gezeichnet und ist stark vereinfacht. Damals waren Grenzen nicht so klar wie auf der Karte. Außerdem lebten Menschen verschiedener Religionen oft im selben Land.
+              en: The map was drawn today and is much simplified. Back then borders were not as clear as on the map. Also, people of different religions often lived in the same country.
   - type: section
     id: uebung
     title:
@@ -164,30 +160,33 @@ blocks:
       - type: matching
         id: drei-teile
         text:
-          de: Welche Stadt und welche Sprache gehören zu welchem Teil der Mittelmeerwelt?
-          en: Which city and which language belong to which part of the Mediterranean world?
+          de: "Welches Merkmal gehört zu welchem Teil der Mittelmeerwelt?"
+          en: "Which feature belongs to which part of the Mediterranean world?"
         explanation:
-          de: Stadt und Sprache gehören zu einem Teil. So kannst du die Teile unterscheiden.
-          en: City and language belong to a part. This is how you can tell the parts apart.
+          de: "Die Teile unterscheiden sich darin, wer herrschte und was die Menschen verband."
+          en: "The parts differ in who ruled and what joined the people."
         pairs:
           - left:
-              de: Lateinisches Europa
-              en: Latin Europe
+              de: "Lateinisches Europa"
+              en: "Latin Europe"
             right:
-              de: Rom und Latein
-              en: Rome and Latin
+              de: "Germanische Könige herrschten, und die Kirche des Papstes verband die Menschen"
+              en: "Germanic kings ruled, and the church of the pope joined the people"
           - left:
-              de: Byzanz
-              en: Byzantium
+              de: "Byzanz"
+              en: "Byzantium"
             right:
-              de: Konstantinopel und Griechisch
-              en: Constantinople and Greek
+              de: "Das Römische Reich bestand hier mit einem Kaiser weiter"
+              en: "The Roman Empire lived on here with an emperor"
           - left:
-              de: Islamische Welt
-              en: Islamic world
+              de: "Islamische Welt"
+              en: "Islamic world"
             right:
-              de: Damaskus oder Bagdad und Arabisch
-              en: Damascus or Baghdad and Arabic
+              de: "Nachfolger Mohammeds herrschten über viele Völker"
+              en: "Successors of Mohammed ruled over many peoples"
+        distractors:
+          - de: "Ein gemeinsamer Herrscher regierte alle Küsten des Meeres"
+            en: "One shared ruler governed all the coasts of the sea"
       - type: ordering
         id: zerfall-reihenfolge
         text:
@@ -212,77 +211,77 @@ blocks:
       - type: single-choice
         id: religionen-gemischt
         text:
-          de: Welche Aussage über die drei Teile der Mittelmeerwelt um 750 stimmt?
-          en: Which statement about the three parts of the Mediterranean world about 750 is right?
+          de: "Was kannst du an der Karte „Um 750“ ablesen?"
+          en: "What can you read from the map “About 750”?"
         explanation:
-          de: Die Karte zeigt Herrschaft, nicht die Religion jedes Menschen.
-          en: The map shows rule, not the religion of each person.
+          de: "Die Karte zeigt, wer herrschte, aber nicht, was jeder Mensch glaubte."
+          en: "The map shows who ruled, but not what each person believed."
         options:
           - text:
-              de: In jedem Teil gehörten alle Menschen derselben Religion an.
-              en: In each part all people belonged to the same religion.
+              de: "Was die Menschen glaubten, aber nicht, welche Herrscher sie regierten"
+              en: "What people believed, but not which rulers governed them"
             correct: false
             info:
-              de: Das war nirgends so.
-              en: That was nowhere so.
+              de: "Die Karte zeigt Herrschaft, nicht den Glauben."
+              en: "The map shows rule, not belief."
           - text:
-              de: Die Grenzen der Teile folgten genau den Grenzen der Religionen.
-              en: The borders of the parts followed exactly the borders of the religions.
+              de: "Wo die Grenzen ganz genau verliefen, weil die Karte von damals stammt"
+              en: "Where the borders ran exactly, because the map dates from that time"
             correct: false
             info:
-              de: Die Reiche und die Religionen deckten sich nicht.
-              en: The empires and the religions did not coincide.
+              de: "Die Karte wurde heute gezeichnet und ist stark vereinfacht."
+              en: "The map was drawn today and is much simplified."
           - text:
-              de: Muslime lebten nur im Süden und Christen nur im Norden.
-              en: Muslims lived only in the south and Christians only in the north.
+              de: "Wo nur Christen und wo nur Muslime lebten, mit festen Grenzen dazwischen"
+              en: "Where only Christians and only Muslims lived, with fixed borders between"
             correct: false
             info:
-              de: Christen lebten auch im Osten und unter muslimischer Herrschaft.
-              en: Christians also lived in the East and under Muslim rule.
+              de: "Menschen verschiedener Religionen lebten oft im selben Land."
+              en: "People of different religions often lived in the same country."
           - text:
-              de: In jedem Teil lebten auch Menschen anderer Religionen.
-              en: In each part there also lived people of other religions.
+              de: "Wer ungefähr wo herrschte, aber nicht, was jeder Mensch dort glaubte"
+              en: "Who ruled roughly where, but not what each person there believed"
             correct: true
             info:
-              de: Zum Beispiel Juden in allen Teilen und Christen unter muslimischer Herrschaft.
-              en: For example Jews in all parts and Christians under Muslim rule.
+              de: "Herrschaft und Glaube sind zweierlei."
+              en: "Rule and belief are two different things."
       - type: single-choice
         id: mittelmeer-verband
         text:
-          de: Warum verband das Mittelmeer die drei Teile und trennte sie auch?
-          en: Why did the Mediterranean connect the three parts and also separate them?
+          de: "Zur Zeit der Römer hieß das Mittelmeer „unser Meer“. Was änderte sich danach?"
+          en: "In Roman times the Mediterranean was called “our sea”. What changed afterwards?"
         explanation:
-          de: Das Meer war Weg für Handel, Ideen und Heere zugleich.
-          en: The sea was a route for trade, ideas and armies at once.
+          de: "Zuerst gehörten alle Küsten zu einem Reich, später herrschten dort verschiedene Mächte."
+          en: "At first all the coasts belonged to one empire; later different powers ruled there."
         options:
           - text:
-              de: Das Meer lag so weit weg, dass niemand es überquerte.
-              en: The sea lay so far away that nobody crossed it.
+              de: "Die Küsten gehörten weiter zu einem Reich, aber alle Menschen wurden Christen."
+              en: "The coasts still belonged to one empire, but all people became Christians."
             correct: false
             info:
-              de: Das Mittelmeer war ein wichtiger Verkehrsweg.
-              en: The Mediterranean was an important route.
+              de: "Das eine Reich rund um das Meer gab es nicht mehr."
+              en: "The one empire around the sea no longer existed."
           - text:
-              de: Schiffe brachten Waren und Ideen, aber auch Heere von Küste zu Küste.
-              en: Ships carried goods and ideas, but also armies from coast to coast.
+              de: "Statt eines Reiches herrschten nun an den Küsten drei verschiedene Mächte."
+              en: "Instead of one empire, three different powers now ruled on the coasts."
             correct: true
             info:
-              de: So gab es Handel und Austausch und zugleich Kriege.
-              en: So there was trade and exchange, and also wars.
+              de: "Lateinisches Europa, Byzanz und die islamische Welt."
+              en: "Latin Europe, Byzantium and the Islamic world."
           - text:
-              de: Es gab nur Handel, weil kein Herrscher Kriegsschiffe besaß.
-              en: There was only trade because no ruler owned warships.
+              de: "Germanische Könige vereinten nach und nach alle Küsten zu einem neuen Reich."
+              en: "Germanic kings gradually united all the coasts in a new empire."
             correct: false
             info:
-              de: Es gab Flotten und Seekriege.
-              en: There were fleets and sea wars.
+              de: "Germanische Reiche gab es im Westen, nicht an allen Küsten."
+              en: "There were Germanic kingdoms in the West, not on all coasts."
           - text:
-              de: Es gab nur Krieg, weil die Religionen jeden Handel verboten.
-              en: There was only war because the religions forbade all trade.
+              de: "Arabische Heere eroberten alle Küsten, deshalb gehörte das Meer den Kalifen."
+              en: "Arab armies conquered all the coasts, so the sea belonged to the caliphs."
             correct: false
             info:
-              de: Handel zwischen den Teilen gab es immer.
-              en: There was always trade between the parts.
+              de: "Byzanz und das lateinische Europa bestanden weiter."
+              en: "Byzantium and Latin Europe continued to exist."
   - type: section
     id: urteil
     title:
@@ -294,86 +293,96 @@ blocks:
           de: |
             **Leitfrage: Was verband und was trennte Juden, Christen und Muslime am Mittelmeer?**
 
-            Ein Urteil beginnt mit einer Antwort und nennt dann Gründe. Hier ist eine Antwort: **Sie waren durch viele gemeinsame Wurzeln verbunden, aber Glaube und Reiche trennten sie. Dabei verliefen die Grenzen der Reiche nicht entlang der Religionen.** Prüfe, welche Belege diese Antwort stützen.
+            Ein Urteil beginnt mit einer Antwort und begründet sie dann mit Belegen. Eine mögliche Antwort lautet: **Gemeinsame Wurzeln verbanden sie, ihr verschiedener Glaube trennte sie. Ihre Reiche trennten sie. Aber in jedem Reich lebten auch Menschen anderer Religionen.** Prüfe, welche Belege diese Antwort stützen.
           en: |
             **Key question: What connected and what separated Jews, Christians and Muslims around the Mediterranean?**
 
-            A judgement begins with an answer and then gives reasons. Here is an answer: **They were connected by many shared roots, but faith and empires separated them. The borders of the empires did not follow the religions.** Check which pieces of evidence support this answer.
+            A judgement begins with an answer and then backs it up with evidence. One possible answer is: **Shared roots connected them, their different beliefs separated them. Their empires separated them. But in every empire people of other religions lived, too.** Check which pieces of evidence support this answer.
       - type: multiple-choice
         id: urteil-belege
         text:
-          de: Welche Belege stützen die Antwort? Wähle alle richtigen aus.
-          en: Which pieces of evidence support the answer? Choose all that are right.
+          de: "Welche Belege stützen die Antwort? Wähle alle richtigen aus."
+          en: "Which pieces of evidence support the answer? Choose all that are right."
         explanation:
-          de: Die drei ersten Belege stützen die Antwort. Der vierte widerspricht der Karte.
-          en: The first three pieces of evidence support the answer. The fourth contradicts the map.
+          de: "Die Antwort braucht Belege für Verbindendes, für Trennendes und für das Zusammenleben in den Reichen. Aussagen, die nicht stimmen, stützen nichts."
+          en: "The answer needs evidence of what connected, what separated and of living together in the empires. Statements that are not true support nothing."
         options:
           - text:
-              de: Jede Religion hat ein eigenes heiliges Buch und glaubt Verschiedenes über Jesus.
-              en: Each religion has its own holy book and believes different things about Jesus.
+              de: "Jede Religion hat ein eigenes heiliges Buch und glaubt Verschiedenes über Jesus."
+              en: "Each religion has its own holy book and believes different things about Jesus."
             correct: true
             info:
-              de: Das ist ein Beleg für das Trennende im Glauben.
-              en: This is evidence for what separated them in faith.
+              de: "Das ist ein Beleg für das Trennende im Glauben."
+              en: "This is evidence for what separated them in faith."
           - text:
-              de: Das Mittelmeer gehörte immer zu einem einzigen Reich.
-              en: The Mediterranean always belonged to a single empire.
+              de: "Alle drei Religionen glauben an einen einzigen Gott und erzählen von Abraham."
+              en: "All three religions believe in one single God and tell of Abraham."
+            correct: true
+            info:
+              de: "Das ist ein Beleg für das Verbindende."
+              en: "This is evidence for what connected them."
+          - text:
+              de: "Die Grenzen der drei Reiche folgten genau den Grenzen der drei Religionen."
+              en: "The borders of the three empires followed the borders of the three religions exactly."
             correct: false
             info:
-              de: "Das stimmt nicht: Nach der Antike gab es drei Teile."
-              en: "That is not true: after ancient times there were three parts."
+              de: "Menschen verschiedener Religionen lebten oft im selben Land."
+              en: "People of different religions often lived in the same country."
           - text:
-              de: Alle drei Religionen glauben an einen einzigen Gott und kennen Abraham.
-              en: All three religions believe in one single God and know Abraham.
+              de: "Die Mittelmeerwelt zerfiel in drei Teile mit verschiedenen Herrschern."
+              en: "The Mediterranean world split into three parts with different rulers."
             correct: true
             info:
-              de: Das ist ein Beleg für das Verbindende.
-              en: This is evidence for what connected them.
+              de: "Das ist ein Beleg für das Trennende der Reiche."
+              en: "This is evidence for what separated them as empires."
           - text:
-              de: Die Mittelmeerwelt zerfiel in drei Teile mit verschiedenen Herrschern.
-              en: The Mediterranean world split into three parts with different rulers.
+              de: "Unter muslimischer Herrschaft lebten auch Christen und Juden."
+              en: "Christians and Jews also lived under Muslim rule."
             correct: true
             info:
-              de: Das ist ein Beleg für das Trennende in der Herrschaft. Zugleich lebten in jedem Reich Menschen mehrerer Religionen.
-              en: This is evidence for what separated them in rule. At the same time people of several religions lived in each empire.
+              de: "Das zeigt: In einem Reich lebten Menschen verschiedener Religionen."
+              en: "This shows that people of different religions lived in one empire."
+          - text:
+              de: "Jede Religion hatte ihr Reich, in dem Andersgläubige nicht leben durften."
+              en: "Each religion had its own empire in which people of other faiths were not allowed to live."
+            correct: false
+            info:
+              de: "Das stimmt nicht: Juden und Christen lebten zum Beispiel unter den Kalifen."
+              en: "That is not true: Jews and Christians lived under the caliphs, for example."
       - type: single-choice
         id: urteil-fehlt
         text:
-          de:
-            "Jemand schreibt: „Juden, Christen und Muslime waren Feinde, weil sie verschiedene Religionen hatten.“ Was fehlt
-            diesem Urteil?"
-          en:
-            "Someone writes: “Jews, Christians and Muslims were enemies because they had different religions.” What is missing
-            in this judgement?"
+          de: "Jemand schreibt: „Juden, Christen und Muslime waren Feinde, weil sie verschiedene Religionen hatten.“ Was fehlt diesem Urteil?"
+          en: "Someone writes: “Jews, Christians and Muslims were enemies because they had different religions.” What is missing in this judgement?"
         explanation:
-          de: Gute Urteile nennen Belege für mehrere Seiten, nicht nur für eine.
-          en: Good judgements give evidence for several sides, not only for one.
+          de: "Gute Urteile nennen Belege für mehrere Seiten, nicht nur für eine."
+          en: "Good judgements give evidence for several sides, not only for one."
         options:
           - text:
-              de: Die genauen Jahreszahlen aller Religionen.
-              en: The exact years of all the religions.
+              de: "Jahreszahlen, mit denen man seine Begründung genau prüfen könnte"
+              en: "Dates with which one could check its reasoning exactly"
             correct: false
             info:
-              de: Jahreszahlen allein machen ein Urteil nicht ausgewogen.
-              en: Years alone do not make a judgement balanced.
+              de: "Jahreszahlen allein machen ein Urteil nicht ausgewogen."
+              en: "Dates alone do not make a judgement balanced."
           - text:
-              de: Ein Urteil darüber, welche Religion die beste ist.
-              en: A judgement about which religion is the best.
+              de: "Eine Angabe, welche der Religionen den Streit zuerst begonnen hat"
+              en: "A statement of which of the religions started the quarrel"
             correct: false
             info:
-              de: Die Geschichte bewertet Religionen nicht.
-              en: History does not rate religions.
+              de: "Das setzt schon voraus, dass alles nur Streit war."
+              en: "That already assumes it was all quarrel."
           - text:
-              de: Eine Zahl über die Größe der Heere.
-              en: A number for the size of the armies.
-            correct: false
-            info:
-              de: Das sagt nichts über das Verhältnis der Religionen.
-              en: That says nothing about the relationship of the religions.
-          - text:
-              de: Belege für Verbindendes, etwa gemeinsame Wurzeln und Zusammenleben.
-              en: Evidence of what connected them, such as shared roots and living together.
+              de: "Der Blick auf das Verbindende, etwa Wurzeln und Zusammenleben"
+              en: "A look at what connected them, such as roots and living together"
             correct: true
             info:
-              de: Ein Urteil braucht Belege für beide Seiten, sonst sieht es nur eine.
-              en: A judgement needs evidence for both sides, otherwise it sees only one.
+              de: "Ein Urteil braucht beide Seiten, sonst sieht es nur eine."
+              en: "A judgement needs both sides, otherwise it sees only one."
+          - text:
+              de: "Der Hinweis, dass alle drei dasselbe über Jesus geglaubt haben"
+              en: "The remark that all three believed the same about Jesus"
+            correct: false
+            info:
+              de: "Das stimmt nicht: Über Jesus glauben sie Verschiedenes."
+              en: "That is not true: they believe different things about Jesus."
